@@ -7,8 +7,10 @@ on:
         type: choice
         options: [scarica, carica]
         default: scarica
-  schedule:
-    - cron: '0 4 * * *'   # ogni notte: le modifiche fatte in Grist arrivano come pull request
+  # niente scaricamento notturno per ora: i dati si modificano nei CSV su GitHub.
+  # Per riattivarlo, quando Grist torna in uso:
+  # schedule:
+  #   - cron: '0 4 * * *'
 permissions:
   contents: write
   pull-requests: write
