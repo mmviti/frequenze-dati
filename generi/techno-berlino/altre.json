@@ -1,0 +1,831 @@
+{
+ "members_of_mayday": {
+  "fonte": "https://en.wikipedia.org/wiki/Members_of_Mayday",
+  "nota": "Inni annuali del Mayday (WestBam e Klaus Jankuhn), picco nella classifica tedesca; null = non in classifica.",
+  "singoli": [
+   [
+    1992,
+    "The MAYDAY Anthem",
+    null
+   ],
+   [
+    1992,
+    "Forward Ever Backward Never",
+    null
+   ],
+   [
+    1993,
+    "Judgement Day",
+    null
+   ],
+   [
+    1993,
+    "Religion",
+    38
+   ],
+   [
+    1994,
+    "Rave Olympia (Enter The Arena)",
+    27
+   ],
+   [
+    1994,
+    "We Are Different",
+    13
+   ],
+   [
+    1995,
+    "The Bells of Reformation",
+    17
+   ],
+   [
+    1995,
+    "Great",
+    49
+   ],
+   [
+    1996,
+    "The Day X",
+    47
+   ],
+   [
+    1996,
+    "Live from Mars",
+    null
+   ],
+   [
+    1997,
+    "Sonic Empire",
+    1
+   ],
+   [
+    1998,
+    "Save the Robots",
+    38
+   ],
+   [
+    1999,
+    "Soundtropolis",
+    14
+   ],
+   [
+    2000,
+    "Datapop",
+    42
+   ],
+   [
+    2001,
+    "10IN01",
+    16
+   ],
+   [
+    2002,
+    "Culture Flash",
+    13
+   ],
+   [
+    2003,
+    "Troopa of Tomorrow",
+    53
+   ],
+   [
+    2004,
+    "Team X-Treme",
+    56
+   ],
+   [
+    2005,
+    "Prototypes",
+    52
+   ],
+   [
+    2006,
+    "Worldclub",
+    75
+   ],
+   [
+    2007,
+    "New Euphoria",
+    81
+   ],
+   [
+    2008,
+    "Reflect Yourself",
+    null
+   ],
+   [
+    2009,
+    "Massive Moments",
+    null
+   ],
+   [
+    2010,
+    "Make My Day",
+    null
+   ],
+   [
+    2011,
+    "Ravemobil",
+    null
+   ],
+   [
+    2012,
+    "The Perfect Machine",
+    null
+   ],
+   [
+    2013,
+    "Never Stop",
+    null
+   ]
+  ]
+ },
+ "love_parade": {
+  "fonte": "https://en.wikipedia.org/wiki/Love_Parade",
+  "nota": "Presenze dalla tabella 'List of Love Parades' di Wikipedia. Le cifre sono stime degli organizzatori, che per anni le hanno gonfiate (lo dice la stessa pagina): nel grafico vanno presentate come dichiarate, non come conteggi.",
+  "edizioni": [
+   {
+    "anno": 1989,
+    "data": "1989-07-01",
+    "citta": "Berlino",
+    "motto": "Friede, Freude, Eierkuchen",
+    "presenze_dichiarate": 150
+   },
+   {
+    "anno": 1990,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "The Future Is Ours",
+    "presenze_dichiarate": 2000
+   },
+   {
+    "anno": 1991,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "My House Is Your House And Your House Is Mine",
+    "presenze_dichiarate": 6000
+   },
+   {
+    "anno": 1992,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "The Spirit Makes You Move",
+    "presenze_dichiarate": 15000
+   },
+   {
+    "anno": 1993,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "The Worldwide Party People Weekend",
+    "presenze_dichiarate": 31000
+   },
+   {
+    "anno": 1994,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "Love 2 Love",
+    "presenze_dichiarate": 110000
+   },
+   {
+    "anno": 1995,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "Peace on Earth",
+    "presenze_dichiarate": 280000
+   },
+   {
+    "anno": 1996,
+    "data": "1996-07-13",
+    "citta": "Berlino",
+    "motto": "We Are One Family",
+    "presenze_dichiarate": 750000
+   },
+   {
+    "anno": 1997,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "Let the Sunshine in Your Heart",
+    "presenze_dichiarate": 1000000
+   },
+   {
+    "anno": 1998,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "One World One Future",
+    "presenze_dichiarate": 800000
+   },
+   {
+    "anno": 1999,
+    "data": "1999-07-10",
+    "citta": "Berlino",
+    "motto": "Music Is The Key",
+    "presenze_dichiarate": 1500000
+   },
+   {
+    "anno": 2000,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "One World One Loveparade",
+    "presenze_dichiarate": 1300000
+   },
+   {
+    "anno": 2001,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "Join The Love Republic",
+    "presenze_dichiarate": 800000
+   },
+   {
+    "anno": 2002,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "Access Peace",
+    "presenze_dichiarate": 750000
+   },
+   {
+    "anno": 2003,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "Love Rules",
+    "presenze_dichiarate": 750000
+   },
+   {
+    "anno": 2004,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "annullata",
+    "presenze_dichiarate": null
+   },
+   {
+    "anno": 2005,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "annullata",
+    "presenze_dichiarate": null
+   },
+   {
+    "anno": 2006,
+    "data": null,
+    "citta": "Berlino",
+    "motto": "The Love is Back",
+    "presenze_dichiarate": 1200000
+   },
+   {
+    "anno": 2007,
+    "data": null,
+    "citta": "Essen",
+    "motto": "Love is everywhere",
+    "presenze_dichiarate": 1200000
+   },
+   {
+    "anno": 2008,
+    "data": "2008-07-19",
+    "citta": "Dortmund",
+    "motto": "Highway to Love",
+    "presenze_dichiarate": 1600000
+   },
+   {
+    "anno": 2009,
+    "data": null,
+    "citta": "Bochum",
+    "motto": "annullata",
+    "presenze_dichiarate": null
+   },
+   {
+    "anno": 2010,
+    "data": "2010-07-24",
+    "citta": "Duisburg",
+    "motto": "The Art of Love",
+    "presenze_dichiarate": 1400000
+   }
+  ],
+  "note_per_anno": {
+   "1989": "Kurfürstendamm, circa 150 persone e un furgone VW (RA, taz 1996).",
+   "1995": "34 carri sul Kurfürstendamm (taz 1996).",
+   "1996": "Si sposta dal Kurfürstendamm al Tiergarten: da Ernst-Reuter-Platz alla Porta di Brandeburgo e ritorno alla Siegessäule (taz, 15/6/1996).",
+   "1999": "Record di 1,5 milioni sulla Straße des 17. Juni (German History in Documents and Images).",
+   "2001": "Data spostata all'ultimo; il 12/7/2001 la Corte costituzionale conferma che non è una manifestazione.",
+   "2004": "Annullata per i costi; al suo posto un ridotto 'Love Weekend'.",
+   "2006": "Ritorno con lo sponsor McFit; ultima edizione a Berlino.",
+   "2010": "Duisburg: 21 morti nella calca."
+  },
+  "fonti_note": [
+   "https://ja.ra.co/dj/dr.motte/biography",
+   "https://taz.de/Friede-Freude-Eierkuchen/!1452276/",
+   "https://germanhistorydocs.org/en/a-new-germany-1990-2023/the-love-parade-in-berlin-july-10-1999",
+   "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2001/bvg01-074.html",
+   "https://en.wikipedia.org/wiki/Love_Parade_disaster"
+  ]
+ },
+ "mayday": {
+  "fonte": "https://en.wikipedia.org/wiki/Mayday_(music_festival)",
+  "nota": "Nato il 14/12/1991 come festa di raccolta fondi per salvare DT64, la radio giovanile della RDT minacciata di chiusura: 'Mayday' è il segnale di soccorso. Edizioni tedesche fino al 2000 (la tabella prosegue fino al 2009 a Dortmund, con 17.000–25.000 presenze, e all'estero). L'edizione Berlino 1994 durò due giorni (25–26/11).",
+  "edizioni": [
+   {
+    "data": "1991-12-14",
+    "sede": "Halle Weißensee",
+    "citta": "Berlino",
+    "motto": "Best of House and Techno '91",
+    "presenze": 5000
+   },
+   {
+    "data": "1992-04-30",
+    "sede": "Eis- und Schwimmstadion",
+    "citta": "Colonia",
+    "motto": "A New Chapter of House and Techno",
+    "presenze": 12000
+   },
+   {
+    "data": "1992-12-12",
+    "sede": "Halle Weißensee",
+    "citta": "Berlino",
+    "motto": "Forward Ever, Backward Never",
+    "presenze": 7000
+   },
+   {
+    "data": "1993-04-30",
+    "sede": "Westfalenhallen",
+    "citta": "Dortmund",
+    "motto": "The Judgement Day",
+    "presenze": 16000
+   },
+   {
+    "data": "1993-12-11",
+    "sede": "Halle Weißensee",
+    "citta": "Berlino",
+    "motto": "The Religion",
+    "presenze": 6000
+   },
+   {
+    "data": "1994-04-30",
+    "sede": "Westfalenhallen",
+    "citta": "Dortmund",
+    "motto": "Rave Olympia",
+    "presenze": 24000
+   },
+   {
+    "data": "1994-11-25",
+    "sede": "Deutschlandhalle",
+    "citta": "Berlino",
+    "motto": "The Raving Society (We Are Different)",
+    "presenze": 32000
+   },
+   {
+    "data": "1995-04-30",
+    "sede": "Westfalenhallen",
+    "citta": "Dortmund",
+    "motto": "Reformation",
+    "presenze": 22000
+   },
+   {
+    "data": "1995-12-16",
+    "sede": "Festhalle",
+    "citta": "Francoforte",
+    "motto": "The Great Coalition",
+    "presenze": 18000
+   },
+   {
+    "data": "1996-04-30",
+    "sede": "Westfalenhallen",
+    "citta": "Dortmund",
+    "motto": "The Day X",
+    "presenze": 20000
+   },
+   {
+    "data": "1996-12-14",
+    "sede": null,
+    "citta": "Berlino",
+    "motto": "Life on Mars",
+    "presenze": 8000
+   },
+   {
+    "data": "1997-04-30",
+    "sede": "Westfalenhallen",
+    "citta": "Dortmund",
+    "motto": "Sonic Empire",
+    "presenze": 18000
+   },
+   {
+    "data": "1998-04-30",
+    "sede": "Westfalenhallen",
+    "citta": "Dortmund",
+    "motto": "Save the Robots",
+    "presenze": 20000
+   },
+   {
+    "data": "1999-04-30",
+    "sede": "Westfalenhallen",
+    "citta": "Dortmund",
+    "motto": "Soundtropolis",
+    "presenze": 20000
+   },
+   {
+    "data": "2000-04-30",
+    "sede": "Westfalenhallen",
+    "citta": "Dortmund",
+    "motto": "Datapop",
+    "presenze": 20000
+   }
+  ]
+ },
+ "economia_club": {
+  "fonte": "https://www.clubcommission.de/wp-content/uploads/sites/2/2019/10/club-culture-study.pdf",
+  "titolo": "Clubcommission Berlin, studio sulla cultura dei club (2019)",
+  "club": 226,
+  "organizzatori": 54,
+  "attori_informali": ">400",
+  "turisti_club_anno": 3000000,
+  "anno_turisti": 2017,
+  "permanenza_media_giorni": 2.4,
+  "spesa_giornaliera_eur": 205,
+  "fatturato_turisti_eur": 1480000000,
+  "fatturato_diretto_eur": 168000000,
+  "anno_fatturato": 2017,
+  "addetti": 9040,
+  "anno_addetti": 2018,
+  "quota_ospiti_berlinesi": 0.61,
+  "nota": "Indagine ottobre 2018–gennaio 2019; risposte da 75 dei 251 club e organizzatori contattati (30%)."
+ },
+ "sanita": {
+  "titolo": "Morti per droga (Drogentote)",
+  "berlino": {
+   "serie": {
+    "2021": 223,
+    "2022": 230,
+    "2023": 271,
+    "2024": 294,
+    "2025": 300
+   },
+   "fonti": {
+    "2021": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-16328.pdf",
+    "2022": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-16328.pdf",
+    "2023": "https://www.berliner-zeitung.de/article/neue-statistik-so-viele-drogentote-gab-es-2024-in-deutschland-und-in-berlin-2339004",
+    "2024": "https://www.berliner-zeitung.de/article/neue-statistik-so-viele-drogentote-gab-es-2024-in-deutschland-und-in-berlin-2339004",
+    "2025": "https://www.tagesspiegel.de/berlin/zahl-der-berliner-drogentoten-auf-neuem-hochststand-was-daten-der-polizei-uber-sie-verraten-15808093.html"
+   },
+   "nota": "Per Berlino ho trovato solo gli anni dal 2021. Il Tagesspiegel scrive che prima dei primi anni 2000 non ci sono cifre affidabili: nel grafico gli anni 1989–2020 restano vuoti."
+  },
+  "germania": {
+   "serie": {
+    "1989": 991,
+    "1990": 1491,
+    "1991": 2125,
+    "1992": 2099,
+    "1993": 1738,
+    "1994": 1624,
+    "1995": 1565,
+    "1996": 1712,
+    "1997": 1501,
+    "1998": 1674,
+    "1999": 1812,
+    "2000": 2030,
+    "2001": 1835,
+    "2002": 1513,
+    "2003": 1477,
+    "2004": 1385,
+    "2005": 1326,
+    "2006": 1296,
+    "2007": 1394,
+    "2008": 1449,
+    "2024": 2137
+   },
+   "fonte": "https://drogen-wissen.de/DRUGS/DW_GE/statistik.shtml",
+   "fonte_2024": "https://www.berliner-zeitung.de/article/neue-statistik-so-viele-drogentote-gab-es-2024-in-deutschland-und-in-berlin-2339004",
+   "nota": "Fonte secondaria che cita la rivista Blutalkohol (fino al 1999) e la statistica di polizia PKS (dal 2000). Fino al 1990 solo Germania Ovest; 1991 Länder occidentali più tutta Berlino; dal 1992 tutta la Germania. Anni 2009–2023 da raccogliere dalla fonte primaria (BKA / Drogenbeauftragter)."
+  },
+  "avvertenza": "Questi dati riguardano tutte le morti per droga, non il pubblico dei club: nel sito vanno presentati come contesto, senza suggerire un legame diretto con la techno."
+ },
+ "legami": [
+  {
+   "persona": "Dimitri Hegemann",
+   "dove": "Berlin Atonal",
+   "tipo": "evento",
+   "da": 1982,
+   "a": 1990,
+   "ruolo": "direttore",
+   "fonte": "https://en.wikipedia.org/wiki/Berlin_Atonal"
+  },
+  {
+   "persona": "Dimitri Hegemann",
+   "dove": "Ufo",
+   "tipo": "club",
+   "da": 1988,
+   "a": 1990,
+   "ruolo": "fondatore (Interfisch)",
+   "fonte": "https://en.wikipedia.org/wiki/Tresor_(club)"
+  },
+  {
+   "persona": "Dimitri Hegemann",
+   "dove": "Tresor",
+   "tipo": "club",
+   "da": 1991,
+   "a": 2026,
+   "ruolo": "fondatore",
+   "fonte": "https://en.wikipedia.org/wiki/Tresor_(club)"
+  },
+  {
+   "persona": "Regina Baer",
+   "dove": "Tresor",
+   "tipo": "club",
+   "da": 1991,
+   "a": 2005,
+   "ruolo": "cofondatrice e gestrice",
+   "fonte": "https://www.nme.com/news/music/co-founder-of-berlin-nightclubs-tresor-and-kraftwerk-regina-baer-has-died-3279739"
+  },
+  {
+   "persona": "Tanith",
+   "dove": "Ufo",
+   "tipo": "club",
+   "da": 1988,
+   "a": 1990,
+   "ruolo": "DJ resident",
+   "fonte": "https://en.wikipedia.org/wiki/Tanith_(DJ)",
+   "verifica": "Anno d'inizio della residenza non indicato: si usa l'apertura dell'Ufo."
+  },
+  {
+   "persona": "Tanith",
+   "dove": "Tresor",
+   "tipo": "club",
+   "da": 1991,
+   "a": 1991,
+   "ruolo": "DJ resident dall'apertura",
+   "fonte": "https://en.wikipedia.org/wiki/Tanith_(DJ)",
+   "verifica": "Anno di fine non indicato."
+  },
+  {
+   "persona": "Tanith",
+   "dove": "Low Spirit",
+   "tipo": "etichetta",
+   "da": 1991,
+   "a": 1995,
+   "ruolo": "artista",
+   "fonte": "https://en.wikipedia.org/wiki/Tanith_(DJ)",
+   "verifica": "Anno d'inizio non indicato."
+  },
+  {
+   "persona": "Dr. Motte",
+   "dove": "Love Parade",
+   "tipo": "evento",
+   "da": 1989,
+   "a": 2006,
+   "ruolo": "fondatore",
+   "fonte": "https://en.wikipedia.org/wiki/Love_Parade"
+  },
+  {
+   "persona": "Dr. Motte",
+   "dove": "MFS",
+   "tipo": "etichetta",
+   "da": 1993,
+   "a": 1993,
+   "ruolo": "artista (030 feat. Dr. Motte, Ki)",
+   "fonte": "https://en.wikipedia.org/wiki/MFS_(label)"
+  },
+  {
+   "persona": "Dr. Motte",
+   "dove": "Rave The Planet",
+   "tipo": "evento",
+   "da": 2020,
+   "a": 2026,
+   "ruolo": "cofondatore",
+   "fonte": "https://direct.djmag.com/news/200000-people-attend-berlins-rave-planet-parade"
+  },
+  {
+   "persona": "WestBam",
+   "dove": "Low Spirit",
+   "tipo": "etichetta",
+   "da": 1986,
+   "a": 2007,
+   "ruolo": "cofondatore",
+   "fonte": "https://en.wikipedia.org/wiki/Low_Spirit"
+  },
+  {
+   "persona": "WestBam",
+   "dove": "Mayday",
+   "tipo": "evento",
+   "da": 1991,
+   "a": 2013,
+   "ruolo": "inni con Klaus Jankuhn (Members of Mayday)",
+   "fonte": "https://en.wikipedia.org/wiki/Members_of_Mayday"
+  },
+  {
+   "persona": "WestBam",
+   "dove": "Love Parade",
+   "tipo": "evento",
+   "da": 1997,
+   "a": 2008,
+   "ruolo": "autore degli inni",
+   "fonte": "https://en.wikipedia.org/wiki/WestBam"
+  },
+  {
+   "persona": "Marusha",
+   "dove": "DT64 (radio)",
+   "tipo": "radio",
+   "da": 1991,
+   "a": 1993,
+   "ruolo": "conduttrice di Dancehall",
+   "fonte": "https://en.wikipedia.org/wiki/Marusha",
+   "verifica": "Anno di chiusura di DT64 da confermare."
+  },
+  {
+   "persona": "Paul van Dyk",
+   "dove": "Tresor",
+   "tipo": "club",
+   "da": 1991,
+   "a": 1991,
+   "ruolo": "primo DJ set",
+   "fonte": "https://en.wikipedia.org/wiki/Paul_van_Dyk"
+  },
+  {
+   "persona": "Paul van Dyk",
+   "dove": "E-Werk",
+   "tipo": "club",
+   "da": 1993,
+   "a": 1997,
+   "ruolo": "resident Dubmission",
+   "fonte": "https://en.wikipedia.org/wiki/E-Werk_(Berlin)",
+   "verifica": "Anni della residenza non indicati: si usano quelli del club."
+  },
+  {
+   "persona": "Paul van Dyk",
+   "dove": "MFS",
+   "tipo": "etichetta",
+   "da": 1993,
+   "a": 1998,
+   "ruolo": "artista",
+   "fonte": "https://en.wikipedia.org/wiki/Paul_van_Dyk"
+  },
+  {
+   "persona": "Ellen Allien",
+   "dove": "Bunker",
+   "tipo": "club",
+   "da": 1992,
+   "a": 1996,
+   "ruolo": "DJ resident",
+   "fonte": "https://en.wikipedia.org/wiki/Ellen_Allien",
+   "verifica": "Anno di fine non indicato: si usa la chiusura del Bunker."
+  },
+  {
+   "persona": "Ellen Allien",
+   "dove": "Tresor",
+   "tipo": "club",
+   "da": 1992,
+   "a": 1992,
+   "ruolo": "DJ resident",
+   "fonte": "https://en.wikipedia.org/wiki/Ellen_Allien",
+   "verifica": "Anno di fine non indicato."
+  },
+  {
+   "persona": "Ellen Allien",
+   "dove": "E-Werk",
+   "tipo": "club",
+   "da": 1993,
+   "a": 1997,
+   "ruolo": "DJ resident",
+   "fonte": "https://en.wikipedia.org/wiki/Ellen_Allien",
+   "verifica": "La pagina dice dal 1992, ma l'E-Werk apre nel 1993."
+  },
+  {
+   "persona": "Ellen Allien",
+   "dove": "BPitch Control",
+   "tipo": "etichetta",
+   "da": 1999,
+   "a": 2026,
+   "ruolo": "fondatrice",
+   "fonte": "https://en.wikipedia.org/wiki/Ellen_Allien"
+  },
+  {
+   "persona": "Mark Ernestus",
+   "dove": "Hard Wax",
+   "tipo": "negozio",
+   "da": 1989,
+   "a": 2026,
+   "ruolo": "fondatore",
+   "fonte": "https://en.wikipedia.org/wiki/Hard_Wax"
+  },
+  {
+   "persona": "Mark Ernestus",
+   "dove": "Basic Channel",
+   "tipo": "etichetta",
+   "da": 1993,
+   "a": 2014,
+   "ruolo": "cofondatore",
+   "fonte": "https://en.wikipedia.org/wiki/Basic_Channel",
+   "verifica": "Ultima uscita BC-CD nel 2014."
+  },
+  {
+   "persona": "Moritz von Oswald",
+   "dove": "Tresor",
+   "tipo": "etichetta",
+   "da": 1993,
+   "a": 1993,
+   "ruolo": "produttore interno",
+   "fonte": "https://en.wikipedia.org/wiki/Basic_Channel",
+   "verifica": "Anni non indicati."
+  },
+  {
+   "persona": "Moritz von Oswald",
+   "dove": "Basic Channel",
+   "tipo": "etichetta",
+   "da": 1993,
+   "a": 2014,
+   "ruolo": "cofondatore",
+   "fonte": "https://en.wikipedia.org/wiki/Basic_Channel"
+  },
+  {
+   "persona": "Paul Kalkbrenner",
+   "dove": "BPitch Control",
+   "tipo": "etichetta",
+   "da": 1999,
+   "a": 2008,
+   "ruolo": "artista",
+   "fonte": "https://en.wikipedia.org/wiki/Paul_Kalkbrenner",
+   "verifica": "Uscita nel 2008 o nel 2009: la pagina dà entrambe."
+  },
+  {
+   "persona": "Marcel Dettmann",
+   "dove": "Hard Wax",
+   "tipo": "negozio",
+   "da": 2002,
+   "a": 2012,
+   "ruolo": "commesso",
+   "fonte": "https://en.wikipedia.org/wiki/Marcel_Dettmann"
+  },
+  {
+   "persona": "Marcel Dettmann",
+   "dove": "Ostgut Ton",
+   "tipo": "etichetta",
+   "da": 2010,
+   "a": 2013,
+   "ruolo": "artista (Dettmann, Dettmann II)",
+   "fonte": "https://en.wikipedia.org/wiki/Marcel_Dettmann"
+  },
+  {
+   "persona": "Marcel Dettmann",
+   "dove": "Berghain",
+   "tipo": "club",
+   "da": 2005,
+   "a": 2026,
+   "ruolo": "DJ resident",
+   "fonte": "https://en.wikipedia.org/wiki/Berghain",
+   "verifica": "Anno d'inizio non indicato: primi anni di Ostgut Ton."
+  },
+  {
+   "persona": "Ben Klock",
+   "dove": "Berghain",
+   "tipo": "club",
+   "da": 2005,
+   "a": 2026,
+   "ruolo": "DJ resident",
+   "fonte": "https://en.wikipedia.org/wiki/Ostgut_Ton",
+   "verifica": "Anno d'inizio non indicato: tra le prime uscite di Ostgut Ton (2005)."
+  },
+  {
+   "persona": "Ben Klock",
+   "dove": "Klockworks",
+   "tipo": "etichetta",
+   "da": 2006,
+   "a": 2026,
+   "ruolo": "fondatore",
+   "fonte": "https://en.wikipedia.org/wiki/Ben_Klock"
+  },
+  {
+   "persona": "Carsten Klemann",
+   "dove": "Ostgut",
+   "tipo": "club",
+   "da": 1998,
+   "a": 2003,
+   "ruolo": "DJ resident",
+   "fonte": "https://mixmag.net/read/carsten-klemann-watergate-panorama-bar-died-news",
+   "verifica": "Anni non indicati: si usano quelli del club."
+  },
+  {
+   "persona": "Carsten Klemann",
+   "dove": "Watergate",
+   "tipo": "club",
+   "da": 2002,
+   "a": 2022,
+   "ruolo": "DJ resident",
+   "fonte": "https://mixmag.net/read/carsten-klemann-watergate-panorama-bar-died-news"
+  },
+  {
+   "persona": "Nico Stojan",
+   "dove": "Bar 25",
+   "tipo": "club",
+   "da": 2003,
+   "a": 2010,
+   "ruolo": "DJ resident",
+   "fonte": "https://electronicgroove.com/german-dj-and-producer-nico-stojan-has-passed-away/",
+   "verifica": "Anni non indicati: si usano quelli del club."
+  },
+  {
+   "persona": "Moderat",
+   "dove": "BPitch Control",
+   "tipo": "etichetta",
+   "da": 2002,
+   "a": 2013,
+   "ruolo": "artisti",
+   "fonte": "https://en.wikipedia.org/wiki/Moderat",
+   "verifica": "Anni con l'etichetta non indicati."
+  }
+ ]
+}

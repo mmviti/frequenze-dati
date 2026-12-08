@@ -1,0 +1,15 @@
+{
+ "id": "rock-and-roll",
+ "titolo_di_lavoro": null,
+ "perimetro": "Il rock and roll di Memphis attorno alla Sun Records, da 'Rocket 88' (1951) all'uscita di Jerry Lee Lewis dalla Sun (1963), con il cuore nel 1954–1958",
+ "raccolti_il": "2026-12-07",
+ "nota": "Ogni valore ha la sua fonte. Picchi UK e settimane controllati su officialcharts.com (campo fonte_uk). Picchi USA dalle discografie e dalle pagine Wikipedia delle canzoni: billboard.com non si apre da qui. Prima dell'agosto 1958 Billboard aveva più classifiche (Best Sellers in Stores, Most Played by Jockeys, Most Played in Juke Boxes, Top 100): le discografie danno un solo numero senza dire quale, e alcune pagine scrivono 'Hot 100' anche per il 1956–57. Certificazioni RIAA e BPI dalle tabelle Wikipedia: riaa.com e bpi.co.uk non sono raggiungibili da qui. picco_*_b è il picco del lato B. Seconda passata del 7/12/2026: tour UK di Lewis (History.com), date e picchi dei singoli 1958–60 di Presley dalle pagine delle canzoni, primo singolo Columbia di Cash, matrici Chess di Rocket 88 (DAHR), coordinate di Sun Studio, Graceland e Overton Park.",
+ "fonti_uk": {
+  "elvis": "https://www.officialcharts.com/artist/13107/elvis-presley/",
+  "lewis": "https://officialcharts.com/artist/5182/jerry-lee-lewis",
+  "perkins": "https://officialcharts.com/songs/carl-perkins-blue-suede-shoes",
+  "cash": "https://officialcharts.com/artist/_/Johnny%20Cash",
+  "orbison": "https://officialcharts.com/artist/_/Roy%20Orbison"
+ },
+ "luoghi_nota": "Sun Studio, Graceland e Overton Park hanno le coordinate delle pagine Wikipedia (campo fonte_coord). Le altre sono approssimate dall'indirizzo o dal centro della città, senza fonte cartografica: servono solo a disegnare la mappa."
+}

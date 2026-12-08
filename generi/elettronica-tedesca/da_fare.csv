@@ -1,0 +1,35 @@
+id,tipo,testo,stato,fonti
+d01,discordanza,"Phaedra in Germania: La discografia Wikipedia dà GER 96, ma su offiziellecharts.de quel 96 è la ristampa del 25/4/2025: nel 1974 Phaedra non entrò in classifica (circa 6.000 copie in Germania).",aperto,wp-tangerine-dream-discography;gfk-offizielle-charts-artist-search-tangerine-dream-do-searc;wp-phaedra-album
+d02,discordanza,"Die Mensch-Maschine nel Regno Unito: Wikipedia: 53 nel 1978, 9 nel febbraio 1982. Officialcharts.com: un solo ingresso dal 20/5/1978, picco 9, 13 settimane.",aperto,wp-the-man-machine;occ-kraftwerk
+d03,discordanza,"Data di Die Mensch-Maschine: Infobox 28/4/1978, testo 19/5/1978.",aperto,wp-the-man-machine
+d04,discordanza,Ralf und Florian: Ottobre 1973 (pagina dell'album) o novembre 1973 (discografia).,aperto,wp-ralf-und-florian;wp-kraftwerk-discography
+d05,discordanza,Kraftwerk 2: Wikipedia: uscita gennaio 1972; offiziellecharts.de: ingresso il 15/12/1971.,aperto,wp-kraftwerk-discography;gfk-offizielle-charts-artist-search-kraftwerk-do-search-do
+d06,discordanza,"Settimane di Autobahn in Germania: offiziellecharts.de 9 settimane, chartsurfer.de 30.",aperto,gfk-offizielle-charts-artist-search-kraftwerk-do-search-do;chartsurfer-pge
+d07,discordanza,Singolo Autobahn negli USA: Billboard Hot 100: 25 (Wikipedia); Rolling Stone del 3/7/1975 scrive 'Top 20'.,aperto,wp-kraftwerk-discography;rollingstone-germanys-kraftwerk-metal-of-the-road-245994
+d08,discordanza,"Trans Europa Express negli USA: Tabella 119, testo 117.",aperto,wp-trans-europe-express-album
+d09,discordanza,"Pocket Calculator nel Regno Unito: 38 nella pagina di Computer World, 39 su officialcharts.com.",aperto,wp-computer-world;occ-kraftwerk
+d10,discordanza,"Vendite di Neu!: 30.000 copie (pagina della band, Klaus Dinger) o circa 35.000 (pagina dell'album).",aperto,wp-neu;wp-neu-album
+d11,discordanza,Morte di Conny Plank: 5/12/1987 (Wikipedia) o 18/12/1987 (Grönland).,aperto,wp-conny-plank;groenland-conny-plank-2
+d12,discordanza,"Studio di Conny Plank: Wolperath, 35 km a sud-est di Colonia (Grönland) o 'periferia sud di Colonia' (Wikipedia).",aperto,wp-conny-plank;groenland-conny-plank-2
+d13,discordanza,Causa di morte di Klaus Schulze: Wikipedia: anni di malattia renale e dialisi. Rolling Stone: lunga malattia non specificata.,aperto,wp-klaus-schulze;rollingstone-klaus-schulze-electronic-music-pioneer-dead-obi
+d14,discordanza,Causa di morte di Damo Suzuki: Pagina dei Can: cancro. Pagina di Suzuki: nessuna causa dichiarata.,aperto,wp-can-band;wp-damo-suzuki
+d15,discordanza,Fondazione di La Düsseldorf: 1975 (pagina della band); la pagina di Klaus Dinger parla di piccoli concerti già dopo Neu! 2 (1973).,aperto,wp-la-dusseldorf;wp-klaus-dinger
+d16,discordanza,Fondazione di Brain: Infobox 1972; il testo dice che i fondatori lasciarono Ohr a metà 1971 per crearla.,aperto,wp-brain-records
+d17,discordanza,Kling Klang: Testo: dal 1970. Infobox: 1975 (anno dell'etichetta Kling Klang).,aperto,wp-kling-klang-studio
+d18,discordanza,Malcolm Mooney: Testo: ultime registrazioni dicembre 1969; infobox: 1968–1970.,aperto,wp-can-band
+d19,discordanza,"Christopher Franke: Infobox 1970–1987, testo: lascia nel 1988.",aperto,wp-tangerine-dream
+d20,discordanza,Future Days: Uscita 1/8/1973 ma sessioni descritte fino a inizio settembre 1973.,aperto,wp-future-days-album
+d21,discordanza,"Viva di La Düsseldorf: Oltre 150.000 copie in Germania secondo Wikipedia, ma nessun ingresso nella classifica ufficiale tedesca.",aperto,wp-klaus-dinger;gfk-offizielle-charts-artist-search-la-d-c3-bcsseldorf-do-se
+r01,da_raccogliere,Certificazioni tedesche (BVMI): il database di musikindustrie.de non si apre da qui; Die Mensch-Maschine ha 150.000 copie in Germania senza livello.,aperto,
+r02,da_raccogliere,"Certificazioni BPI: bpi.co.uk non si apre da qui; valori BPI da Wikipedia, da ricontrollare (Phaedra Oro, Rubycon Argento).",aperto,
+r03,da_raccogliere,Picchi Billboard: billboard.com non consultato; valori USA da Wikipedia.,aperto,
+r04,da_raccogliere,"Classifica tedesca anni '70: offiziellecharts.de ha solo Kraftwerk, Can (Tago Mago 38, Spoon 6) e Tangerine Dream dal 1982. Neu!, Cluster, Harmonia, La Düsseldorf, Faust, Schulze e Ash Ra Tempel non hanno ingressi negli anni '70.",aperto,
+r05,da_raccogliere,"Giorno esatto di uscita di molti album: Kraftwerk 1970–1977, quasi tutti i Can, Neu! 2, Tangerine Dream 1971–1973, Cluster, Harmonia, La Düsseldorf, Faust, Amon Düül II, Ash Ra Tempel, Schulze.",aperto,
+r06,da_raccogliere,"Etichette mancanti: Cluster & Eno, After the Heat, Grosses Wasser, Klopfzeichen, album di Ash Ra Tempel, Schulze e Amon Düül II, Landed e Flow Motion dei Can, Sorcerer (TD), Tracks and Traces (1997).",aperto,
+r07,da_raccogliere,Strumenti dei Faust non indicati nella fonte.,aperto,
+r08,da_raccogliere,"Morti senza causa: Löhe, Schell, Herkenberg, Sosna, Thomas Dinger, Enke, Leopold, Nettelbeck, Meid, Johnson, Göttsching, Kübler. Date esatte mancanti per Löhe, Schell, Herkenberg, Johnson, Kübler.",aperto,
+r09,da_raccogliere,Date del primo tour americano dei Kraftwerk (1975).,aperto,
+r10,da_raccogliere,Programma degli Essener Songtage 1968 (gruppi tedeschi presenti).,aperto,
+r11,da_raccogliere,"Coordinate precise: Forst, Wümme, Wolperath e Weilerswist approssimate; Star-Studio, Windrose, Blow Up, Sporthalle e Musicland senza coordinate.",aperto,
+r12,da_raccogliere,Settimana esatta del n.1 UK di The Model / Computer Love (Wikipedia cita la classifica del 6/2/1982).,aperto,
+r13,da_raccogliere,Verifica del presunto divieto papale dopo il concerto di Reims (fonte amatoriale).,aperto,

@@ -1,0 +1,196 @@
+{
+ "passaggi": [
+  {
+   "persona": "Kirk Hammett",
+   "da": "exodus",
+   "a": "metallica",
+   "anno": 1983
+  },
+  {
+   "persona": "Jeff Andrews",
+   "da": "exodus",
+   "a": "possessed",
+   "anno": 1983
+  },
+  {
+   "persona": "Steve \"Zetro\" Souza",
+   "da": "testament",
+   "a": "exodus",
+   "anno": 1986
+  },
+  {
+   "persona": "Robb Flynn",
+   "da": "forbidden",
+   "a": "violence",
+   "anno": 1986
+  },
+  {
+   "persona": "Paul Baloff",
+   "da": "exodus",
+   "a": "heathen",
+   "anno": 1988
+  },
+  {
+   "persona": "Perry Strickland",
+   "da": "violence",
+   "a": "exodus",
+   "anno": 1989,
+   "nota": "sostituto in tour"
+  },
+  {
+   "persona": "Glen Alvelais",
+   "da": "forbidden",
+   "a": "testament",
+   "anno": 1992
+  },
+  {
+   "persona": "Paul Bostaph",
+   "da": "forbidden",
+   "a": "testament",
+   "anno": 1992
+  },
+  {
+   "persona": "John Tempesta",
+   "da": "exodus",
+   "a": "testament",
+   "anno": 1993
+  },
+  {
+   "persona": "Steve Di Giorgio",
+   "da": "sadus",
+   "a": "testament",
+   "anno": 1998
+  },
+  {
+   "persona": "Lee Altus",
+   "da": "heathen",
+   "a": "exodus",
+   "anno": 2005
+  },
+  {
+   "persona": "Paul Bostaph",
+   "da": "forbidden",
+   "a": "exodus",
+   "anno": 2005
+  },
+  {
+   "persona": "Dave Mustaine",
+   "da": "metallica",
+   "a": "megadeth",
+   "anno": 1983
+  },
+  {
+   "persona": "Kerry King",
+   "da": "slayer",
+   "a": "megadeth",
+   "anno": 1984,
+   "nota": "cinque concerti"
+  },
+  {
+   "persona": "Paul Bostaph",
+   "da": "forbidden",
+   "a": "slayer",
+   "anno": 1992
+  },
+  {
+   "persona": "Gary Holt",
+   "da": "exodus",
+   "a": "slayer",
+   "anno": 2011
+  }
+ ],
+ "stampa_radio": [
+  {
+   "nome": "Metal Mania",
+   "tipo": "fanzine",
+   "curatore": "Ron Quintana",
+   "nota": "Copre metal e punk di San Francisco; dalla lista di nomi scartati viene «Metallica». Anni e numeri da raccogliere.",
+   "fonte": "https://www.loudersound.com/features/bonded-by-blood-the-birth-of-the-bay-area-thrash-scene"
+  },
+  {
+   "nome": "KUSF",
+   "tipo": "radio universitaria (University of San Francisco)",
+   "curatore": "Ron Quintana (DJ)",
+   "nota": "Secondo Quintana, KUSF e KALX trasmettevano metal estremo già nel 1982. Nome del programma (Rampage Radio) visto solo in titoli di ricerca: da verificare.",
+   "fonte": "https://www.loudersound.com/features/bonded-by-blood-the-birth-of-the-bay-area-thrash-scene"
+  }
+ ],
+ "tour": [
+  {
+   "nome": "Damage, Inc. Tour",
+   "band": [
+    "metallica"
+   ],
+   "da": "1986-03",
+   "a": "1987-02",
+   "nota": "Di supporto a Ozzy Osbourne negli USA fino ad agosto 1986; tappa europea con Anthrax interrotta dalla morte di Burton.",
+   "fonte": "https://en.wikipedia.org/wiki/Master_of_Puppets"
+  },
+  {
+   "nome": "Clash of the Titans (Europa)",
+   "band": [
+    "testament"
+   ],
+   "da": "1990-09-22",
+   "a": "1990-10-14",
+   "altri": [
+    "Megadeth",
+    "Slayer",
+    "Suicidal Tendencies"
+   ],
+   "date": 18,
+   "fonte": "https://en.wikipedia.org/wiki/Clash_of_the_Titans_(tour)"
+  },
+  {
+   "nome": "Clash of the Titans (Nord America)",
+   "band": [],
+   "da": "1991-05-16",
+   "a": "1991-07-14",
+   "altri": [
+    "Megadeth",
+    "Slayer",
+    "Anthrax",
+    "Alice in Chains"
+   ],
+   "nota": "Death Angel, Exodus e Testament furono considerati ma non parteciparono.",
+   "fonte": "https://en.wikipedia.org/wiki/Clash_of_the_Titans_(tour)"
+  }
+ ],
+ "salute": [
+  {
+   "persona": "Jeff Becerra",
+   "band": "possessed",
+   "data": "1989",
+   "evento": "colpito da due proiettili in una rapina dopo aver comprato sigarette; paralizzato dal petto in giù",
+   "fonte": "https://en.wikipedia.org/wiki/Possessed_(band)"
+  },
+  {
+   "persona": "Andy Galeon",
+   "band": "deathangel",
+   "data": "1990",
+   "evento": "ferito gravemente nell'incidente del bus in Arizona; oltre un anno di recupero",
+   "fonte": "https://en.wikipedia.org/wiki/Death_Angel"
+  },
+  {
+   "persona": "Chuck Billy",
+   "band": "testament",
+   "data": "2001",
+   "evento": "seminoma a cellule germinali, curato; guarito nel 2002",
+   "fonte": "https://en.wikipedia.org/wiki/Testament_(band)"
+  },
+  {
+   "persona": "Tom Hunting",
+   "band": "exodus",
+   "data": "2021-04-13",
+   "evento": "diagnosi di carcinoma squamoso dello stomaco",
+   "fonte": "https://en.wikipedia.org/wiki/Exodus_(American_band)"
+  },
+  {
+   "persona": "Sean Killian",
+   "band": "violence",
+   "data": "2017",
+   "evento": "cirrosi epatica al quarto stadio; benefit il 20/1/2018; recupero annunciato a novembre 2018",
+   "fonte": "https://en.wikipedia.org/wiki/Vio-lence"
+  }
+ ]
+}

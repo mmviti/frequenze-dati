@@ -1,0 +1,40 @@
+id,gruppo,formato,titolo,lato_b,data,etichetta,tipo,produttore,studio,registrazione,nota,discordanza,verifica,stato,fonti,extra
+korn-korn-1994,korn,album,Korn,,1994-10-11,Immortal/Epic,,Ross Robinson,Indigo Ranch,,,La discografia Wikipedia dà n. 181 nel Regno Unito; Official Charts non registra l'album (tiene solo le prime 100 posizioni).,,discordanza,wp-korn-album,
+korn-life-is-peachy-1996,korn,album,Life Is Peachy,,1996-10-15,Immortal/Epic,,Ross Robinson,Indigo Ranch,,,,,verificato,wp-life-is-peachy,"{""prima_settimana"": 106000}"
+korn-follow-the-leader-1998,korn,album,Follow the Leader,,1998-08-18,Immortal/Epic,,Steve Thompson; Toby Wright,NRG,,,,,verificato,wp-follow-the-leader-korn-album,"{""prima_settimana"": 268000}"
+korn-issues-1999,korn,album,Issues,,1999-11-16,Immortal/Epic,,Brendan O'Brien,A&M; Southern Tracks,,,,Wikipedia scrive «575.000 copie» senza dire che è la prima settimana.,da_verificare,wp-issues-korn-album,"{""prima_settimana"": 575000}"
+korn-untouchables-2002,korn,album,Untouchables,,2002-06-11,Immortal/Epic,,Michael Beinhorn,Conway; The Village,,Costo di registrazione stimato in 3 milioni di dollari; uscito in rete due mesi prima.,,,verificato,wp-untouchables-album,"{""prima_settimana"": 495991}"
+korn-take-a-look-in-the-mirror-2003,korn,album,Take a Look in the Mirror,,2003-11-21,Immortal/Epic,,Jonathan Davis; Frank Filipetti,,,,"Il testo della pagina dice esordio al n. 19, la tabella dà picco n. 9.",,discordanza,wp-take-a-look-in-the-mirror,"{""prima_settimana"": 179000}"
+korn-see-you-on-the-other-side-2005,korn,album,See You on the Other Side,,2005-12-06,Virgin,,,,,,,,verificato,wp-korn-discography,
+deftones-adrenaline-1995,deftones,album,Adrenaline,,1995-10-03,Maverick,,Terry Date; Ross Robinson (Fist),Bad Animals; Sound City,,Mai nella Billboard 200: n. 23 nella Heatseekers.,,,verificato,wp-adrenaline-album,
+deftones-around-the-fur-1997,deftones,album,Around the Fur,,1997-10-28,Maverick,,Terry Date,Studio Litho,,,,,verificato,wp-around-the-fur,"{""prima_settimana"": 43000}"
+deftones-white-pony-2000,deftones,album,White Pony,,2000-06-20,Maverick,,Terry Date,The Plant; Larrabee,,Esordio n. 3 dietro Britney Spears ed Eminem; Grammy 2001 per Elite.,,,verificato,wp-white-pony,"{""prima_settimana"": 178000}"
+deftones-deftones-2003,deftones,album,Deftones,,2003-05-20,Maverick,,Terry Date,Larrabee; Studio X; The Spot,,Esordio n. 2 dietro 14 Shades of Grey degli Staind.,,,verificato,wp-deftones-album,"{""prima_settimana"": 167000}"
+deftones-saturday-night-wrist-2006,deftones,album,Saturday Night Wrist,,2006-10-31,Maverick,,,,,,,,verificato,wp-deftones-discography,
+limp-three-dollar-bill-y-all-1997,limp,album,"Three Dollar Bill, Y'all",,1997-07-01,Flip/Interscope,,Ross Robinson,Indigo Ranch,,Interscope paga 5.000 dollari a una radio di Portland per 50 passaggi di Counterfeit.,,,verificato,wp-three-dollar-bill-y-all,
+limp-significant-other-1999,limp,album,Significant Other,,1999-06-22,Flip/Interscope,,Terry Date; DJ Premier,NRG; Westlake; D&D,,,,,verificato,wp-significant-other-album,"{""prima_settimana"": 643874}"
+limp-chocolate-starfish-and-the-hot-dog-flavored-water-2000,limp,album,Chocolate Starfish and the Hot Dog Flavored Water,,2000-10-17,Flip/Interscope,,Terry Date; DJ Lethal; Swizz Beatz,NRG; Westlake; Larrabee; Studio Litho,,Circa 400.000 copie il primo giorno; la miglior prima settimana di un album rock da quando esiste SoundScan (1991).,,,verificato,wp-chocolate-starfish-and-the-hot-dog-flavored-water,"{""prima_settimana"": 1054511}"
+limp-results-may-vary-2003,limp,album,Results May Vary,,2003-09-23,Flip/Interscope,,Terry Date; Fred Durst,Record Plant; NRG,,,,,verificato,wp-results-may-vary,"{""prima_settimana"": 325000}"
+soad-system-of-a-down-1998,soad,album,System of a Down,,1998-06-30,American,,Rick Rubin,Sound City,,,"N. 124 nella corsa del 1998, n. 113 nel rientro dal 2002: la discografia mostra solo 113. Official Charts lo registra solo nel 2025 (n. 58).",,discordanza,wp-system-of-a-down-album,
+soad-toxicity-2001,soad,album,Toxicity,,2001-09-04,American,,Rick Rubin; Daron Malakian,Cello,,"Billboard annuncia l'esordio al n. 1 il 13 settembre 2001, due giorni dopo l'11 settembre.",,,verificato,wp-toxicity-album,"{""prima_settimana"": 220000}"
+soad-steal-this-album-2002,soad,album,Steal This Album!,,2002-11-26,American/Columbia,,Rick Rubin; Daron Malakian,Cello,,,,,verificato,wp-steal-this-album,
+soad-mezmerize-2005,soad,album,Mezmerize,,2005-05-17,American/Columbia,,Rick Rubin; Daron Malakian,,,,,,verificato,wp-mezmerize,"{""prima_settimana"": 453000}"
+soad-hypnotize-2005,soad,album,Hypnotize,,2005-11-22,American/Columbia,,Rick Rubin; Daron Malakian,,,"Prima band a esordire due volte al n. 1 con album di inediti nello stesso anno (comunicato Sony, 30/11/2005).",,,verificato,wp-system-of-a-down-discography;mediaroom-2005-11-30-system-of-a-down-makes-chart-history-as,"{""prima_settimana"": 320185}"
+slipknot-slipknot-1999,slipknot,album,Slipknot,,1999-06-29,Roadrunner,,Ross Robinson,Indigo Ranch,,Platino il 2/5/2000: il primo per un album Roadrunner.,,,verificato,wp-slipknot-album,
+slipknot-iowa-2001,slipknot,album,Iowa,,2001-08-28,Roadrunner,,Ross Robinson,Sound City; Sound Image,,,,,verificato,wp-iowa-album,
+slipknot-vol-3-the-subliminal-verses-2004,slipknot,album,Vol. 3: (The Subliminal Verses),,2004-05-25,Roadrunner,,Rick Rubin,,,,,Produttore da confermare sulla pagina dell'album.,da_verificare,wp-slipknot-discography,
+lp-hybrid-theory-2000,lp,album,Hybrid Theory,,2000-10-24,Warner Bros.,,Don Gilmore,NRG,,"Esordio al n. 16, picco al n. 2 solo nel 2002; 4,8 milioni di copie nel 2001, album più venduto dell'anno negli Stati Uniti.",,,verificato,wp-hybrid-theory,"{""prima_settimana"": 50000, ""esordio_us"": 16}"
+lp-reanimation-2002,lp,album,Reanimation,,2002-07-30,Warner Bros.,,,,,Album di remix.,,,verificato,wp-linkin-park-albums-discography,
+lp-meteora-2003,lp,album,Meteora,,2003-03-25,Warner Bros.,,Don Gilmore,NRG,,,,,verificato,wp-meteora-album,"{""prima_settimana"": 810400}"
+lp-minutes-to-midnight-2007,lp,album,Minutes to Midnight,,2007-05-15,Warner Bros.,,,,,,,,verificato,wp-linkin-park-albums-discography,
+orgy-candyass-1998,orgy,album,Candyass,,1998-08-18,Elementree/Reprise,,,,,,,,verificato,wp-orgy-band,
+papa-infest-2000,papa,album,Infest,,2000-04-25,DreamWorks,,,,,,,Etichetta da confermare.,da_verificare,wp-papa-roach-discography,
+papa-lovehatetragedy-2002,papa,album,Lovehatetragedy,,2002-06-18,DreamWorks,,,,,,,Etichetta da confermare.,da_verificare,wp-papa-roach-discography,
+staind-dysfunction-1999,staind,album,Dysfunction,,1999-04-13,Flip/Elektra,,,,,,,Etichetta da confermare.,da_verificare,wp-staind-discography,
+staind-break-the-cycle-2001,staind,album,Break the Cycle,,2001-05-08,Flip/Elektra,,,,,,,Picco UK della discografia (n. 1) da controllare su Official Charts.,da_verificare,wp-staind-discography,
+staind-14-shades-of-grey-2003,staind,album,14 Shades of Grey,,2003-05-20,Flip/Elektra,,,,,,,,verificato,wp-staind-discography,
+pod-the-fundamental-elements-of-southtown-1999,pod,album,The Fundamental Elements of Southtown,,1999-08-17,Atlantic,,,,,,,,verificato,wp-p-o-d-discography,
+pod-satellite-2001,pod,album,Satellite,,2001-09-11,Atlantic,,,,,Uscito l'11 settembre 2001.,,,verificato,wp-p-o-d-discography,
+disturbed-the-sickness-2000,disturbed,album,The Sickness,,2000-03-07,Giant,,,,,,,,verificato,wp-disturbed-discography,
+disturbed-believe-2002,disturbed,album,Believe,,2002-09-17,Reprise,,,,,,,,verificato,wp-disturbed-discography,
+coal-chamber-music-1999,coal,album,Chamber Music,,1999-09-07,Roadrunner,,,,,,,Data di uscita da confermare.,da_verificare,wp-coal-chamber,

@@ -1,0 +1,13 @@
+{
+ "id": "bossa-nova",
+ "titolo": "Bossa nova (titolo provvisorio)",
+ "perimetro": "La bossa nova a Rio de Janeiro, da Orfeu da Conceição (1956) e Chega de Saudade (1958) al disco di Sinatra e Jobim (1967)",
+ "raccolti_il": "2026-12-06",
+ "nota": "25 gennaio, compleanno di Jobim, è il Dia Nacional da Bossa Nova (Seu Dinheiro). Ogni valore ha la sua fonte. La bossa nova è un genere di autori, solisti e piccoli gruppi più che di band: in 'band' ci sono i protagonisti (solisti, autori e gruppi) con il campo 'tipo'. In Brasile, negli anni '50 e '60, non esiste una classifica ufficiale degli album né un ente di certificazione: picchi e certificazioni esistono solo per le uscite negli Stati Uniti e nel Regno Unito. Billboard, RIAA e il Wikipedia portoghese con curl non si aprono da qui; Billboard non si apre neanche via fetch. Picchi USA da Wikipedia (che cita Billboard) e da uDiscoverMusic (Universal/Verve); Grammy da grammy.com; picchi UK da officialcharts.com.",
+ "fonti_uk": {
+  "getz": "https://www.officialcharts.com/artist/28263/stan-getz/",
+  "getz_gilberto": "https://officialcharts.com/albums/stan-getz-and-joao-gilberto-getzgilberto"
+ },
+ "luoghi_nota": "Coordinate approssimate al millesimo, solo per disegnare la mappa; null dove il luogo esatto non è stato trovato.",
+ "vivi_nota": "Persone vive secondo Wikipedia alla data di raccolta: controllare prima di pubblicare."
+}

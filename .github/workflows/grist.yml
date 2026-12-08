@@ -1,0 +1,72 @@
+name: Grist
+on:
+  workflow_dispatch:
+    inputs:
+      azione:
+        description: 'scarica = da Grist al repo (con pull request); carica = dal repo a Grist (solo la prima volta, documento vuoto)'
+        type: choice
+        options: [scarica, carica]
+        default: scarica
+  schedule:
+    - cron: '0 4 * * *'   # ogni notte: le modifiche fatte in Grist arrivano come pull request
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: grist
+jobs:
+  grist:
+    runs-on: ubuntu-latest
+    env:
+      GRIST_API_KEY: ${{ secrets.GRIST_API_KEY }}
+      GRIST_DOC_ID: ${{ secrets.GRIST_DOC_ID }}
+      GRIST_URL: ${{ vars.GRIST_URL || 'https://docs.getgrist.com' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Segreti presenti
+        run: |
+          if [ -z "$GRIST_API_KEY" ] || [ -z "$GRIST_DOC_ID" ]; then
+            echo "::error::Mancano i segreti GRIST_API_KEY e GRIST_DOC_ID (Settings → Secrets and variables → Actions)"; exit 1
+          fi
+      - name: Carica in Grist
+        if: inputs.azione == 'carica'
+        run: python3 strumenti/grist.py carica
+      - name: Scarica da Grist
+        if: inputs.azione != 'carica'
+        run: python3 strumenti/grist.py scarica
+      - name: Controlla e pubblica
+        if: inputs.azione != 'carica'
+        id: controllo
+        run: |
+          set +e
+          python3 strumenti/controlla.py > controllo.txt; esito=$?
+          cat controllo.txt
+          if [ $esito -eq 0 ]; then python3 strumenti/pubblica.py; fi
+          echo "esito=$esito" >> "$GITHUB_OUTPUT"
+      - name: Pull request con le modifiche
+        if: inputs.azione != 'carica'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ESITO: ${{ steps.controllo.outputs.esito }}
+        run: |
+          if [ -z "$(git status --porcelain generi v1)" ]; then echo "Nessuna modifica in Grist."; exit 0; fi
+          ramo="grist/$(date -u +%Y-%m-%d-%H%M)"
+          git config user.name "frequenze-grist"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$ramo"
+          git add generi v1
+          git commit -m "Dati da Grist ($(date -u +%Y-%m-%d))"
+          git push origin "$ramo"
+          if [ "$ESITO" = "0" ]; then
+            titolo="Dati da Grist: $(date -u +%d/%m/%Y)"
+            testa="Modifiche fatte in Grist. Il controllo è passato e v1/ è già aggiornata: unendo, le pagine leggono i nuovi dati."
+            bozza=false
+          else
+            titolo="Dati da Grist: da correggere ($(date -u +%d/%m/%Y))"
+            testa="Modifiche fatte in Grist, ma il controllo ha trovato errori: correggili in Grist e rilancia l'azione (questa PR si può chiudere). v1/ non è stata aggiornata."
+            bozza=true
+          fi
+          corpo=$(python3 -c "import sys,json; print(json.dumps({'title':sys.argv[1],'head':sys.argv[2],'base':'main','draft':sys.argv[3]=='true','body':sys.argv[4]+'\n\n\`\`\`\n'+open('controllo.txt').read()[-60000:]+'\n\`\`\`'}))" "$titolo" "$ramo" "$bozza" "$testa")
+          echo "$corpo" | gh api repos/${{ github.repository }}/pulls --input -

@@ -1,0 +1,244 @@
+{
+ "incendi": {
+  "fonte": "https://lokalhistoriewiki.no/wiki/Kirkebrannene_i_1990-åra",
+  "fonte_2": "https://en.wikipedia.org/wiki/Early_Norwegian_black_metal_scene",
+  "nota": "Elenco degli incendi e tentati incendi di chiese in Norvegia 1992–1996. Non tutti sono legati al black metal: il campo 'legame' lo dice caso per caso. La scene page parla di almeno 50 attacchi entro il 1996; lokalhistoriewiki non dà un totale.",
+  "elenco": [
+   {
+    "data": "1992 (Pasqua)",
+    "chiesa": "Røa kirke",
+    "comune": "Oslo",
+    "esito": "tentato",
+    "legame": "incerto",
+    "condanne": null
+   },
+   {
+    "data": "1992-05",
+    "chiesa": "Storetveit kirke",
+    "comune": "Bergen",
+    "esito": "tentato",
+    "legame": "black metal",
+    "condanne": "Vikernes",
+    "discordanza": "23 maggio (scene page) / 27–29 maggio (sentenza citata)"
+   },
+   {
+    "data": "1992-06-06",
+    "chiesa": "Fantoft stavkirke",
+    "comune": "Bergen",
+    "esito": "distrutta",
+    "legame": "black metal",
+    "condanne": "nessuna (Vikernes assolto su questo capo)"
+   },
+   {
+    "data": "1992-08-01",
+    "chiesa": "Revheim kirke",
+    "comune": "Stavanger",
+    "esito": "parzialmente distrutta",
+    "legame": "due ragazzi che citarono il satanismo",
+    "condanne": "due minorenni"
+   },
+   {
+    "data": "1992-08-23",
+    "chiesa": "Holmenkollen kapell",
+    "comune": "Oslo",
+    "esito": "distrutta",
+    "legame": "black metal",
+    "condanne": "Vikernes, Faust",
+    "discordanza": "21 agosto nella scene page"
+   },
+   {
+    "data": "1992-09-01",
+    "chiesa": "Ormøy kirke",
+    "comune": "Oslo",
+    "esito": "tentato",
+    "legame": "non indicato",
+    "condanne": "un giovane imputato"
+   },
+   {
+    "data": "1992-09-13",
+    "chiesa": "Skjold kirke",
+    "comune": "Vindafjord",
+    "esito": "distrutta",
+    "legame": "black metal",
+    "condanne": "Vikernes, Samoth (16 mesi)"
+   },
+   {
+    "data": "1992-09/10",
+    "chiesa": "Kolbotn gravkapell",
+    "comune": "Nordre Follo",
+    "esito": "tentato",
+    "legame": "non indicato",
+    "condanne": "stesso autore di Ormøy"
+   },
+   {
+    "data": "1992-10-03",
+    "chiesa": "Hauketo-Prinsdal kirke",
+    "comune": "Oslo",
+    "esito": "distrutta",
+    "legame": "non indicato",
+    "condanne": "stesso autore di Ormøy"
+   },
+   {
+    "data": "1992-12-24",
+    "chiesa": "Åsane kirke",
+    "comune": "Bergen",
+    "esito": "distrutta",
+    "legame": "black metal",
+    "condanne": "Vikernes, Tunsberg"
+   },
+   {
+    "data": "1992-12-25",
+    "chiesa": "Metodistkirken",
+    "comune": "Sarpsborg",
+    "esito": "distrutta, morto un vigile del fuoco",
+    "legame": "non indicato",
+    "condanne": null
+   },
+   {
+    "data": "1994-03-13",
+    "chiesa": "Sund kirke",
+    "comune": "Sotra",
+    "esito": "distrutta",
+    "legame": "non indicato",
+    "condanne": null
+   },
+   {
+    "data": "1994-03-27",
+    "chiesa": "Seegård kirke",
+    "comune": "Gjøvik (Snertingdal)",
+    "esito": "distrutta",
+    "legame": "non indicato",
+    "condanne": null
+   },
+   {
+    "data": "1994-05-17",
+    "chiesa": "Åmot kapell",
+    "comune": "Modum",
+    "esito": "distrutta",
+    "legame": "non indicato",
+    "condanne": "un diciannovenne",
+    "discordanza": "La scene page lo dà come tentato"
+   },
+   {
+    "data": "1994-06-04",
+    "chiesa": "Frogn kirke",
+    "comune": "Frogn",
+    "esito": "distrutta",
+    "legame": "non indicato",
+    "condanne": "una giovane donna (1996)"
+   },
+   {
+    "data": "1994-06-19",
+    "chiesa": "Heni kirke",
+    "comune": "Gjerdrum",
+    "esito": "tentato",
+    "legame": "non indicato",
+    "condanne": null
+   },
+   {
+    "data": "1994-07-07",
+    "chiesa": "Jeløy kirke",
+    "comune": "Moss",
+    "esito": "tentato",
+    "legame": "non indicato",
+    "condanne": null
+   },
+   {
+    "data": "1994-08",
+    "chiesa": "Løkken kapell",
+    "comune": "Meldal",
+    "esito": "danneggiata",
+    "legame": "non indicato",
+    "condanne": "un uomo"
+   },
+   {
+    "data": "1995-05-25",
+    "chiesa": "Såner kirke",
+    "comune": "Vestby",
+    "esito": "distrutta",
+    "legame": "non indicato",
+    "condanne": "la stessa donna di Frogn"
+   },
+   {
+    "data": "1995-06-14",
+    "chiesa": "Moe kirke",
+    "comune": "Sandefjord",
+    "esito": "distrutta",
+    "legame": "incendio doloso sospettato",
+    "condanne": null
+   },
+   {
+    "data": "1995-11-03",
+    "chiesa": "Innset kirke",
+    "comune": "Rennebu",
+    "esito": "distrutta",
+    "legame": "non indicato",
+    "condanne": null
+   }
+  ],
+  "conteggio_1992": {
+   "incendi_e_tentativi": 11,
+   "legati_al_black_metal_con_condanna": 5,
+   "nota": "Calcolato su lokalhistoriewiki: Storetveit, Holmenkollen, Skjold, Åsane con condanne; Fantoft attribuita ma con assoluzione."
+  }
+ },
+ "processi": [
+  {
+   "persona": "Varg Vikernes",
+   "sentenza": "1994-05-16",
+   "pena": "21 anni",
+   "capi": "omicidio di Aarseth; incendio di tre chiese e tentato incendio di una quarta; furto e deposito di 150 kg di esplosivo",
+   "esito": "libertà vigilata 2009-05-22",
+   "fonte": "https://en.wikipedia.org/wiki/Varg_Vikernes",
+   "discordanza": "Altrove 'quattro chiese'. Assolto per Fantoft."
+  },
+  {
+   "persona": "Snorre 'Blackthorn' Ruch",
+   "sentenza": "1994",
+   "pena": "8 anni",
+   "capi": "complicità nell'omicidio di Aarseth",
+   "esito": "data di scarcerazione non trovata",
+   "fonte": "https://en.wikipedia.org/wiki/Thorns_(band)"
+  },
+  {
+   "persona": "Bård 'Faust' Eithun",
+   "sentenza": "1994",
+   "pena": "14 anni",
+   "capi": "omicidio di Magne Andreassen; incendio di Holmenkollen (secondo la pagina della cappella)",
+   "esito": "scarcerato nel 2003",
+   "fonte": "https://en.wikipedia.org/wiki/Bård_Eithun"
+  },
+  {
+   "persona": "Tomas 'Samoth' Haugen",
+   "sentenza": "1994",
+   "pena": "16 mesi",
+   "capi": "incendio della chiesa di Skjold",
+   "fonte": "https://en.wikipedia.org/wiki/Emperor_(Norwegian_band)"
+  },
+  {
+   "persona": "Jørn Inge Tunsberg",
+   "sentenza": null,
+   "pena": null,
+   "capi": "incendio della chiesa di Åsane",
+   "fonte": "https://en.wikipedia.org/wiki/Early_Norwegian_black_metal_scene",
+   "verifica": "Pena non trovata."
+  }
+ ],
+ "vittime": [
+  {
+   "persona": "Magne Andreassen",
+   "data": "1992-08-21",
+   "luogo": "Lillehammer",
+   "causa": "omicidio (Bård Eithun)",
+   "fonte": "https://en.wikipedia.org/wiki/Bård_Eithun"
+  },
+  {
+   "persona": "Odd Ingar Krogfoss",
+   "data": "1992-12-25",
+   "luogo": "Sarpsborg",
+   "causa": "vigile del fuoco morto nell'incendio della chiesa metodista",
+   "fonte": "https://lokalhistoriewiki.no/wiki/Kirkebrannene_i_1990-åra",
+   "nota": "Il legame con la scena non è indicato dalla fonte."
+  }
+ ]
+}

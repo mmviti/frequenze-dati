@@ -1,0 +1,406 @@
+{
+ "produttori": [
+  {
+   "id": "toomp",
+   "nome": "DJ Toomp",
+   "vero_nome": "Aldrin Davis",
+   "nascita": "1969-08-02",
+   "origine": "Atlanta",
+   "nota": "Produce l'esordio di Raheem the Dream nel 1985, a 16 anni; poi Miami bass (MC Shy D, DJ per 2 Live Crew). Produce I'm Serious, Trap Muzik, Urban Legend e King di T.I.; nel 2007 co-produce tre brani di Graduation di Kanye West.",
+   "fonte": "https://en.wikipedia.org/wiki/DJ_Toomp"
+  },
+  {
+   "id": "shawtyredd",
+   "nome": "Shawty Redd",
+   "vero_nome": "Demetrius Lee Stewart",
+   "nascita": "1981-06-21",
+   "origine": "Atlanta",
+   "nota": "Produce 7 dei 19 brani di Let's Get It: Thug Motivation 101 e il brano 'Trap House' di Gucci Mane.",
+   "fonte": "https://en.wikipedia.org/wiki/Shawty_Redd",
+   "fonte2": "https://en.wikipedia.org/wiki/Let%27s_Get_It:_Thug_Motivation_101"
+  },
+  {
+   "id": "zaytoven",
+   "nome": "Zaytoven",
+   "vero_nome": "Xavier Lamar Dotson",
+   "nascita": "1980-01-12",
+   "origine": "Nato a Francoforte (Germania Ovest), cresciuto a San Francisco; ad Atlanta durante l'ultimo anno di liceo",
+   "nota": "Barbiere: conosce Gucci Mane tramite un compagno della scuola per barbieri; produce 'Icy' (2005). Strumenti: Akai MPC e tastiere; ha imparato pianoforte e organo in chiesa.",
+   "fonte": "https://en.wikipedia.org/wiki/Zaytoven"
+  },
+  {
+   "id": "drummaboy",
+   "nome": "Drumma Boy",
+   "vero_nome": "Christopher James Gholson",
+   "nascita": "1983-08-11",
+   "origine": "Memphis; ad Atlanta dal 2004",
+   "nota": "Candidature ai Grammy 2009 con Paper Trail di T.I. e 'Put On' di Young Jeezy e Kanye West; produce gran parte di The Return of Mr. Zone 6 (2011).",
+   "fonte": "https://en.wikipedia.org/wiki/Drumma_Boy"
+  },
+  {
+   "id": "lexluger",
+   "nome": "Lex Luger",
+   "origine": "Virginia (non di Atlanta)",
+   "nota": "Produce 11 dei 19 brani di Flockaveli (2010); oltre 200 brani nel 2010-2011; spesso indicato come chi rende popolare il suono trap moderno.",
+   "fonte": "https://en.wikipedia.org/wiki/Flockaveli",
+   "fonte2": "https://en.wikipedia.org/wiki/Trap_music_(hip_hop)",
+   "verifica": "Origine (Suffolk, Virginia) non letta su una fonte: da verificare."
+  },
+  {
+   "id": "fatboi",
+   "nome": "Fatboi",
+   "nota": "Produce 4 dei 20 brani di The State vs. Radric Davis (6 con i bonus); tra i produttori più richiesti di Atlanta secondo il New York Times (2009).",
+   "fonte": "https://en.wikipedia.org/wiki/The_State_vs._Radric_Davis",
+   "fonte2": "https://en.wikipedia.org/wiki/Atlanta_hip_hop",
+   "verifica": "Nome anagrafico e nascita da raccogliere."
+  }
+ ],
+ "mixtape": {
+  "ti": [
+   [
+    "In da Streets",
+    2002
+   ],
+   [
+    "Gangsta Grillz: Down with the King",
+    2004
+   ],
+   [
+    "Gangsta Grillz: The Leak",
+    2006
+   ],
+   [
+    "A Year and a Day",
+    2009
+   ],
+   [
+    "Live From Forest City Correctional Facility",
+    2009
+   ],
+   [
+    "Gangsta Grillz: Fuck a Mixtape",
+    2010
+   ]
+  ],
+  "jeezy": [
+   [
+    "Tha Streets Iz Watchin",
+    2004
+   ],
+   [
+    "Trap or Die",
+    2005
+   ],
+   [
+    "Can't Ban the Snowman",
+    2006
+   ],
+   [
+    "I Am the Street Dream!",
+    2006
+   ],
+   [
+    "The Prime Minister",
+    2008
+   ],
+   [
+    "Trappin' Ain't Dead",
+    2009
+   ],
+   [
+    "Trap or Die Part 2: By Any Means Necessary",
+    2010
+   ],
+   [
+    "1,000 Grams",
+    2010
+   ],
+   [
+    "The Last Laugh",
+    2010
+   ]
+  ],
+  "gucci": [
+   [
+    "Chicken Talk",
+    "2006-10-11"
+   ],
+   [
+    "Ice Attack",
+    "2007-02-26"
+   ],
+   [
+    "Ice Attack 2",
+    "2007-06-20"
+   ],
+   [
+    "Bird Flu (Southern Slang)",
+    "2007-09-11"
+   ],
+   [
+    "No Pad, No Pencil",
+    "2007-11-13"
+   ],
+   [
+    "Guapaholics (con Shawty Lo)",
+    "2007-12-08"
+   ],
+   [
+    "Trap Tacular",
+    "2008-02-09"
+   ],
+   [
+    "EA Sportscenter",
+    "2008-05-01"
+   ],
+   [
+    "Mr. Perfect",
+    "2008-05-22"
+   ],
+   [
+    "Gucci Sosa",
+    "2008-08-17"
+   ],
+   [
+    "Definition of a G (con Yo Gotti)",
+    "2008-08-19"
+   ],
+   [
+    "From Zone 6 to Duval",
+    "2008-08-27"
+   ],
+   [
+    "The Movie",
+    "2008-09-16"
+   ],
+   [
+    "Exclusive",
+    "2008-12-10"
+   ],
+   [
+    "Bird Flu: Part 2",
+    "2009-01-17"
+   ],
+   [
+    "Bird Money",
+    "2009-03-17"
+   ],
+   [
+    "Writing on the Wall",
+    "2009-05-15"
+   ],
+   [
+    "The Movie: Part 2",
+    "2009-07-22"
+   ],
+   [
+    "The Burrprint (The Movie 3D)",
+    "2009-10-10"
+   ],
+   [
+    "The Cold War: Parts 1–3",
+    "2009-10-17"
+   ],
+   [
+    "Burrrprint (2) HD",
+    "2010-03-13"
+   ],
+   [
+    "Mr. Zone 6",
+    "2010-06-19"
+   ],
+   [
+    "Jewelry Selection",
+    "2010-08-17"
+   ],
+   [
+    "Ferrari Music",
+    "2010-09-09"
+   ],
+   [
+    "Buy My Album",
+    "2010-09-23"
+   ]
+  ],
+  "nota": "Gucci Mane: 25 mixtape tra ottobre 2006 e settembre 2010 nella discografia Wikipedia; Burrrprint (2) HD arriva al n. 19 della Billboard 200.",
+  "fonte_ti": "https://en.wikipedia.org/wiki/T.I._discography",
+  "fonte_jeezy": "https://en.wikipedia.org/wiki/Jeezy_discography",
+  "fonte_gucci": "https://en.wikipedia.org/wiki/Gucci_Mane_discography"
+ },
+ "affiliazioni": [
+  {
+   "persona": "T.I.",
+   "gruppo": "Ghet-O-Vision",
+   "da": 1999,
+   "a": 2001,
+   "fonte": "https://en.wikipedia.org/wiki/T.I."
+  },
+  {
+   "persona": "T.I.",
+   "gruppo": "P$C",
+   "da": 2002,
+   "a": 2010,
+   "stima": true,
+   "fonte": "https://en.wikipedia.org/wiki/T.I._discography",
+   "nota": "Dal primo mixtape In da Streets (2002); fine non indicata."
+  },
+  {
+   "persona": "T.I.",
+   "gruppo": "Grand Hustle",
+   "da": 2003,
+   "a": 2010,
+   "fonte": "https://en.wikipedia.org/wiki/Grand_Hustle_Records"
+  },
+  {
+   "persona": "Big Kuntry King",
+   "gruppo": "Grand Hustle",
+   "da": 2003,
+   "a": 2010,
+   "stima": true,
+   "fonte": "https://en.wikipedia.org/wiki/Grand_Hustle_Records"
+  },
+  {
+   "persona": "Young Dro",
+   "gruppo": "Grand Hustle",
+   "da": 2004,
+   "a": 2010,
+   "stima": true,
+   "fonte": "https://en.wikipedia.org/wiki/Grand_Hustle_Records"
+  },
+  {
+   "persona": "Young Jeezy",
+   "gruppo": "CTE",
+   "da": 2001,
+   "a": 2010,
+   "stima": true,
+   "fonte": "https://en.wikipedia.org/wiki/Jeezy",
+   "nota": "1998 o 2001 secondo la stessa pagina."
+  },
+  {
+   "persona": "Young Jeezy",
+   "gruppo": "Boyz n da Hood",
+   "da": 2004,
+   "a": 2006,
+   "stima": true,
+   "fonte": "https://en.wikipedia.org/wiki/Jeezy",
+   "nota": "Uscita non datata."
+  },
+  {
+   "persona": "Young Jeezy",
+   "gruppo": "U.S.D.A.",
+   "da": 2007,
+   "a": 2007,
+   "fonte": "https://en.wikipedia.org/wiki/Jeezy"
+  },
+  {
+   "persona": "Gorilla Zoe",
+   "gruppo": "Boyz n da Hood",
+   "da": 2005,
+   "a": 2007,
+   "stima": true,
+   "fonte": "https://en.wikipedia.org/wiki/Boyz_n_da_Hood"
+  },
+  {
+   "persona": "Gucci Mane",
+   "gruppo": "Big Cat",
+   "da": 2005,
+   "a": 2009,
+   "fonte": "https://en.wikipedia.org/wiki/Gucci_Mane_discography"
+  },
+  {
+   "persona": "Gucci Mane",
+   "gruppo": "So Icey / 1017",
+   "da": 2007,
+   "a": 2010,
+   "fonte": "https://en.wikipedia.org/wiki/Gucci_Mane"
+  },
+  {
+   "persona": "OJ da Juiceman",
+   "gruppo": "So Icey / 1017",
+   "da": 2008,
+   "a": 2010,
+   "stima": true,
+   "fonte": "https://en.wikipedia.org/wiki/OJ_da_Juiceman"
+  },
+  {
+   "persona": "Waka Flocka Flame",
+   "gruppo": "So Icey / 1017",
+   "da": 2009,
+   "a": 2010,
+   "fonte": "https://en.wikipedia.org/wiki/Waka_Flocka_Flame"
+  },
+  {
+   "persona": "Slim Dunkin",
+   "gruppo": "So Icey / 1017",
+   "da": 2009,
+   "a": 2010,
+   "stima": true,
+   "fonte": "https://en.wikipedia.org/wiki/Slim_Dunkin"
+  },
+  {
+   "persona": "Shawty Lo",
+   "gruppo": "D4L",
+   "da": 2003,
+   "a": 2010,
+   "stima": true,
+   "fonte": "https://en.wikipedia.org/wiki/Shawty_Lo"
+  },
+  {
+   "persona": "DJ Drama",
+   "gruppo": "Aphilliates",
+   "da": 2003,
+   "a": 2010,
+   "fonte": "https://en.wikipedia.org/wiki/DJ_Drama"
+  }
+ ],
+ "carcere": [
+  {
+   "persona": "T.I.",
+   "da": "2009-05-26",
+   "a": "2009-12-22",
+   "tipo": "carcere federale",
+   "fonte": "https://en.wikipedia.org/wiki/T.I."
+  },
+  {
+   "persona": "T.I.",
+   "da": "2009-12-22",
+   "a": "2010-03-26",
+   "tipo": "casa di transizione",
+   "fonte": "https://en.wikipedia.org/wiki/T.I."
+  },
+  {
+   "persona": "T.I.",
+   "da": "2010-11-01",
+   "a": "2011-08-31",
+   "tipo": "carcere federale",
+   "fonte": "https://en.wikipedia.org/wiki/T.I."
+  },
+  {
+   "persona": "Gucci Mane",
+   "da": "2005-07",
+   "a": "2006-01-25",
+   "tipo": "prigione di contea",
+   "stima": true,
+   "fonte": "https://en.wikipedia.org/wiki/Gucci_Mane",
+   "nota": "Sei mesi dopo la dichiarazione di ottobre 2005, uscito a fine gennaio 2006: inizio approssimato."
+  },
+  {
+   "persona": "Gucci Mane",
+   "da": "2008-09",
+   "a": "2009-03",
+   "tipo": "prigione",
+   "stima": true,
+   "fonte": "https://en.wikipedia.org/wiki/Gucci_Mane",
+   "nota": "Arrestato a settembre 2008, uscito dopo sei mesi."
+  },
+  {
+   "persona": "Gucci Mane",
+   "da": null,
+   "a": "2010-05-12",
+   "tipo": "prigione della contea di Fulton",
+   "stima": true,
+   "fonte": "https://en.wikipedia.org/wiki/Gucci_Mane",
+   "nota": "Inizio non indicato nel testo letto."
+  }
+ ]
+}

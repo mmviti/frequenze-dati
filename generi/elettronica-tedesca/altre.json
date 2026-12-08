@@ -1,0 +1,70 @@
+{
+ "vendite": [
+  {
+   "titolo": "Spoon (Can)",
+   "copie": 300000,
+   "territorio": "Germania",
+   "fonte": "https://en.wikipedia.org/wiki/Ege_Bamyasi",
+   "nota": "circa"
+  },
+  {
+   "titolo": "Neu!",
+   "copie": 35000,
+   "territorio": "Germania Ovest",
+   "fonte": "https://en.wikipedia.org/wiki/Neu!_(album)",
+   "nota": "30.000 secondo la pagina della band"
+  },
+  {
+   "titolo": "Phaedra",
+   "copie": 6000,
+   "territorio": "Germania",
+   "fonte": "https://en.wikipedia.org/wiki/Phaedra_(album)",
+   "nota": "'barely 6,000'; nel Regno Unito vendite a sei cifre"
+  },
+  {
+   "titolo": "Viva (La Düsseldorf)",
+   "copie": 150000,
+   "territorio": "Germania",
+   "fonte": "https://en.wikipedia.org/wiki/Klaus_Dinger",
+   "nota": "oltre"
+  },
+  {
+   "titolo": "Die Mensch-Maschine",
+   "copie": 150000,
+   "territorio": "Germania",
+   "fonte": "https://en.wikipedia.org/wiki/The_Man-Machine"
+  },
+  {
+   "titolo": "The Faust Tapes",
+   "copie": 100000,
+   "territorio": "Regno Unito",
+   "fonte": "https://en.wikipedia.org/wiki/Faust_(band)",
+   "nota": "riportate; prezzo 48p"
+  },
+  {
+   "titolo": "Monster Movie (prima stampa)",
+   "copie": 500,
+   "territorio": "Germania",
+   "fonte": "https://en.wikipedia.org/wiki/Monster_Movie_(Can_album)"
+  },
+  {
+   "titolo": "Ege Bamyasi (prima stampa)",
+   "copie": 8000,
+   "territorio": "Germania",
+   "fonte": "https://en.wikipedia.org/wiki/Ege_Bamyasi"
+  }
+ ],
+ "viventi_principali": [
+  "Ralf Hütter",
+  "Irmin Schmidt",
+  "Malcolm Mooney",
+  "Michael Rother",
+  "Hans-Joachim Roedelius (n. 1934)",
+  "Karl Bartos",
+  "Wolfgang Flür",
+  "Christopher Franke",
+  "Peter Baumann",
+  "Hans Lampe",
+  "Rosko Gee"
+ ]
+}

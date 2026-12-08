@@ -1,0 +1,348 @@
+{
+ "durate": [
+  {
+   "band": "ramones",
+   "album": "Ramones",
+   "anno": 1976,
+   "fonte": "https://en.wikipedia.org/wiki/Ramones_(album)",
+   "brani": [
+    {
+     "titolo": "Blitzkrieg Bop",
+     "secondi": 132
+    },
+    {
+     "titolo": "Beat on the Brat",
+     "secondi": 150
+    },
+    {
+     "titolo": "Judy Is a Punk",
+     "secondi": 90
+    },
+    {
+     "titolo": "I Wanna Be Your Boyfriend",
+     "secondi": 144
+    },
+    {
+     "titolo": "Chain Saw",
+     "secondi": 115
+    },
+    {
+     "titolo": "Now I Wanna Sniff Some Glue",
+     "secondi": 94
+    },
+    {
+     "titolo": "I Don't Wanna Go Down to the Basement",
+     "secondi": 155
+    },
+    {
+     "titolo": "Loudmouth",
+     "secondi": 134
+    },
+    {
+     "titolo": "Havana Affair",
+     "secondi": 120
+    },
+    {
+     "titolo": "Listen to My Heart",
+     "secondi": 116
+    },
+    {
+     "titolo": "53rd & 3rd",
+     "secondi": 139
+    },
+    {
+     "titolo": "Let's Dance",
+     "secondi": 111
+    },
+    {
+     "titolo": "I Don't Wanna Walk Around with You",
+     "secondi": 103
+    },
+    {
+     "titolo": "Today Your Love, Tomorrow the World",
+     "secondi": 129
+    }
+   ]
+  },
+  {
+   "band": "ramones",
+   "album": "Leave Home",
+   "anno": 1977,
+   "fonte": "https://en.wikipedia.org/wiki/Leave_Home",
+   "brani": [
+    {
+     "titolo": "Glad to See You Go",
+     "secondi": 130
+    },
+    {
+     "titolo": "Gimme Gimme Shock Treatment",
+     "secondi": 98
+    },
+    {
+     "titolo": "I Remember You",
+     "secondi": 135
+    },
+    {
+     "titolo": "Oh Oh I Love Her So",
+     "secondi": 123
+    },
+    {
+     "titolo": "Carbona Not Glue",
+     "secondi": 116
+    },
+    {
+     "titolo": "Suzy Is a Headbanger",
+     "secondi": 128
+    },
+    {
+     "titolo": "Pinhead",
+     "secondi": 162
+    },
+    {
+     "titolo": "Now I Wanna Be a Good Boy",
+     "secondi": 130
+    },
+    {
+     "titolo": "Swallow My Pride",
+     "secondi": 123
+    },
+    {
+     "titolo": "What's Your Game",
+     "secondi": 153
+    },
+    {
+     "titolo": "California Sun",
+     "secondi": 118
+    },
+    {
+     "titolo": "Commando",
+     "secondi": 111
+    },
+    {
+     "titolo": "You're Gonna Kill That Girl",
+     "secondi": 156
+    },
+    {
+     "titolo": "You Should Never Have Opened That Door",
+     "secondi": 114
+    }
+   ]
+  },
+  {
+   "band": "ramones",
+   "album": "Rocket to Russia",
+   "anno": 1977,
+   "fonte": "https://en.wikipedia.org/wiki/Rocket_to_Russia",
+   "brani": [
+    {
+     "titolo": "Cretin Hop",
+     "secondi": 115
+    },
+    {
+     "titolo": "Rockaway Beach",
+     "secondi": 126
+    },
+    {
+     "titolo": "Here Today, Gone Tomorrow",
+     "secondi": 167
+    },
+    {
+     "titolo": "Locket Love",
+     "secondi": 129
+    },
+    {
+     "titolo": "I Don't Care",
+     "secondi": 98
+    },
+    {
+     "titolo": "Sheena Is a Punk Rocker",
+     "secondi": 169
+    },
+    {
+     "titolo": "We're a Happy Family",
+     "secondi": 167
+    },
+    {
+     "titolo": "Teenage Lobotomy",
+     "secondi": 120
+    },
+    {
+     "titolo": "Do You Wanna Dance?",
+     "secondi": 112
+    },
+    {
+     "titolo": "I Wanna Be Well",
+     "secondi": 148
+    },
+    {
+     "titolo": "I Can't Give You Anything",
+     "secondi": 117
+    },
+    {
+     "titolo": "Ramona",
+     "secondi": 155
+    },
+    {
+     "titolo": "Surfin' Bird",
+     "secondi": 157
+    },
+    {
+     "titolo": "Why Is It Always This Way?",
+     "secondi": 152
+    }
+   ]
+  },
+  {
+   "band": "ramones",
+   "album": "Road to Ruin",
+   "anno": 1978,
+   "fonte": "https://en.wikipedia.org/wiki/Road_to_Ruin_(Ramones_album)",
+   "nota": "La pagina indica 31:02 di durata totale, la somma dei brani dà 31:09.",
+   "brani": [
+    {
+     "titolo": "I Just Want to Have Something to Do",
+     "secondi": 162
+    },
+    {
+     "titolo": "I Wanted Everything",
+     "secondi": 198
+    },
+    {
+     "titolo": "Don't Come Close",
+     "secondi": 164
+    },
+    {
+     "titolo": "I Don't Want You",
+     "secondi": 146
+    },
+    {
+     "titolo": "Needles and Pins",
+     "secondi": 141
+    },
+    {
+     "titolo": "I'm Against It",
+     "secondi": 127
+    },
+    {
+     "titolo": "I Wanna Be Sedated",
+     "secondi": 149
+    },
+    {
+     "titolo": "Go Mental",
+     "secondi": 162
+    },
+    {
+     "titolo": "Questioningly",
+     "secondi": 202
+    },
+    {
+     "titolo": "She's the One",
+     "secondi": 133
+    },
+    {
+     "titolo": "Bad Brain",
+     "secondi": 145
+    },
+    {
+     "titolo": "It's a Long Way Back",
+     "secondi": 140
+    }
+   ]
+  },
+  {
+   "band": "television",
+   "album": "Marquee Moon",
+   "anno": 1977,
+   "fonte": "https://en.wikipedia.org/wiki/Marquee_Moon",
+   "nota": "Durate dell'LP originale; Marquee Moon era accorciata (10:40 nella ristampa 2003).",
+   "brani": [
+    {
+     "titolo": "See No Evil",
+     "secondi": 236
+    },
+    {
+     "titolo": "Venus",
+     "secondi": 228
+    },
+    {
+     "titolo": "Friction",
+     "secondi": 283
+    },
+    {
+     "titolo": "Marquee Moon",
+     "secondi": 598
+    },
+    {
+     "titolo": "Elevation",
+     "secondi": 308
+    },
+    {
+     "titolo": "Guiding Light",
+     "secondi": 336
+    },
+    {
+     "titolo": "Prove It",
+     "secondi": 304
+    },
+    {
+     "titolo": "Torn Curtain",
+     "secondi": 420
+    }
+   ]
+  }
+ ],
+ "stampa": [
+  {
+   "titolo": "Sniffin' Glue",
+   "fondatore": "Mark Perry",
+   "primo_numero": "1976-07-13",
+   "ultimo_numero": "1977-08",
+   "numeri": 12,
+   "copie_iniziali": 50,
+   "tiratura_massima": 15000,
+   "fonte": "https://en.wikipedia.org/wiki/Sniffin%27_Glue"
+  }
+ ],
+ "anarchy_tour": {
+  "fonte": "https://blackmarketclash.co.uk/Pages/Gigs/The%20Clash/1976-The-Clash-Live/1976-gigs.html",
+  "nota": "La tabella della fonte elenca 32 date (alcune nello stesso giorno in locali diversi); il testo parla di 19 date prenotate.",
+  "suonate": [
+   {
+    "data": "1976-12-06",
+    "citta": "Leeds",
+    "luogo": "Polytechnic"
+   },
+   {
+    "data": "1976-12-09",
+    "citta": "Manchester",
+    "luogo": "Electric Circus"
+   },
+   {
+    "data": "1976-12-14",
+    "citta": "Caerphilly",
+    "luogo": "Castle Cinema"
+   },
+   {
+    "data": "1976-12-19",
+    "citta": "Manchester",
+    "luogo": "Electric Circus"
+   },
+   {
+    "data": "1976-12-20",
+    "citta": "Cleethorpes",
+    "luogo": "Winter Gardens"
+   },
+   {
+    "data": "1976-12-21",
+    "citta": "Plymouth",
+    "luogo": "Woods Centre"
+   },
+   {
+    "data": "1976-12-22",
+    "citta": "Plymouth",
+    "luogo": "Woods Centre"
+   }
+  ],
+  "cancellate": 25
+ }
+}

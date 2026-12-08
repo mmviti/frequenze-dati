@@ -1,0 +1,266 @@
+{
+ "parcerias": [
+  {
+   "a": "Antônio Carlos Jobim",
+   "b": "Newton Mendonça",
+   "da": 1953,
+   "nota": "Si conoscono nel 1942; la prima canzone di Jobim incisa (Incerteza, aprile 1953) ha il testo di Mendonça. Insieme: Desafinado, Samba de Uma Nota Só, Meditação.",
+   "fonte2": "https://pt.wikipedia.org/wiki/Tom_Jobim",
+   "fine": 1960,
+   "fonte": "https://pt.wikipedia.org/wiki/Newton_Mendon%C3%A7a"
+  },
+  {
+   "a": "Antônio Carlos Jobim",
+   "b": "Vinicius de Moraes",
+   "da": 1956,
+   "nota": "Si conoscono alla Casa Villarino; Orfeu da Conceição, Chega de Saudade, Garota de Ipanema.",
+   "fine": 1980,
+   "fonte": "https://www.viniciusdemoraes.com.br/en/life"
+  },
+  {
+   "a": "Carlos Lyra",
+   "b": "Ronaldo Bôscoli",
+   "da": 1957,
+   "nota": "Lobo Bobo, Saudade Fez um Samba, Se é Tarde me Perdoa.",
+   "fonte": "https://en.wikipedia.org/wiki/Carlos_Lyra"
+  },
+  {
+   "a": "Carlos Lyra",
+   "b": "Geraldo Vandré",
+   "da": 1958,
+   "nota": "Aruanda, Quem Quiser Encontrar o Amor.",
+   "fonte": "https://en.wikipedia.org/wiki/Carlos_Lyra"
+  },
+  {
+   "a": "Antônio Carlos Jobim",
+   "b": "Billy Blanco",
+   "da": 1960,
+   "nota": "Sinfonia do Rio de Janeiro.",
+   "discordanza": "Os Cariocas pubblicano un album con lo stesso titolo nel 1954 (Wikipedia portoghese).",
+   "fonte": "https://pt.wikipedia.org/wiki/Billy_Blanco"
+  },
+  {
+   "a": "Carlos Lyra",
+   "b": "Vinicius de Moraes",
+   "da": 1961,
+   "nota": "Você e Eu, Coisa Mais Linda, Minha Namorada; il musical Pobre Menina Rica (1962-63).",
+   "discordanza": "Wikipedia inglese di Lyra: canzoni con Vinicius 'dal 1960'.",
+   "fonte": "https://www.viniciusdemoraes.com.br/en/life"
+  },
+  {
+   "a": "Baden Powell",
+   "b": "Vinicius de Moraes",
+   "da": 1962,
+   "nota": "Canto de Ossanha, Os Afro-sambas (1966).",
+   "fonte": "https://www.viniciusdemoraes.com.br/en/life"
+  },
+  {
+   "a": "Edu Lobo",
+   "b": "Vinicius de Moraes",
+   "da": 1963,
+   "nota": "Arrastão, Zambi.",
+   "fonte": "https://www.viniciusdemoraes.com.br/en/life"
+  },
+  {
+   "a": "Francis Hime",
+   "b": "Vinicius de Moraes",
+   "da": 1963,
+   "fonte": "https://www.viniciusdemoraes.com.br/en/life"
+  },
+  {
+   "a": "Marcos Valle",
+   "b": "Paulo Sérgio Valle",
+   "da": 1964,
+   "nota": "Fratelli; Samba de Verão (canzone del 1964, sull'album O Compositor e o Cantor del 1965).",
+   "discordanza": "La pagina di Marcos Valle data Samba de Verão al 1965 (anno dell'album).",
+   "fonte": "https://en.wikipedia.org/wiki/So_Nice_(Summer_Samba)"
+  },
+  {
+   "a": "Roberto Menescal",
+   "b": "Ronaldo Bôscoli",
+   "da": null,
+   "nota": "O Barquinho, Nós e o Mar, Telefone, Balançamba: Wikipedia non indica gli anni.",
+   "fonte": "https://pt.wikipedia.org/wiki/Ronaldo_B%C3%B4scoli"
+  },
+  {
+   "a": "Toquinho",
+   "b": "Vinicius de Moraes",
+   "da": 1970,
+   "nota": "Fuori perimetro: si conoscono a Roma nel 1969, prima canzone Como Dizia o Poeta (1970).",
+   "fonte": "https://www.viniciusdemoraes.com.br/en/life"
+  }
+ ],
+ "grammy": [
+  {
+   "edizione": 5,
+   "anno": 1963,
+   "categoria": "Best Jazz Performance, Soloist or Small Group (Instrumental)",
+   "opera": "Desafinado",
+   "artista": "Stan Getz",
+   "esito": "vinto",
+   "fonte": "https://www.grammy.com/awards/categories/best-jazz-performance-soloist-or-small-group-instrumental/1963/"
+  },
+  {
+   "edizione": 5,
+   "anno": 1963,
+   "categoria": "Record of the Year",
+   "opera": "Desafinado",
+   "artista": "Stan Getz e Charlie Byrd",
+   "esito": "candidato",
+   "fonte": "https://www.grammy.com/artists/stan-getz/9156/"
+  },
+  {
+   "edizione": 5,
+   "anno": 1963,
+   "categoria": "Album of the Year (Other Than Classical)",
+   "opera": "Jazz Samba",
+   "artista": "Stan Getz e Charlie Byrd",
+   "esito": "candidato",
+   "fonte": "https://www.grammy.com/artists/stan-getz/9156/"
+  },
+  {
+   "edizione": 5,
+   "anno": 1963,
+   "categoria": "Best Jazz Performance, Soloist or Small Group (Instrumental)",
+   "opera": "Viva Bossa Nova!",
+   "artista": "Laurindo Almeida",
+   "esito": "candidato",
+   "fonte": "https://www.grammy.com/awards/categories/best-jazz-performance-soloist-or-small-group-instrumental/1963/"
+  },
+  {
+   "edizione": 7,
+   "anno": 1965,
+   "data": "1965-04-13",
+   "categoria": "Album of the Year",
+   "opera": "Getz/Gilberto",
+   "artista": "Stan Getz e João Gilberto",
+   "esito": "vinto",
+   "fonte": "https://grammy.com/awards/7th-annual-grammy-awards"
+  },
+  {
+   "edizione": 7,
+   "anno": 1965,
+   "categoria": "Record of the Year",
+   "opera": "The Girl from Ipanema",
+   "artista": "Stan Getz e Astrud Gilberto",
+   "esito": "vinto",
+   "fonte": "https://grammy.com/awards/7th-annual-grammy-awards"
+  },
+  {
+   "edizione": 7,
+   "anno": 1965,
+   "categoria": "Best Instrumental Jazz Performance, Small Group",
+   "opera": "Getz/Gilberto",
+   "artista": "Stan Getz",
+   "esito": "vinto",
+   "fonte": "https://grammy.com/awards/7th-annual-grammy-awards"
+  },
+  {
+   "edizione": 7,
+   "anno": 1965,
+   "categoria": "Best Engineered Recording, Non-Classical",
+   "opera": "Getz/Gilberto",
+   "artista": "Phil Ramone",
+   "esito": "vinto",
+   "fonte": "https://grammy.com/awards/7th-annual-grammy-awards"
+  },
+  {
+   "edizione": 7,
+   "anno": 1965,
+   "categoria": "Best New Artist",
+   "opera": null,
+   "artista": "Astrud Gilberto",
+   "esito": "candidata",
+   "fonte": "https://grammy.com/awards/7th-annual-grammy-awards"
+  },
+  {
+   "edizione": 7,
+   "anno": 1965,
+   "categoria": "Best New Artist",
+   "opera": null,
+   "artista": "Antônio Carlos Jobim",
+   "esito": "candidato",
+   "fonte": "https://grammy.com/awards/7th-annual-grammy-awards"
+  },
+  {
+   "edizione": 7,
+   "anno": 1965,
+   "categoria": "Best Instrumental Jazz Performance, Large Group",
+   "opera": "Guitar from Ipanema",
+   "artista": "Laurindo Almeida",
+   "esito": "vinto",
+   "fonte": "https://grammy.com/awards/7th-annual-grammy-awards"
+  },
+  {
+   "edizione": 8,
+   "anno": 1966,
+   "categoria": "Best Vocal Performance, Female",
+   "opera": "The Astrud Gilberto Album",
+   "artista": "Astrud Gilberto",
+   "esito": "candidata",
+   "fonte": "https://en.wikipedia.org/wiki/Astrud_Gilberto"
+  },
+  {
+   "edizione": 10,
+   "anno": 1968,
+   "categoria": "Album of the Year",
+   "opera": "Francis Albert Sinatra & Antônio Carlos Jobim",
+   "artista": "Frank Sinatra e Jobim",
+   "esito": "candidato",
+   "fonte": "https://en.wikipedia.org/wiki/Francis_Albert_Sinatra_%26_Antonio_Carlos_Jobim"
+  }
+ ],
+ "festival": [
+  {
+   "nome": "I Festival de Música Popular Brasileira (TV Excelsior)",
+   "finale": "1965-04-06",
+   "luogo": "Auditorium TV Excelsior, Rio de Janeiro",
+   "vincitore": "Arrastão (Edu Lobo e Vinicius de Moraes), Elis Regina",
+   "secondo": "Canção do Amor que Não Vem (Baden Powell e Vinicius), Elizeth Cardoso",
+   "fonte": "https://pt.wikipedia.org/wiki/Festival_de_M%C3%BAsica_Popular_Brasileira"
+  },
+  {
+   "nome": "II Festival (TV Record)",
+   "finale": "1966-10-10",
+   "luogo": "Teatro Record, São Paulo",
+   "vincitore": "A Banda (Chico Buarque), Nara Leão, secondo la pagina di Nara",
+   "nota": "Miglior interprete: Jair Rodrigues con Disparada. La tabella dei risultati sulla pagina del festival è vuota.",
+   "fonte": "https://pt.wikipedia.org/wiki/Festival_de_M%C3%BAsica_Popular_Brasileira",
+   "fonte2": "https://pt.wikipedia.org/wiki/Nara_Le%C3%A3o"
+  },
+  {
+   "nome": "III Festival (TV Record)",
+   "finale": "1967-10-21",
+   "luogo": "Teatro Record Centro, São Paulo",
+   "vincitore": "Ponteio (Edu Lobo e Capinam), nell'incisione del Quarteto Novo",
+   "nota": "Il vincitore viene dalla pagina inglese di Edu Lobo; gli interpreti sul palco non sono verificati. Johnny Alf presenta Eu e a Brisa (cantata da Márcia), eliminata.",
+   "fonte": "https://en.wikipedia.org/wiki/Edu_Lobo",
+   "fonte2": "https://pt.wikipedia.org/wiki/Johnny_Alf"
+  }
+ ],
+ "vivi": [
+  {
+   "persona": "Roberto Menescal",
+   "nascita": "1937-10-25",
+   "fonte": "https://en.wikipedia.org/wiki/Roberto_Menescal"
+  },
+  {
+   "persona": "Edu Lobo",
+   "nascita": "1943-08-29",
+   "luogo": "Rio de Janeiro",
+   "fonte": "https://en.wikipedia.org/wiki/Edu_Lobo"
+  },
+  {
+   "persona": "Marcos Valle",
+   "nascita": "1943-09-14",
+   "luogo": "Rio de Janeiro",
+   "fonte": "https://en.wikipedia.org/wiki/Marcos_Valle"
+  },
+  {
+   "persona": "Wanda Sá",
+   "nascita": "1944-07-01",
+   "luogo": "São Paulo",
+   "fonte": "https://pt.wikipedia.org/wiki/Wanda_S%C3%A1"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "sanita": {
+  "titolo": "Morti per overdose di oppioidi sintetici diversi dal metadone (fentanyl, analoghi e tramadolo), Stati Uniti",
+  "fonte": "https://www.cdc.gov/nchs/data/databriefs/db491-tables.pdf",
+  "fonte2": "https://www.cdc.gov/nchs/products/databriefs/db549.htm",
+  "nota": "NCHS, certificati di morte. Prima del 2002 la serie di questi rapporti non c'è: nel grafico resta vuota.",
+  "serie": {
+   "2002": 1295,
+   "2003": 1400,
+   "2004": 1664,
+   "2005": 1742,
+   "2006": 2707,
+   "2007": 2213,
+   "2008": 2306,
+   "2009": 2946,
+   "2010": 3007,
+   "2011": 2666,
+   "2012": 2628,
+   "2013": 3105,
+   "2014": 5544,
+   "2015": 9580,
+   "2016": 19413,
+   "2017": 28466,
+   "2018": 31335,
+   "2019": 36359,
+   "2020": 56516,
+   "2021": 70601,
+   "2022": 73838,
+   "2023": 72776,
+   "2024": 47735
+  }
+ },
+ "tour": [
+  {
+   "nome": "Family Values Tour",
+   "anno": 1998,
+   "band": [
+    "korn",
+    "limp",
+    "orgy"
+   ],
+   "altri": [
+    "Rammstein",
+    "Ice Cube",
+    "Incubus"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/Family_Values_Tour",
+   "nota": "Date esatte non indicate; Incubus sostituisce Ice Cube dal 25/10/1998."
+  },
+  {
+   "nome": "Family Values Tour",
+   "anno": 1999,
+   "da": "1999-09-21",
+   "a": "1999-11-01",
+   "band": [
+    "limp",
+    "korn"
+   ],
+   "altri": [
+    "Primus",
+    "Method Man e Redman",
+    "Sevendust",
+    "Run-DMC",
+    "The Crystal Method",
+    "Mobb Deep"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/Family_Values_Tour",
+   "nota": "I Korn suonano solo dal 5 al 13 ottobre."
+  },
+  {
+   "nome": "Woodstock '99",
+   "anno": 1999,
+   "da": "1999-07-22",
+   "a": "1999-07-25",
+   "band": [
+    "korn",
+    "limp"
+   ],
+   "altri": [
+    "Kid Rock"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/Woodstock_%2799",
+   "nota": "Biglietti venduti: 186.983 secondo i primi resoconti; stime di presenza da 220.000 a 400.000. Deftones e System of a Down rinunciano per chiudere l'Ozzfest."
+  },
+  {
+   "nome": "Family Values Tour",
+   "anno": 2001,
+   "da": "2001-10-11",
+   "a": "2001-11-17",
+   "band": [
+    "lp",
+    "staind"
+   ],
+   "altri": [
+    "Stone Temple Pilots",
+    "Static-X",
+    "Deadsy"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/Family_Values_Tour"
+  }
+ ]
+}

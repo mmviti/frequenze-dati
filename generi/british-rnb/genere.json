@@ -1,0 +1,13 @@
+{
+ "id": "british-rnb",
+ "titolo_di_lavoro": "(da scegliere)",
+ "perimetro": "British R&B: Londra e cintura sud-ovest (Ealing, Richmond, Twickenham, Kingston, Sidcup, Dartford), 1962–1967, con Newcastle (Animals) e Belfast (Them) come province che registrano e suonano a Londra",
+ "raccolti_il": "2026-12-06/07",
+ "nota": "Picchi UK verificati sulle pagine artista di officialcharts.com (campo verifica_uk, con data d'ingresso e settimane in classifica). Picchi USA (Billboard) e certificazioni dalle discografie Wikipedia che citano Billboard, BPI e RIAA: billboard.com e riaa.com non sono stati consultati direttamente. Le date 'ingresso_uk' sono quelle mostrate da Official Charts sulla pagina artista. Ogni valore ha la sua fonte; i disaccordi sono nel campo 'disaccordi'.",
+ "perimetro_note": [
+  "Animals: nati a Newcastle (1962), poi a Londra dal 1964 (data del trasferimento da raccogliere).",
+  "Them: nati a Belfast (aprile 1964), registrano a Londra per la Decca dal 5/7/1964.",
+  "Blues Incorporated è la radice comune: da lì passano Watts, Jagger, Richards, Jones, Bruce, Baker, Baldry."
+ ],
+ "luoghi_nota": "Coordinate approssimate ricavate dall'indirizzo: da geocodificare prima della UI."
+}

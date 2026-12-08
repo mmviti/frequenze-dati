@@ -1,0 +1,37 @@
+{
+ "id": "west-coast",
+ "titolo": "(da decidere)",
+ "perimetro": "L'hip hop della West Coast a Los Angeles e dintorni (Compton, Long Beach, South Central), dal World Class Wreckin' Cru (1984) e da Boyz-n-the-Hood (1987) a 2001 di Dr. Dre e all'Up in Smoke Tour (2000)",
+ "raccolti_il": "2026-12-07",
+ "nota": "Ogni valore ha la sua fonte. Picchi USA (Billboard 200, Hot 100) dalle pagine Wikipedia che citano Billboard: billboard.com non si apre da qui. Picchi e settimane UK controllati su officialcharts.com (classifica principale, prime 100 posizioni). Certificazioni controllate sul database RIAA (data di certificazione inclusa) per i sette artisti principali e per Warren G, Cypress Hill, Westside Connection, Coolio e Tha Dogg Pound. BPI: bpi.co.uk non si apre da qui, i livelli BPI vengono dalle discografie Wikipedia che la citano.",
+ "fonti_bloccate": [
+  "billboard.com",
+  "bpi.co.uk"
+ ],
+ "fonti_uk": {
+  "nwa": "https://www.officialcharts.com/artist/25633/nwa/",
+  "dre": "https://www.officialcharts.com/artist/29363/dr--dre/",
+  "cube": "https://www.officialcharts.com/artist/26416/ice-cube/",
+  "snoop": "https://www.officialcharts.com/artist/29376/snoop-dogg/",
+  "pac": "https://www.officialcharts.com/artist/29168/2-pac/",
+  "icet": "https://www.officialcharts.com/artist/25304/ice-t/",
+  "eazy": "https://www.officialcharts.com/artist/32188/eazy-e/"
+ },
+ "fonti_riaa": {
+  "nwa": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=n.w.a",
+  "dre": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=dr.+dre",
+  "cube": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=ice+cube",
+  "snoop": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=snoop+dogg",
+  "pac": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=2pac",
+  "pac_makaveli": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=makaveli",
+  "icet": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=ice-t",
+  "eazy": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=eazy-e",
+  "warren": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=warren+g",
+  "cypress": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=cypress+hill",
+  "westside": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=westside+connection",
+  "coolio": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=coolio",
+  "doggpound": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=dogg+pound"
+ },
+ "luoghi_nota": "Coordinate dagli infobox Wikipedia. Studi e locali senza indirizzo raccolto: dove c'è, la posizione è il centro della città (campo 'precisione').",
+ "morti_nota": "morti_contorno: persone legate alla storia ma fuori dal perimetro di Los Angeles (Outlawz del New Jersey, Notorious B.I.G.)."
+}

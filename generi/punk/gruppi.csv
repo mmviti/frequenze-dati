@@ -1,0 +1,18 @@
+id,nome,ruolo,citta,inizio,fine,serie,nota,discordanza,verifica,stato,fonti,extra
+ramones,Ramones,centro,New York,1974,1996-08-06,1,,,,verificato,wp-ramones,"{""primo_concerto"": ""1974-03-30""}"
+television,Television,centro,New York,1973-03-12,1978-07,2,,,,verificato,wp-television-band,"{""primo_concerto"": ""1974-03-02""}"
+psg,Patti Smith Group,centro,New York,1974,1979,3,Wikipedia non dà una data di scioglimento: Wave (1979) è l'ultimo album del gruppo.,,,verificato,wp-patti-smith-group,
+blondie,Blondie,centro,New York,1974,1982-11,,,,,verificato,wp-blondie-band,
+talkingheads,Talking Heads,centro,New York,1975,1991-12,,,,,verificato,wp-talking-heads,"{""primo_concerto"": ""1975-06-05""}"
+heartbreakers,The Heartbreakers,centro,New York,1975,1978,,"Sciolti all'inizio del 1978, riuniti dal marzo 1979; ultimo concerto 30/11/1990.",,,verificato,wp-the-heartbreakers,"{""primo_concerto"": ""1975-05-30""}"
+voidoids,Richard Hell and the Voidoids,centro,New York,1976,1979,,Attivi 1976–1979 e 1981–1983.,,,verificato,wp-richard-hell-and-the-voidoids,
+pistols,Sex Pistols,centro,Londra,1975,1978-01-18,4,,,,verificato,wp-sex-pistols,"{""primo_concerto"": ""1975-11-06""}"
+clash,The Clash,centro,Londra,1976,1986-01,5,,,,verificato,wp-the-clash,"{""primo_concerto"": ""1976-07-04""}"
+damned,The Damned,centro,Londra,1976,1978-02,,"Sciolti a febbraio 1978, di nuovo con il nome Damned da aprile 1979.",,,verificato,wp-the-damned-band,"{""primo_concerto"": ""1976-07-06""}"
+banshees,Siouxsie and the Banshees,centro,Londra,1976,1996,,,,,verificato,wp-siouxsie-and-the-banshees,"{""primo_concerto"": ""1976-09-20""}"
+slits,The Slits,centro,Londra,1976-10,1982,,,,,verificato,wp-the-slits,
+buzzcocks,Buzzcocks,centro,Manchester,1976-02,1981,6,,,,verificato,wp-buzzcocks,"{""primo_concerto"": ""1976-04-01""}"
+neonboys,Neon Boys,antenato,New York,1972,1973-03-11,,,,,verificato,wp-television-band,
+londonss,London SS,antenato,Londra,1975-03,1976,,"Fonti in disaccordo: per la pagina dei Clash non ha mai suonato dal vivo, per la pagina dei London SS sì. Rat Scabies è citato solo come compagno di Brian James nei Subterraneans.",,,verificato,wp-london-ss,
+101ers,The 101ers,antenato,Londra,1974,1976,,,,,verificato,wp-the-clash,
+strand,The Strand / Swankers,antenato,Londra,1972,1975,,,,,verificato,wp-sex-pistols,

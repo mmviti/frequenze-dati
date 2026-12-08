@@ -1,0 +1,48 @@
+id,gruppo,formato,titolo,lato_b,data,etichetta,tipo,produttore,studio,registrazione,nota,discordanza,verifica,stato,fonti,extra
+ma-any-love-1988,ma,singolo,Any Love,,1988,,,,,,"Prodotto da Smith & Mighty, senza etichetta.",,,verificato,wp-massive-attack-discography,
+ma-daydreaming-1990,ma,singolo,Daydreaming,,1990-10-15,,,,,,,,,verificato,occ-massive-attack,
+ma-unfinished-sympathy-1991,ma,singolo,Unfinished Sympathy,,1991-02-11,,,,,,Firmato «Massive» per la guerra del Golfo; nella pagina artista OCC dei Massive Attack c'è solo la ristampa del 1998 (n. 92).,,,verificato,wp-unfinished-sympathy,
+ma-safe-from-harm-1991,ma,singolo,Safe from Harm,,1991-05-27,,,,,,,,,verificato,occ-massive-attack,
+ma-massive-attack-ep-1992,ma,singolo,Massive Attack EP,,1992-02-10,,,,,,,,,verificato,occ-massive-attack,
+ma-sly-1994,ma,singolo,Sly,,1994-10-17,,,,,,,,,verificato,occ-massive-attack,
+ma-protection-1995,ma,singolo,Protection,,1995-01-09,,,,,,,,,verificato,occ-massive-attack,
+ma-karmacoma-1995,ma,singolo,Karmacoma,,1995-03-20,,,,,,,,,verificato,occ-massive-attack,
+ma-risingson-1997,ma,singolo,Risingson,,1997-07-07,,,,,,,,,verificato,occ-massive-attack,
+ma-teardrop-1998,ma,singolo,Teardrop,,1998-04-27,,,,,,,,,verificato,occ-massive-attack,
+ma-angel-1998,ma,singolo,Angel,,1998-07-13,,,,,,,,,verificato,occ-massive-attack,
+ma-special-cases-2003,ma,singolo,Special Cases,,2003,,,,,,,,,verificato,occ-massive-attack,
+ph-numb-1994,ph,singolo,Numb,,1994-06-13,,,,,,,,,verificato,wp-dummy-album,
+ph-sour-times-1994,ph,singolo,Sour Times,,1994-08-01,,,,,,,"Official Charts: ingresso 13/8/1994, picco 13. Wikipedia (Dummy): il n. 13 arriva con la riedizione del 1995.",,discordanza,occ-portishead,
+ph-glory-box-1994,ph,singolo,Glory Box,,1994-09-26,,,,,,,"Uscita 26/9/1994 per Wikipedia, ingresso in classifica 14/1/1995 per Official Charts.",,discordanza,occ-portishead,
+ph-all-mine-1997,ph,singolo,All Mine,,1997-09-08,,,,,,,,,verificato,occ-portishead,
+ph-over-1997,ph,singolo,Over,,1997-11-10,,,,,,,,,verificato,occ-portishead,
+ph-only-you-1998,ph,singolo,Only You,,1998-03-02,,,,,,,,,verificato,occ-portishead,
+ph-machine-gun-2008,ph,singolo,Machine Gun,,2008-03-24,,,,,,,,,verificato,occ-portishead,
+tricky-aftermath-1994,tricky,singolo,Aftermath,,1994-01,,,,,,Prima uscita indipendente nel settembre 1993.,,,verificato,occ-tricky,
+tricky-ponderosa-1994,tricky,singolo,Ponderosa,,1994-04,,,,,,,,,verificato,occ-tricky,
+tricky-overcome-1995,tricky,singolo,Overcome,,1995-01,,,,,,,,,verificato,occ-tricky,
+tricky-black-steel-1995,tricky,singolo,Black Steel,,1995-03,,,,,,,,,verificato,occ-tricky,
+tricky-the-hell-ep-con-i-gravediggaz-1995,tricky,singolo,The Hell EP (con i Gravediggaz),,1995-07,,,,,,,,,verificato,occ-tricky,
+tricky-pumpkin-1995,tricky,singolo,Pumpkin,,1995-11,,,,,,,,,verificato,occ-tricky,
+tricky-christiansands-1996,tricky,singolo,Christiansands,,1996-10-28,,,,,,,,,verificato,occ-tricky,
+tricky-milk-garbage-feat-tricky-1996,tricky,singolo,Milk (Garbage feat. Tricky),,1996-11,,,,,,,,,verificato,occ-tricky,
+fresh4-wishing-on-a-star-1989,fresh4,singolo,Wishing on a Star,,1989,,,,,,,,,verificato,wp-smith-mighty,
+ma-blue-lines-1991,ma,album,Blue Lines,,1991-04-08,Wild Bunch/Virgin,,Massive Attack; Jonny Dollar; Cameron McVey (esecutivo),Coach House (Bristol); Eastcote (Londra); Cherry Bear; Abbey Road (Londra); Hot Nights (Londra),,,,,verificato,wp-blue-lines,"{""voci"": [""Shara Nelson"", ""Horace Andy"", ""Tricky"", ""Willie Wee"", ""Neneh Cherry (cori)""], ""vendite"": ""266.000 copie negli USA a febbraio 2010 (Nielsen SoundScan)""}"
+ma-protection-1994,ma,album,Protection,,1994-09-26,Wild Bunch/Circa,,Nellee Hooper; Massive Attack,Wild Bunch (Londra); Massive Attack (Bristol); Antenna (Bristol),,"Official Charts somma le settimane con No Protection, il remix di Mad Professor (1995).",,,verificato,wp-protection-massive-attack-album,"{""voci"": [""Tracey Thorn"", ""Nicolette"", ""Horace Andy"", ""Tricky""]}"
+ma-mezzanine-1998,ma,album,Mezzanine,,1998-04-20,Circa/Virgin,,Neil Davidge; Massive Attack,"Olympic (missaggio, Londra); Metropolis (montaggio, Londra)",,,,,verificato,wp-mezzanine-album,"{""voci"": [""Horace Andy"", ""Elizabeth Fraser"", ""Sara Jay""], ""premi"": [""Mercury 1998: in finale""], ""cert_date"": {""Platino"": ""1998-09-04"", ""2× Platino"": ""2013-07-22""}, ""vendite"": ""2,5 milioni nel mondo ad aprile 2000; 560.000 negli USA a febbraio 2010""}"
+ma-100th-window-2003,ma,album,100th Window,,2003-02-10,Virgin,,Neil Davidge; Robert Del Naja,,,,,,verificato,wp-massive-attack-discography,"{""voci"": [""Sinéad O'Connor"", ""Horace Andy""]}"
+ma-collected-2006,ma,raccolta,Collected,,2006-03-27,Virgin,raccolta,,,,,,,verificato,wp-massive-attack-discography,
+ma-heligoland-2010,ma,album,Heligoland,,2010-02-08,Virgin,,,,,,,,verificato,wp-massive-attack-discography,"{""voci"": [""Tunde Adebimpe"", ""Damon Albarn"", ""Martina Topley-Bird"", ""Hope Sandoval"", ""Horace Andy""]}"
+ph-dummy-1994,ph,album,Dummy,,1994-08-22,Go! Beat/Go! Discs,,Portishead; Adrian Utley,State of Art (Bristol); Coach House (Bristol),,,,,verificato,wp-dummy-album,"{""cert_date"": {""3× Platino"": ""2019-02""}, ""vendite"": ""920.000 nel Regno Unito a settembre 2020 (Official Charts); 3,6 milioni nel mondo nel 2008 (Daily Telegraph)"", ""premi"": [""Mercury Music Prize 1995""]}"
+ph-portishead-1997,ph,album,Portishead,,1997-09-29,Go! Beat,,Portishead; Dave McDonald,State of Art (Bristol); Ridge Farm (Capel); Moles (Bath),,,,,verificato,wp-portishead-album,
+ph-roseland-nyc-live-1998,ph,live,Roseland NYC Live,,1998-11-02,Go! Beat,dal vivo,,,,Official Charts lo registra come «PNYC».,,,verificato,wp-portishead-discography,
+ph-third-2008,ph,album,Third,,2008-04-28,Island,,Portishead,studi della band (Bristol),,,,,verificato,wp-third-portishead-album,
+tricky-maxinquaye-1995,tricky,album,Maxinquaye,,1995-02-20,4th & B'way/Island,,Tricky; Mark Saunders; Howie B; Kevin Petrie,"studio di casa (Kilburn, Londra); Loveshack (Notting Hill); Eastcote (Notting Hill)",,,,,verificato,wp-maxinquaye,"{""voci"": [""Martina Topley-Bird"", ""Alison Goldfrapp"", ""Ragga""], ""premi"": [""Mercury 1995: in finale""]}"
+nearlygod-nearly-god-1996,nearlygod,album,Nearly God,,1996-02,Island/Durban Poison,,,New York; Londra,,Picco dalla pagina Wikipedia (cita OCC); non compare nella pagina artista di Tricky su Official Charts.,,,verificato,wp-nearly-god,
+tricky-pre-millennium-tension-1996,tricky,album,Pre-Millennium Tension,,1996-11-11,Island,,Tricky,"Grove Studios (Ocho Rios, Giamaica); Platinum Island (New York)",,,,,verificato,wp-pre-millennium-tension,
+tricky-angels-with-dirty-faces-1998,tricky,album,Angels with Dirty Faces,,1998,Island,,,,,,,Data d'uscita esatta da raccogliere.,da_verificare,occ-tricky,
+tricky-juxtapose-1999,tricky,album,Juxtapose,,1999,Island,,,,,Con DJ Muggs e Grease.,,,verificato,occ-tricky,
+tricky-blowback-2001,tricky,album,Blowback,,2001,Hollywood,,,,,,,Etichetta e data esatta da verificare.,da_verificare,occ-tricky,
+tricky-knowle-west-boy-2008,tricky,album,Knowle West Boy,,2008-07,Domino,,,,,,,Etichetta da verificare.,da_verificare,wp-tricky-musician,
+shara-what-silence-knows-1993,shara,album,What Silence Knows,,1993-09,Cooltempo,,,,,,,Etichetta da verificare.,da_verificare,wp-shara-nelson,"{""premi"": [""Mercury 1994: in finale""]}"
+reprazent-new-forms-1997,reprazent,album,New Forms,,1997-06-23,Talkin' Loud,,,,,,,Picco UK ed etichetta da verificare.,da_verificare,wp-roni-size,"{""premi"": [""Mercury Music Prize 1997""]}"

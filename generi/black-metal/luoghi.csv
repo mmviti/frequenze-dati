@@ -1,0 +1,15 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+helvete,Helvete (negozio di dischi),,Schweigaards gate 56,Oslo,1991–1993,59.9105,10.766,approssimate,,,,Poi Neseblod Records nello stesso stabile; danneggiato da un incendio il 9/4/2024.,,,verificato,wp-early-norwegian-black-metal-scene,"{""precisione"": ""localita""}"
+toyengata,Appartamento di Euronymous,,Tøyengata (4° piano),Oslo,1993,59.915,10.764,approssimate,,,,Numero civico non indicato: per sobrietà basta la via.,,,verificato,wp-euronymous,"{""precisione"": ""localita""}"
+grieghallen,Grieghallen (studio di Pytten),,Edvard Griegs plass,Bergen,1992–1995,60.3888583,5.3282139,da_fonte,wp-grieg-hall,,,"Qui registrano Burzum, Mayhem, Immortal, Emperor, Enslaved, Gorgoroth.",,,verificato,wp-grieg-hall,
+creative,Creative Studios,,,Kolbotn,1987–1992,59.81,10.8,approssimate,,,,"Deathcrush, A Blaze in the Northern Sky, Under a Funeral Moon.",,,verificato,wp-a-blaze-in-the-northern-sky,"{""precisione"": ""localita""}"
+krakstad,Casa dei Mayhem,,,Kråkstad (Ski),1990–1991,59.68,10.83,approssimate,,,,,,,verificato,wp-dead-musician,"{""precisione"": ""localita""}"
+fantoft,Chiesa a pali di Fantoft,,,Bergen (Fana),incendio 1992,60.339,5.354,approssimate,,,,Ricostruita in circa sei anni (data di riapertura non indicata).,,,verificato,wp-fantoft-stave-church,"{""precisione"": ""localita""}"
+storetveit,Chiesa di Storetveit,,,Bergen (Minde),1992,60.351606808527,5.3450605273246,da_fonte,wp-storetveit-church,,,,,,verificato,wp-storetveit-church,
+holmenkollen,Cappella di Holmenkollen,,,Oslo,1992,59.9656639,10.6723278,da_fonte,wp-holmenkollen-chapel,,,,,,verificato,wp-holmenkollen-chapel,
+asane,Vecchia chiesa di Åsane,,,Bergen,1992,60.466964406964,5.322105109789,da_fonte,wp-asane-church,,,,,,verificato,wp-asane-church,
+skjold,Chiesa di Skjold,,,Vindafjord,1992,59.54,5.6,approssimate,,,,,,,verificato,wp-early-norwegian-black-metal-scene,"{""precisione"": ""localita""}"
+lillehammer,Bosco vicino a Lysgårdsbakken,,,Lillehammer,1992,61.12,10.48,approssimate,,,,,,,verificato,wp-early-norwegian-black-metal-scene,"{""precisione"": ""localita""}"
+lydloftet,Lydloftet,,,Ølen,1992,59.6,5.8,approssimate,,,,,,,verificato,wp-hordanes-land,"{""precisione"": ""localita""}"
+sunlight,Sunlight Studio,,,Stoccolma,1990,59.33,18.06,approssimate,,,,,,,verificato,wp-soulside-journey,"{""precisione"": ""localita""}"
+eiskeller,Eiskeller,,,Lipsia,1990,51.34,12.37,approssimate,,,,,,,verificato,wp-live-in-leipzig,"{""precisione"": ""localita""}"

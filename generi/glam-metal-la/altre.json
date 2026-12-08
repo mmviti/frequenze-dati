@@ -1,0 +1,239 @@
+{
+ "passaggi": [
+  {
+   "persona": "Axl Rose",
+   "percorso": [
+    "hrose",
+    "laguns",
+    "hrose",
+    "gnr"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/L.A._Guns"
+  },
+  {
+   "persona": "Izzy Stradlin",
+   "percorso": [
+    "hrose",
+    "gnr"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/Hollywood_Rose"
+  },
+  {
+   "persona": "Slash",
+   "percorso": [
+    "hrose",
+    "gnr"
+   ],
+   "nota": "Finalista anche all'audizione dei Poison, che scelgono C.C. DeVille.",
+   "fonte": "https://en.wikipedia.org/wiki/Hollywood_Rose"
+  },
+  {
+   "persona": "Steven Adler",
+   "percorso": [
+    "hrose",
+    "gnr"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/Hollywood_Rose"
+  },
+  {
+   "persona": "Tracii Guns",
+   "percorso": [
+    "laguns",
+    "hrose",
+    "gnr",
+    "laguns"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/L.A._Guns"
+  },
+  {
+   "persona": "Rob Gardner",
+   "percorso": [
+    "laguns",
+    "hrose",
+    "gnr"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/L.A._Guns"
+  },
+  {
+   "persona": "Ole Beich",
+   "percorso": [
+    "laguns",
+    "gnr"
+   ],
+   "nota": "Sostituito da Duff McKagan dopo due prove.",
+   "fonte": "https://en.wikipedia.org/wiki/Guns_N%27_Roses"
+  },
+  {
+   "persona": "Steve Riley",
+   "percorso": [
+    "wasp",
+    "laguns"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/W.A.S.P._(band)"
+  },
+  {
+   "persona": "Frankie Banali",
+   "percorso": [
+    "qr",
+    "wasp",
+    "qr"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/W.A.S.P._(band)"
+  },
+  {
+   "persona": "Carlos Cavazo",
+   "percorso": [
+    "qr",
+    "ratt"
+   ],
+   "nota": "Anni nei Ratt non indicati.",
+   "fonte": "https://en.wikipedia.org/wiki/Ratt"
+  },
+  {
+   "persona": "Juan Croucier",
+   "percorso": [
+    "dokken",
+    "ratt"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/Ratt"
+  },
+  {
+   "persona": "Kelly Nickels",
+   "percorso": [
+    "fasterp",
+    "laguns"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/L.A._Guns"
+  },
+  {
+   "persona": "Randy Castillo",
+   "percorso": [
+    "(Ozzy Osbourne)",
+    "motley"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/Randy_Castillo"
+  },
+  {
+   "persona": "Randy Rhoads",
+   "percorso": [
+    "qr",
+    "(Ozzy Osbourne)"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/Quiet_Riot"
+  },
+  {
+   "persona": "Tracii Guns e Nikki Sixx",
+   "percorso": [
+    "laguns",
+    "motley",
+    "(Brides of Destruction, 2002)"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/L.A._Guns"
+  }
+ ],
+ "vendite_dichiarate": [
+  {
+   "band": "motley",
+   "valore": "oltre 100 milioni di album nel mondo, 25 milioni negli USA",
+   "fonte": "https://en.wikipedia.org/wiki/M%C3%B6tley_Cr%C3%BCe_discography"
+  },
+  {
+   "band": "poison",
+   "valore": "oltre 65 milioni tra dischi e DVD nel mondo",
+   "fonte": "https://en.wikipedia.org/wiki/Poison_(band)"
+  },
+  {
+   "band": "gnr",
+   "valore": "Appetite for Destruction: oltre 30 milioni nel mondo; Use Your Illusion I e II: 35 milioni insieme, 14 milioni negli USA",
+   "fonte": "https://en.wikipedia.org/wiki/Guns_N%27_Roses"
+  },
+  {
+   "nota": "Cifre dichiarate dalle band o dalla stampa, non certificate: usarle solo come citazione, mai in un grafico accanto alle certificazioni."
+  }
+ ],
+ "morti_spettatori": [
+  {
+   "evento": "Monsters of Rock, Donington",
+   "data": "1988-08-20",
+   "persone": [
+    "Alan Dick",
+    "Landon Siggers"
+   ],
+   "causa": "schiacciati dalla folla durante il concerto dei Guns N' Roses",
+   "fonte": "https://en.wikipedia.org/wiki/Guns_N%27_Roses"
+  }
+ ],
+ "censura": {
+  "pmrc_fondazione": "1985-05",
+  "fondatrici": [
+   "Tipper Gore",
+   "Susan Baker",
+   "Pam Howar",
+   "Sally Nevius"
+  ],
+  "audizione_senato": "1985-09-19",
+  "testimoni_musicisti": [
+   "Dee Snider",
+   "Frank Zappa",
+   "John Denver"
+  ],
+  "parental_advisory": "1985-11-01",
+  "filthy_fifteen_perimetro": [
+   {
+    "pos": 5,
+    "band": "motley",
+    "brano": "Bastard",
+    "motivo": "violenza, linguaggio"
+   },
+   {
+    "pos": 9,
+    "band": "wasp",
+    "brano": "Animal (F**k Like a Beast)",
+    "motivo": "sesso, linguaggio, violenza"
+   }
+  ],
+  "nota": "La lista completa ha 15 brani di 15 artisti; nel perimetro solo Mötley Crüe e W.A.S.P.",
+  "fonte": "https://en.wikipedia.org/wiki/Parents_Music_Resource_Center"
+ },
+ "film": {
+  "titolo": "The Decline of Western Civilization Part II: The Metal Years",
+  "uscita": "1988-06-17",
+  "regia": "Penelope Spheeris",
+  "distribuzione": "New Line Cinema",
+  "durata_min": 93,
+  "budget_usd": 500000,
+  "incasso_usd": 373743,
+  "band": [
+   "Poison",
+   "London",
+   "Faster Pussycat",
+   "Odin",
+   "Lizzy Borden",
+   "Seduce",
+   "Megadeth",
+   "W.A.S.P. (Chris Holmes)"
+  ],
+  "luoghi": [
+   "gazzarris",
+   "cathouse"
+  ],
+  "nota": "I Guns N' Roses erano previsti e furono sostituiti all'ultimo dai Seduce. Alcune scene sono messe in scena.",
+  "fonte": "https://en.wikipedia.org/wiki/The_Decline_of_Western_Civilization_Part_II:_The_Metal_Years"
+ },
+ "contesto_classifiche": [
+  {
+   "fatto": "Pyromania dei Def Leppard è il primo album glam metal nella top 10 Billboard (12/3/1983), n. 2 il 14/5/1983, 123 settimane in classifica",
+   "fonte": "https://en.wikipedia.org/wiki/Glam_metal",
+   "nota": "Band inglese, fuori perimetro: solo come termine di paragone."
+  },
+  {
+   "fatto": "Slippery When Wet dei Bon Jovi: 8 settimane al n. 1, oltre 15 milioni di copie negli USA",
+   "fonte": "https://en.wikipedia.org/wiki/Glam_metal",
+   "nota": "Band del New Jersey, fuori perimetro."
+  },
+  {
+   "fatto": "Headbangers Ball: 'oltre 1,3 milioni di spettatori a settimana', chiuso a fine 1994",
+   "fonte": "https://en.wikipedia.org/wiki/Glam_metal"
+  }
+ ]
+}

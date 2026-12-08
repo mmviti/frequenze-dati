@@ -1,0 +1,21 @@
+id,tipo,testo,stato,fonti
+d01,discordanza,Batterista del primo concerto degli Stones (12/7/1962): batterista non confermato (pagina Rolling Stones); Mick Avory secondo alcuni racconti; Tony Chapman secondo lo stesso Avory,aperto,wp-the-rolling-stones;wp-mick-avory
+d02,discordanza,Uscita di John Steel dagli Animals: febbraio 1966 (pagina John Steel); marzo 1966 (pagina Barry Jenkins); aprile 1966 (pagina Eric Burdon),aperto,wp-john-steel-drummer;wp-barry-jenkins-musician;wp-eric-burdon
+d03,discordanza,"Ingresso di Jimmy Page negli Yardbirds: giugno 1966 (pagina Jeff Beck); 1966 al basso, chitarra solista dal 25/8/1966 (pagina Yardbirds)",aperto,wp-jeff-beck;wp-the-yardbirds
+d04,discordanza,Nascita degli Yardbirds: 1962 (Metropolitan Blues Quartet); 1963,aperto,wp-the-yardbirds
+d05,discordanza,Village Green Preservation Society in classifica UK: 48 (Wikipedia); nessun ingresso nel 1968 (Official Charts),aperto,wp-the-kinks-discography;occ-kinks
+d06,discordanza,Twink nei Pretty Things: 1968–1969 (pagina band); 1967–1969 (pagina Twink),aperto,wp-the-pretty-things;wp-twink-musician
+d07,discordanza,Morte di Viv Prince: 11/9/2025 (pagina band); inizio settimana del 7/9/2025 (pagina Viv Prince),aperto,wp-the-pretty-things;wp-viv-prince
+d08,discordanza,Causa della morte di Cyril Davies: endocardite (ufficiale); leucemia (citata spesso),aperto,wp-cyril-davies
+d09,discordanza,"Date d'ingresso in classifica Official Charts: la pagina artista e l'elenco dei n.1 usano date diverse per la stessa settimana (es. Get Off of My Cloud: ingresso 3/11/1965, n.1 4/11/1965)",aperto,occ-rolling-stones;occ-alltheno1songs-php
+r01,da_raccogliere,Pagina artista dei Them su officialcharts.com: confermare Here Comes the Night (2) e settimane in classifica di entrambi i singoli.,aperto,
+r02,da_raccogliere,Certificazioni RIAA dirette su riaa.com e BPI su bpi.co.uk (qui riportate da Wikipedia).,aperto,
+r03,da_raccogliere,Picchi Billboard verificati su billboard.com (qui dalle discografie Wikipedia).,aperto,
+r04,da_raccogliere,Data esatta del trasferimento degli Animals a Londra (1964) e la registrazione con Sonny Boy Williamson al Club a'Gogo.,aperto,
+r05,da_raccogliere,"Produttori, studi ed etichette degli album successivi ai primi (fatti: primo album di ogni band, Aftermath, Five Live, Roger the Engineer) per completare la matrice produttori × album.",aperto,
+r06,da_raccogliere,"Date esatte (giorni) del National Jazz Festival di Richmond 1963–65. Altri eventi della scena: tour britannico di Sonny Boy Williamson con gli Yardbirds, Ready Steady Go!, American Folk Blues Festival 1962.",aperto,
+r07,da_raccogliere,"Date di nascita e vita/morte di Billy Harrison, Ronnie Millings, Pat McAuley, Skip Alan, Pete Kitley, Tony Chapman, Art Wood, Herbie Goins, Duffy Power, Danny Thompson.",aperto,
+r08,da_raccogliere,"Anni esatti di uscita di Baker, Heckstall-Smith e Baldry da Blues Incorporated.",aperto,
+r09,da_raccogliere,"Anni di uscita di Mick Taylor (1974), Avory (1984), Gosling (1978) e fine dei Kinks (1996): non verificati in questa raccolta.",aperto,
+r10,da_raccogliere,"Coordinate dei luoghi: approssimate dall'indirizzo, da geocodificare prima della UI.",aperto,
+r11,da_raccogliere,"Manfred Mann: candidati al perimetro (Mann-Hugg Blues Brothers all'Ealing Club, 102 serate al Marquee). Per ora solo i tre n.1 UK in 'singoli_altri'.",aperto,

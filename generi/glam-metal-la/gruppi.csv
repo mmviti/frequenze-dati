@@ -1,0 +1,16 @@
+id,nome,ruolo,citta,inizio,fine,serie,nota,discordanza,verifica,stato,fonti,extra
+qr,Quiet Riot,centro,Los Angeles,1973,,1,"Nati come Mach 1, poi Little Women; il nome Quiet Riot dal maggio 1975. I primi due album (1978) escono solo in Giappone.",,,verificato,wp-quiet-riot,"{""nome_dal"": ""1975-05""}"
+motley,Mötley Crüe,centro,Los Angeles (Hollywood),1981,2015-12-31,2,"Formati all'inizio del 1981 da Nikki Sixx e Tommy Lee; ultimo concerto d'addio il 31/12/2015 allo Staples Center, ritorno annunciato nel settembre 2018.",,,verificato,wp-motley-crue,"{""primo_concerto"": ""1981-04-24"", ""ritorno"": ""2018-09""}"
+ratt,Ratt,centro,Los Angeles (Hollywood),1976,,3,"Stephen Pearcy fonda Firedome (1973) e Crystal Pystal (1974); Mickey Ratt dal 1976, Ratt dal 1977.",,,verificato,wp-ratt,"{""nome_dal"": ""1977""}"
+wasp,W.A.S.P.,centro,Los Angeles,1982,,4,Blackie Lawless e Randy Piper vengono dai Circus Circus; per poco si chiamano Sister.,,,verificato,wp-w-a-s-p-band,
+poison,Poison,centro,"Mechanicsburg, Pennsylvania → Los Angeles",1983,,5,Nati come Paris nel 1980 a Mechanicsburg; a marzo 1983 cambiano nome in Poison e partono per la California. Unica band del perimetro non nata a Los Angeles: è dentro perché la carriera comincia sul Sunset Strip.,,,verificato,wp-poison-band,
+gnr,Guns N' Roses,centro,Los Angeles,1985-03,,6,Nati a marzo 1985 dalla fusione di Hollywood Rose e L.A. Guns; la formazione classica è fissata il 4/6/1985.,,,verificato,wp-guns-n-roses,"{""primo_concerto"": ""1985-03-26""}"
+laguns,L.A. Guns,centro,Los Angeles,1983,,7,Fondati da Tracii Guns e Rob Gardner; rifondati nel 1986 dopo la nascita dei Guns N' Roses.,,,verificato,wp-l-a-guns,
+warrant,Warrant,centro,Los Angeles (Hollywood),1984,,8,"Fondati dal batterista Max Asher, che dà il nome; Jani Lane e Steven Sweet arrivano a settembre 1986.",,,verificato,wp-warrant-american-band,
+hrose,Hollywood Rose,antenato,Los Angeles,1983-06,1985-03,,"Primo concerto all'Orphanage di North Hollywood con il nome AXL, poi Rose, poi Hollywood Rose. Sciolti nel 1984, riuniti per il concerto del 1/1/1985, poi fusi con gli L.A. Guns.",,,verificato,wp-hollywood-rose,
+circus,Circus Circus,antenato,Los Angeles,,,,Band di Blackie Lawless e Randy Piper; suona allo Starwood (anni non indicati).,,,verificato,wp-w-a-s-p-band,
+paris,Paris,antenato,"Mechanicsburg, Pennsylvania",1980,1983-03,,,,,verificato,wp-poison-band,
+mickeyratt,Mickey Ratt,antenato,Los Angeles,1976,1977,,Ci suona Jake E. Lee.,,,verificato,wp-ratt,
+hanoi,Hanoi Rocks,contorno,Helsinki,,,,Band finlandese: il batterista Razzle muore nell'incidente di Vince Neil (8/12/1984).,,,verificato,wp-razzle-musician,
+dokken,Dokken,contorno,Los Angeles,,,,Citati tra le band di Los Angeles nella voce Glam metal; Juan Croucier ci suona prima dei Ratt. Discografia non raccolta.,,,verificato,wp-glam-metal,
+fasterp,Faster Pussycat,contorno,Los Angeles,,,,Nel film The Decline of Western Civilization Part II; Kelly Nickels ne esce per gli L.A. Guns. Discografia non raccolta.,,,verificato,wp-the-decline-of-western-civilization-part-ii-the-metal-yea,

@@ -1,0 +1,11 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+hacienda,The Haçienda (FAC 51),,11–13 Whitworth Street West,Manchester,1982–1997,53.4744,-2.247,approssimate,,,,Capienza non indicata dalla fonte. Peter Hook (2009): perdite fino a 18 milioni di sterline negli ultimi anni.,,,verificato,wp-the-hacienda,
+fac251,Sede Factory (FAC 251),,Charles Street,Manchester,1990–1992,53.473,-2.2385,approssimate,,,,,,,verificato,wp-factory-records,
+palatine,Prima sede Factory (casa di Alan Erasmus),,86 Palatine Road,Manchester (Didsbury),1978–1990,53.421,-2.2325,approssimate,,,,,,,verificato,wp-factory-records,
+gmex,G-Mex Centre,,Windmill Street,Manchester,1986–,53.4762,-2.2475,approssimate,,,,,,,verificato,wp-g-mex,"{""capienza"": 9500, ""capienza_in_piedi"": 12500}"
+eastern-bloc,Eastern Bloc Records,,Afflecks Palace / Oldham Street (da verificare),Manchester,,53.4834,-2.236,approssimate,,,,,,Indirizzo e anni non nella fonte.,da_verificare,wp-808-state,"{""id_raccolta"": ""eastern_bloc""}"
+strawberry,Strawberry Studios,,Waterloo Road,Stockport,,53.4108,-2.156,approssimate,,,,,,Indirizzo non dalla fonte consultata.,da_verificare,wp-james-band,
+spike,Spike Island,,isola artificiale sul canale di St Helens,Widnes,,53.355,-2.7335,approssimate,,,,,,,verificato,wp-spike-island-concert,
+empress,Empress Ballroom (Winter Gardens),,,Blackpool,,53.817,-3.052,approssimate,,,,,,,verificato,wp-the-stone-roses,
+allypally,Alexandra Palace,,,Londra,,51.5942,-0.13,approssimate,,,,,,,verificato,wp-the-stone-roses,
+heaton,Heaton Park,,,Manchester,,53.536,-2.256,approssimate,,,,,,,verificato,wp-the-stone-roses,
