@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GRIST_API_KEY: ${{ secrets.GRIST_API_KEY }}
-      GRIST_DOC_ID: ${{ secrets.GRIST_DOC_ID }}
+      GRIST_DOC_ID: ${{ secrets.GRIST_DOC_ID || 'uLhUnbnPnnrvZHwBqfuHtg' }}   # id del documento "Frequenze dati": da solo non dà accesso, serve la chiave
       GRIST_URL: ${{ vars.GRIST_URL || 'https://docs.getgrist.com' }}
     steps:
       - uses: actions/checkout@v4

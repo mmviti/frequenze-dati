@@ -65,7 +65,7 @@ Il controllo guarda colonne, campi obbligatori, tipi, valori ammessi, chiavi rip
 
 ## Configurazione (una volta sola)
 
-1. Segreti del repo (*Settings → Secrets and variables → Actions*): `GRIST_API_KEY` (dal profilo Grist, sezione API) e `GRIST_DOC_ID` (dalle impostazioni del documento). Per un sito di squadra Grist, la variabile `GRIST_URL` (es. `https://squadra.getgrist.com`).
+1. Segreto del repo (*Settings → Secrets and variables → Actions*): `GRIST_API_KEY` (dal profilo Grist, sezione API). L'id del documento è già in `.github/workflows/grist.yml`; un segreto `GRIST_DOC_ID` lo sostituisce. Per un sito di squadra Grist, la variabile `GRIST_URL` (es. `https://squadra.getgrist.com`).
 2. *Settings → Actions → General → Workflow permissions*: "Allow GitHub Actions to create and approve pull requests", perché lo scaricamento possa aprire la pull request.
 3. *Settings → Pages*: "Deploy from a branch", `main`, cartella `/ (root)`.
 4. Primo caricamento: *Actions → Grist → Run workflow → carica*.
