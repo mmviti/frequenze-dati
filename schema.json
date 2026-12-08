@@ -1,0 +1,188 @@
+{
+ "nome": "Frequenze · schema comune dei dati",
+ "versione": 1,
+ "nota": "Le stesse tabelle per ogni genere, in generi/<genere>/<tabella>.csv (UTF-8, separatore virgola, prima riga = nomi dei campi). Ogni riga cita le sue fonti con gli id della tabella fonti, separati da ';'. Il controllo è strumenti/controlla.py. Le tabelle di un solo genere non ancora modellate stanno in generi/<genere>/altre.json.",
+ "tipi": {
+  "testo": "testo libero",
+  "id": "minuscole, cifre e trattini: elvis-presley",
+  "rif": "id di un'altra tabella dello stesso genere",
+  "rif_multi": "più id separati da ';'",
+  "data": "AAAA, AAAA-MM o AAAA-MM-GG: la precisione è quella della fonte, mai inventata",
+  "anno": "AAAA",
+  "intero": "numero intero",
+  "decimale": "numero con il punto",
+  "booleano": "vero o falso",
+  "elenco": "uno dei valori in 'valori'",
+  "json": "oggetto JSON per i campi propri di un solo genere (es. fine_sun a Memphis)"
+ },
+ "campi_comuni": {
+  "nota": {"tipo": "testo", "descrizione": "Contesto utile alla storia."},
+  "discordanza": {"tipo": "testo", "descrizione": "Le fonti non concordano: chi dice cosa."},
+  "verifica": {"tipo": "testo", "descrizione": "Cosa manca o è dedotto, e perché."},
+  "stato": {"tipo": "elenco", "valori": ["verificato", "da_verificare", "discordanza"], "descrizione": "Calcolabile: discordanza se c'è il campo discordanza, da_verificare se c'è verifica, altrimenti verificato."},
+  "fonti": {"tipo": "rif_multi", "tabella": "fonti", "obbligatorio": true, "descrizione": "Può mancare solo se il campo verifica dice cosa manca."},
+  "extra": {"tipo": "json", "descrizione": "Campi di un solo genere. Se un campo serve a più generi, diventa una colonna."}
+ },
+ "tabelle": {
+  "fonti": {
+   "descrizione": "Ogni fonte una volta sola; le altre tabelle la citano per id.",
+   "chiave": "id",
+   "campi": {
+    "id": {"tipo": "id", "obbligatorio": true},
+    "url": {"tipo": "testo", "obbligatorio": true},
+    "titolo": {"tipo": "testo", "obbligatorio": true},
+    "editore": {"tipo": "testo", "obbligatorio": true, "descrizione": "Wikipedia, Official Charts Company, UCSB…"},
+    "tipo": {"tipo": "elenco", "valori": ["enciclopedia", "classifica", "ente", "archivio", "stampa", "sito_dedicato", "database"], "obbligatorio": true},
+    "consultata": {"tipo": "data", "obbligatorio": true}
+   }
+  },
+  "gruppi": {
+   "descrizione": "Band, solisti con il loro gruppo, collettivi: chi firma le uscite.",
+   "chiave": "id",
+   "campi": {
+    "id": {"tipo": "id", "obbligatorio": true},
+    "nome": {"tipo": "testo", "obbligatorio": true},
+    "ruolo": {"tipo": "elenco", "valori": ["centro", "antenato", "contorno"], "obbligatorio": true, "descrizione": "centro = dentro il perimetro della storia"},
+    "citta": {"tipo": "testo"},
+    "inizio": {"tipo": "data"},
+    "fine": {"tipo": "data"},
+    "serie": {"tipo": "intero", "descrizione": "Colore della serie nello stile del genere (1–6)."},
+    "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}, "extra": {}
+   }
+  },
+  "persone": {
+   "descrizione": "Musicisti, produttori, DJ, discografici, familiari: chiunque compaia in membri, eventi o morti.",
+   "chiave": "id",
+   "campi": {
+    "id": {"tipo": "id", "obbligatorio": true},
+    "nome": {"tipo": "testo", "obbligatorio": true},
+    "nascita": {"tipo": "data"},
+    "luogo_nascita": {"tipo": "testo"},
+    "ruolo_scena": {"tipo": "testo", "descrizione": "Per chi non è membro di un gruppo: produttore, DJ, talent scout…"},
+    "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}, "extra": {}
+   }
+  },
+  "membri": {
+   "descrizione": "Una riga per ogni periodo di una persona in un gruppo: chi torna ha due righe.",
+   "campi": {
+    "gruppo": {"tipo": "rif", "tabella": "gruppi", "obbligatorio": true},
+    "persona": {"tipo": "rif", "tabella": "persone", "obbligatorio": true},
+    "da": {"tipo": "anno", "descrizione": "Vuoto = la fonte non dà l'anno di ingresso."},
+    "a": {"tipo": "anno"},
+    "ruolo": {"tipo": "testo"},
+    "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}, "extra": {}
+   }
+  },
+  "uscite": {
+   "descrizione": "Singoli, album, EP, raccolte. Picchi e certificazioni stanno nelle tabelle classifiche e certificazioni.",
+   "chiave": "id",
+   "campi": {
+    "id": {"tipo": "id", "obbligatorio": true},
+    "gruppo": {"tipo": "rif", "tabella": "gruppi", "obbligatorio": true},
+    "formato": {"tipo": "elenco", "valori": ["singolo", "album", "ep", "raccolta", "live", "demo", "non_indicato"], "obbligatorio": true, "descrizione": "non_indicato = la fonte non dice se è singolo o album (es. le uscite house e techno su 12 pollici)."},
+    "titolo": {"tipo": "testo", "obbligatorio": true},
+    "lato_b": {"tipo": "testo"},
+    "data": {"tipo": "data", "descrizione": "Vuota = data non ancora raccolta (non si inventa)."},
+    "etichetta": {"tipo": "testo", "descrizione": "Con il numero di catalogo se c'è: Sun 209."},
+    "tipo": {"tipo": "testo", "descrizione": "Per gli album: studio, raccolta, EP…"},
+    "produttore": {"tipo": "testo", "descrizione": "Nomi separati da ';'."},
+    "studio": {"tipo": "testo", "descrizione": "Studi di registrazione, separati da ';'."},
+    "registrazione": {"tipo": "testo", "descrizione": "Periodo di registrazione come lo dà la fonte."},
+    "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}, "extra": {}
+   }
+  },
+  "classifiche": {
+   "descrizione": "Un picco per riga: uscita × classifica × lato. Riga con picco vuoto = non entra, confermato dalla fonte; nessuna riga = dato non cercato o non trovato.",
+   "campi": {
+    "uscita": {"tipo": "rif", "tabella": "uscite", "obbligatorio": true},
+    "classifica": {"tipo": "elenco", "valori": ["us_pop", "us_album", "us_country", "us_rnb", "us_rnb_album", "us_rap", "us_dance", "us_rock", "us_jazz", "us_easy", "us_world", "us_indie_album", "us_cashbox", "uk_singoli", "uk_album", "uk_indie_singoli", "uk_indie_album", "de_singoli", "de_album", "at_singoli", "at_album", "ch_singoli", "ch_album", "nl_singoli", "nl_album", "fi_singoli", "fi_album", "no_album", "se_album", "irl_singoli", "aus_singoli", "aus_album", "ca_singoli", "jm_singoli", "br_singoli"], "obbligatorio": true, "descrizione": "us_pop = Billboard pop: Hot 100 dall'agosto 1958, prima la classifica indicata dalla fonte. us_album = Billboard 200. Le classifiche nazionali sono <paese>_singoli e <paese>_album."},
+    "lato": {"tipo": "elenco", "valori": ["a", "b"], "obbligatorio": true},
+    "picco": {"tipo": "intero", "descrizione": "Vuoto = la fonte conferma che l'uscita non entra in quella classifica."},
+    "settimane": {"tipo": "intero"},
+    "settimane_n1": {"tipo": "intero"},
+    "ingresso": {"tipo": "data", "descrizione": "Data del primo ingresso in classifica."},
+    "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}
+   }
+  },
+  "certificazioni": {
+   "campi": {
+    "uscita": {"tipo": "rif", "tabella": "uscite", "obbligatorio": true},
+    "ente": {"tipo": "elenco", "valori": ["RIAA", "BPI", "RMNZ", "BVMI", "IFPI", "SNEP", "FIMI", "ARIA", "MC", "PMB", "CAPIF"], "obbligatorio": true, "descrizione": "MC = Music Canada, PMB = Pro-Música Brasil, CAPIF = Argentina."},
+    "livello": {"tipo": "elenco", "valori": ["argento", "oro", "platino", "diamante"], "obbligatorio": true},
+    "multiplo": {"tipo": "intero", "descrizione": "2 per 2× platino; vuoto = 1"},
+    "lato": {"tipo": "elenco", "valori": ["a", "b"]},
+    "data": {"tipo": "data", "descrizione": "Data della certificazione, se la fonte la dà."},
+    "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}
+   }
+  },
+  "eventi": {
+   "chiave": "id",
+   "campi": {
+    "id": {"tipo": "id", "obbligatorio": true},
+    "data": {"tipo": "data", "obbligatorio": true, "descrizione": "Vuota solo se la fonte non dà una data precisa: il suo testo ('1980/1981') sta in extra.data_testo."},
+    "tipo": {"tipo": "testo", "obbligatorio": true, "descrizione": "registrazione, concerto, radio, contratto, formazione…"},
+    "testo": {"tipo": "testo", "obbligatorio": true},
+    "gruppo": {"tipo": "rif", "tabella": "gruppi"},
+    "luogo": {"tipo": "rif", "tabella": "luoghi"},
+    "citta": {"tipo": "testo"},
+    "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}, "extra": {}
+   }
+  },
+  "luoghi": {
+   "chiave": "id",
+   "campi": {
+    "id": {"tipo": "id", "obbligatorio": true},
+    "nome": {"tipo": "testo", "obbligatorio": true},
+    "tipo": {"tipo": "testo", "descrizione": "club, studio, etichetta, casa, radio…"},
+    "indirizzo": {"tipo": "testo"},
+    "citta": {"tipo": "testo"},
+    "anni": {"tipo": "testo", "descrizione": "Anni di attività come li dà la fonte: 1977–1982."},
+    "lat": {"tipo": "decimale", "descrizione": "Vuota solo se coordinate = mancanti."},
+    "lon": {"tipo": "decimale"},
+    "coordinate": {"tipo": "elenco", "valori": ["da_fonte", "approssimate", "mancanti"], "obbligatorio": true, "descrizione": "approssimate = solo per disegnare la mappa, senza fonte cartografica; mancanti = il luogo non va sulla mappa finché non si trovano"},
+    "fonte_coordinate": {"tipo": "rif", "tabella": "fonti"},
+    "dal": {"tipo": "data"},
+    "gruppo": {"tipo": "rif", "tabella": "gruppi"},
+    "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {"tipo": "rif_multi", "tabella": "fonti", "obbligatorio": false}, "extra": {}
+   }
+  },
+  "morti": {
+   "campi": {
+    "persona": {"tipo": "rif", "tabella": "persone", "obbligatorio": true},
+    "relazione": {"tipo": "elenco", "valori": ["membro", "scena", "familiare"], "obbligatorio": true},
+    "legame": {"tipo": "testo", "descrizione": "Per i familiari: moglie di Roy Orbison…"},
+    "gruppo": {"tipo": "rif", "tabella": "gruppi"},
+    "data": {"tipo": "data", "obbligatorio": true, "descrizione": "Vuota solo se la fonte non dà una data precisa: il suo testo sta in extra.data_testo."},
+    "luogo": {"tipo": "testo"},
+    "eta": {"tipo": "intero"},
+    "causa": {"tipo": "testo", "descrizione": "Causa ufficiale; 'causa non resa pubblica' se non c'è; vuota = non ancora raccolta."},
+    "categoria": {"tipo": "elenco", "valori": ["cuore", "tumore", "ictus", "malattia", "infezione", "polmoni", "covid", "aids", "alcol", "overdose", "suicidio", "incidente", "omicidio", "violenza", "calca", "naturale", "vecchiaia/complicazioni", "non resa pubblica", "non nota"], "descrizione": "Per confrontare i generi. non resa pubblica = la famiglia o la fonte non la dicono; non nota = la fonte non l'ha trovata. Il valore originale, se diverso, resta in extra."},
+    "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}, "extra": {}
+   }
+  },
+  "da_fare": {
+   "descrizione": "Le discordanze generali e i dati ancora da raccogliere: diventano il cruscotto del lavoro.",
+   "chiave": "id",
+   "campi": {
+    "id": {"tipo": "id", "obbligatorio": true},
+    "tipo": {"tipo": "elenco", "valori": ["discordanza", "da_raccogliere"], "obbligatorio": true},
+    "testo": {"tipo": "testo", "obbligatorio": true},
+    "stato": {"tipo": "elenco", "valori": ["aperto", "chiuso"], "obbligatorio": true},
+    "fonti": {"tipo": "rif_multi", "tabella": "fonti", "obbligatorio": false}
+   }
+  },
+  "etichette": {
+   "descrizione": "Etichette discografiche e negozi che fanno da etichetta.",
+   "chiave": "id",
+   "campi": {
+    "id": {"tipo": "id", "obbligatorio": true},
+    "nome": {"tipo": "testo", "obbligatorio": true},
+    "citta": {"tipo": "testo"},
+    "fondazione": {"tipo": "data"},
+    "fine": {"tipo": "data"},
+    "fondatori": {"tipo": "testo", "descrizione": "Nomi separati da ';'."},
+    "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}, "extra": {}
+   }
+  }
+ }
+}

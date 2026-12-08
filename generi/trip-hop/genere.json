@@ -1,0 +1,18 @@
+{
+ "id": "trip-hop",
+ "titolo": "(da scegliere)",
+ "perimetro": "Il trip hop di Bristol, dal Wild Bunch (1982) a Mezzanine (1998), con le code fino a Third (2008) e Heligoland (2010)",
+ "raccolti_il": "2026-12-07",
+ "nota": "Ogni valore ha la sua fonte. Picchi e settimane UK controllati sulle pagine artista di officialcharts.com; certificazioni BPI dalle discografie e dalle pagine degli album di Wikipedia, che citano il database BPI (bpi.co.uk non si apre da qui). Picchi USA dalle stesse discografie, che citano Billboard.",
+ "fonti_uk": {
+  "ma": "https://www.officialcharts.com/artist/28023/massive-attack/",
+  "ph": "https://www.officialcharts.com/artist/30605/portishead/",
+  "tricky": "https://www.officialcharts.com/artist/29831/tricky/"
+ },
+ "fonti_bpi": {
+  "nota": "Il database BPI (bpi.co.uk/brit-certified) non si apre da qui: le certificazioni vengono dalle tabelle Wikipedia che lo citano.",
+  "ma": "https://en.wikipedia.org/wiki/Massive_Attack_discography",
+  "ph": "https://en.wikipedia.org/wiki/Portishead_discography"
+ },
+ "luoghi_nota": "Coordinate approssimate al millesimo, solo per disegnare la mappa. State of Art non ha ancora un indirizzo verificato."
+}

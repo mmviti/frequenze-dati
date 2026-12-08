@@ -1,0 +1,11 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+belleville,Belleville High School,scuola,,"Belleville, Michigan",fine anni '70 – primi '80,42.205,-83.485,approssimate,,,,"Atkins, May e Saunderson la frequentano.",,,verificato,wp-the-belleville-three,
+mi,Music Institute,club,"1315 Broadway, Detroit",,maggio 1988 – novembre 1989,42.3355,-83.0475,approssimate,,,,"Ex negozio di scarpe di quattro piani; niente alcol, juice bar; venerdì «the Next Generation» con May e D-Wynn, sabato «Back To Basics».",,,verificato,redbullmusicacademy-music-institute-nightclubbing,
+transmat-hq,"Transmat e Metroplex, «Techno Boulevard»",etichetta,"Gratiot Avenue, Eastern Market",,dal 1986,42.345,-83.041,approssimate,,,,,,,verificato,wp-transmat,"{""id_raccolta"": ""transmat_hq""}"
+heaven,Heaven,club,"Seven Mile Road e Woodward Avenue, sopra il Gas Station",,1989–1995,42.432,-83.1,approssimate,,,,Resident Ken Collier; l'edificio è demolito nel 1996.,,,verificato,redbullmusicacademy-ken-collier,
+studio54det,Studio 54 (Detroit),club,sotto il Leland Hotel,,metà–fine anni '70,42.3365,-83.0545,approssimate,,,,,,,verificato,redbullmusicacademy-ken-collier,
+wgpr,WGPR 107.5,radio,,,Mojo dal 1977,,,mancanti,,,,,,,verificato,wp-the-electrifying-mojo,
+wjlb,WJLB 97.9,radio,,,Mojo dal 1982 circa,,,mancanti,,,,,,,verificato,wp-the-electrifying-mojo,
+harmonie,Harmonie Park,feste,,,"1988, prima del Music Institute",42.3355,-83.0455,approssimate,,,,Due feste di prova in uno studio di danza.,,,verificato,redbullmusicacademy-music-institute-nightclubbing,
+hart,Hart Plaza,festival,,,dal 2000,42.3275,-83.0435,approssimate,,,,,,,verificato,wp-detroit-techno,
+tresor,Tresor,club,,Berlino,dal marzo 1991,,,mancanti,,,,,,,verificato,wp-detroit-techno,

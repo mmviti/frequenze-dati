@@ -1,0 +1,8 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+cbgb,CBGB,,315 Bowery,New York,1973–2006,40.7253,-73.9919,approssimate,,,,"Chiuso il 15/10/2006, ultimo concerto di Patti Smith.",,,verificato,wp-cbgb,"{""capienza"": 350}"
+maxs,Max's Kansas City,,213 Park Avenue South,New York,"1965–1974, 1975–1981",40.7368,-73.9889,approssimate,,,,"Riaperto nel 1975 da Tommy Dean Mills, concerti prenotati da Peter Crowley.",,,verificato,wp-max-s-kansas-city,
+sex,SEX (430 King's Road),,"430 King's Road, Chelsea",Londra,"SEX dal 1974, Seditionaries dal dicembre 1976",51.4819,-0.1793,approssimate,,,,Negozio di Vivienne Westwood e Malcolm McLaren; Glen Matlock ci lavorava il sabato.,,,verificato,wp-sex-boutique,
+100club,100 Club,,100 Oxford Street,Londra,punk special 20–21/9/1976,51.5163,-0.1353,approssimate,,,,,,,verificato,wp-100-club-punk-special,"{""capienza"": 600}"
+roxy,The Roxy,,"41–43 Neal Street, Covent Garden",Londra,1976–1978,51.514,-0.1255,approssimate,,,,,,,verificato,wp-the-roxy-london,
+roundhouse,Roundhouse,,"Chalk Farm Road, Camden",Londra,Ramones 4/7/1976,51.5432,-0.1519,approssimate,,,,,,,verificato,wp-ramones,
+lfth,Lesser Free Trade Hall,,Peter Street,Manchester,4/6 e 20/7/1976,53.4778,-2.247,approssimate,,,,,,,verificato,wp-lesser-free-trade-hall,"{""capienza"": 150}"

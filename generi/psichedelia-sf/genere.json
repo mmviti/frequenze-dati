@@ -1,0 +1,20 @@
+{
+ "id": "psichedelia-sf",
+ "titolo_di_lavoro": "(da scegliere)",
+ "perimetro": "Rock psichedelico della Bay Area di San Francisco, dagli Acid Tests (fine 1965) alla chiusura del Fillmore West (4/7/1971)",
+ "raccolti_il": "2026-12-06",
+ "nota": "Ogni valore ha la sua fonte. Picchi USA dalle pagine Wikipedia che citano Billboard (billboard.com non si apre da qui). Certificazioni controllate sul database RIAA (riaa.com) dove la ricerca restituisce l'artista; il database mostra solo i primi risultati ('Show more'), quindi un'assenza non prova che la certificazione non esista. Nel 1968–1970 il Billboard 200 si chiamava 'Top LPs': lo indichiamo come picco_us. Le pagine Wikipedia sono lette tramite copie in cache datate 2026: le morti fino a ottobre 2026 sono coperte.",
+ "nota_classifiche": "I picchi UK non sono ancora stati controllati su officialcharts.com: per gli anni '60 quasi nessuno di questi album entrò nella classifica britannica (vedi da_raccogliere).",
+ "luoghi_nota": "Coordinate approssimate ricavate dall'indirizzo (non da una fonte): da geocodificare prima della UI.",
+ "morti_nota": "Altre persone della scena morte (non musicisti delle band): Charles Sullivan (ucciso, 2/8/1966), Bill Graham (incidente in elicottero, 25/10/1991), Matthew Katz (30/9/2023, causa non indicata). Nessuna morte riportata dalle pagine consultate per: Kreutzmann (ultimo superstite della formazione originale dei Grateful Dead), Hart, Kaukonen, Casady, Slick, Freiberg, Melton, Rolie, Shrieve, Getz, Areas, Carabello, Lewis, Mosley (pagine personali, vivi); Constanten (la pagina non lo dice in modo esplicito); Hornsby, Cohen, Carlos Santana (pagine personali non aperte); Albin (compie 81 anni nel giugno 2025); Stevenson (pagina ferma al 2010).",
+ "fonti_riaa": {
+  "gd": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=grateful+dead",
+  "ja": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=jefferson+airplane",
+  "joplin": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=janis+joplin",
+  "bbhc": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=big+brother",
+  "santana": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=santana",
+  "qms": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=quicksilver+messenger+service",
+  "cjf": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=country+joe",
+  "mg": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=moby+grape"
+ }
+}

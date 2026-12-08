@@ -1,0 +1,11 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+bankhead,Bankhead / Center Hill,quartiere,,,,33.776,-84.468,approssimate,,,,,,,verificato,wp-t-i,"{""artisti"": [""ti"", ""shawtylo""]}"
+bowen,Bowen Homes,case popolari,,,,33.787,-84.474,approssimate,,,,"Il video di 'What Up, What's Haapnin' di T.I. è girato qui.",,,verificato,wp-shawty-lo,"{""artisti"": [""shawtylo""]}"
+crucial,Club Crucial,locale,,,,,,mancanti,,,,,,,verificato,wp-t-i,"{""artisti"": [""ti""]}"
+decatur,Decatur,città,,,,33.775,-84.296,approssimate,,,,,,,verificato,wp-gucci-mane,"{""artisti"": [""gucci""]}"
+eastatl,East Atlanta (Zone 6),quartiere,,,,33.74,-84.34,approssimate,,,,,,,verificato,wp-gucci-mane,"{""artisti"": [""gucci""]}"
+patchwerk,PatchWerk Recording Studios,studio,,,,,,mancanti,,,,,,,verificato,wp-let-s-get-it-thug-motivation-101,"{""album"": [""Let's Get It: Thug Motivation 101""]}"
+stankonia,Stankonia Recording Studios,studio,,,,,,mancanti,,,,,,,verificato,wp-let-s-get-it-thug-motivation-101,"{""album"": [""Let's Get It: Thug Motivation 101""]}"
+dirtysouth,Dirty South Studios,studio,,,,,,mancanti,,,,,,,verificato,wp-let-s-get-it-thug-motivation-101,"{""album"": [""Let's Get It: Thug Motivation 101""]}"
+gh-hq,"Grand Hustle, 1425 Ellsworth Industrial",etichetta,,,,,,mancanti,,,,,,,verificato,wp-grand-hustle-records,"{""artisti"": [""ti""], ""id_raccolta"": ""gh_hq""}"
+forrest,"FCI Forrest City, Arkansas",carcere,,,,35.008,-90.79,approssimate,,,,,,,verificato,wp-t-i,"{""artisti"": [""ti""]}"

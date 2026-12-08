@@ -1,0 +1,47 @@
+{
+ "id": "trap",
+ "titolo_di_lavoro": "(da decidere)",
+ "perimetro": "La trap di Atlanta negli anni 2000: da I'm Serious di T.I. (2001) a Flockaveli di Waka Flocka Flame (2010)",
+ "raccolti_il": "2026-12-06/07",
+ "nota": "Ogni valore ha la sua fonte. Picchi USA dalle discografie e pagine degli album su Wikipedia in inglese, che citano Billboard (billboard.com non si apre da qui). Certificazioni: campo 'riaa' come su Wikipedia, campo 'riaa_db' controllato sul database RIAA con la data dell'ultima certificazione (null = non trovata nella ricerca). I campi 'discordanza' e 'verifica' segnalano fonti in disaccordo e dati da ricontrollare.",
+ "genere": {
+  "origine_del_nome": "Dal termine di Atlanta 'trap house', la casa dove si spaccia droga; riferimenti nei testi dal 1991, suono moderno dal 1999 secondo Wikipedia.",
+  "citazione": {
+   "testo": "the trap in the early 2000s wasn't a genre, it was a real place",
+   "autore": "David Drake, Complex",
+   "fonte": "https://en.wikipedia.org/wiki/Trap_music_(hip_hop)"
+  },
+  "paternita": "T.I. dice di aver creato il genere e il nome con Trap Muzik (2003), in un'intervista del 2012; Okayplayer (2017) nota che se ne attribuiscono l'invenzione sia T.I. sia Gucci Mane.",
+  "precursori": [
+   {
+    "anno": 1992,
+    "opera": "UGK, 'Pocket Full of Stones' (Too Hard to Swallow) e 'Cocaine in the Back of the Ride' (The Southern Way)"
+   },
+   {
+    "anno": 1996,
+    "opera": "Master P, 'Mr. Ice Cream Man'"
+   },
+   {
+    "anno": 2001,
+    "opera": "T.I., 'Dope Boyz' (I'm Serious): la parola 'trap' nel testo"
+   }
+  ],
+  "suono": {
+   "batteria": "Roland TR-808: cassa profonda con decadimento lungo, rullante secco, charleston in terzine o a doppio/triplo tempo",
+   "altro": "swell di synth, archi e ottoni",
+   "bpm_tipico": 70,
+   "bpm_doppio_tempo": 140,
+   "bpm_min": 50,
+   "bpm_max": 88
+  },
+  "fonte": "https://en.wikipedia.org/wiki/Trap_music_(hip_hop)",
+  "scena": {
+   "nyt_2009": "Il New York Times (2009) scrive che dopo il 2000 Atlanta passa 'dai margini a centro di gravità dell'hip hop' e indica Fatboi, Shawty Redd e Zaytoven come i produttori più richiesti della città.",
+   "fatboi_808": "Fatboi definisce la Roland TR-808 'centrale' per snap, crunk, trap e pop rap di Atlanta.",
+   "prima": "Dalla fine degli anni '90 ai primi 2000 domina il crunk di Lil Jon.",
+   "fonte": "https://en.wikipedia.org/wiki/Atlanta_hip_hop"
+  }
+ },
+ "luoghi_nota": "Coordinate approssimate del centro del quartiere o della città, solo per disegnare la mappa; quelle vuote sono da geocodificare.",
+ "affiliazioni_nota": "Anni ricavati dalle pagine citate; 'stima': True quando un estremo non è indicato (nel grafico tratteggiato)."
+}

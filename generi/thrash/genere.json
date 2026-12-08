@@ -1,0 +1,17 @@
+{
+ "id": "thrash",
+ "titolo_di_lavoro": "(da scegliere)",
+ "perimetro": "Thrash metal della San Francisco Bay Area, dal 1979 (nascita degli Exodus) al 1992 (Force of Habit, The Ritual; dopo il Black Album di Metallica la scena si disperde); Megadeth e Slayer (Los Angeles) inclusi come band ospiti per i loro legami con la scena",
+ "raccolti_il": "2026-12-06",
+ "nota": "Ogni valore ha la sua fonte. Wikipedia in inglese per formazioni, date e picchi USA (le discografie citano Billboard; billboard.com non si apre da qui). Picchi UK e settimane controllati su officialcharts.com per Metallica, Exodus, Testament e Death Angel (campo verifica_uk). Certificazioni RIAA controllate sul database RIAA solo per Metallica (risultati parziali). Il sito del Metallica 40th (metallica.com) dà indirizzi e prime date dei locali di San Francisco. Possessed, Vio-lence e Forbidden non risultano in classifica UK secondo le pagine consultate, ma Official Charts non è stato controllato per loro.",
+ "luoghi_nota": "Coordinate approssimate ricavate dall'indirizzo (o dal centro della città dove manca l'indirizzo): da geocodificare prima della UI.",
+ "fonti_uk": {
+  "metallica": "https://www.officialcharts.com/artist/24423/metallica/",
+  "exodus": "https://www.officialcharts.com/artist/4275/exodus/",
+  "testament": "https://www.officialcharts.com/artist/4553/testament/",
+  "deathangel": "https://www.officialcharts.com/artist/32079/death-angel/"
+ },
+ "fonti_riaa": {
+  "metallica": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=metallica"
+ }
+}

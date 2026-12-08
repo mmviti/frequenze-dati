@@ -1,0 +1,13 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+kalakuta,Kalakuta Republic (oggi Kalakuta Museum),,"14 Agege Motor Road, Idi-Oro, Mushin, Lagos",,1974 (nome) – 1977; museo dal 2012,6.534,3.358,approssimate,,,,Comune con clinica gratuita e studio di registrazione. Da verificare se il museo è nello stesso edificio o nella casa di Ikeja dove Fela è sepolto.,,,verificato,wp-kalakuta-republic,
+afrospot,Afro-Spot (poi Africa Shrine),,Empire Hotel (Wikipedia); poi Surulere Night Club ribattezzato Afro-Spot (felakuti.com 1971),,anni '60 – 1972,,,mancanti,,,,,Fonti diverse su sede e anni del primo Shrine: Guardian Nigeria lo pone in Agege Motor Road di fronte a Kalakuta dal 1974; Wikipedia (New Afrika Shrine) dice 1970; felakuti.com dice ribattezzato nel 1972.,,discordanza,wp-fela-kuti,
+shrine1,Afrika Shrine (primo),,"Agege Motor Road, di fronte a Kalakuta",,1974 – 18/2/1977 (chiuso); raso al suolo nell'ottobre 1978,,,mancanti,,,,,,,verificato,guardian-afrika-shrines-day-with-history,
+shrine2,Afrika Shrine (secondo),,"Pepple Street, Ikeja (oggi Computer Village)",,1979 – 1997,6.596,3.343,approssimate,,,,Terreno in affitto per la sola vita di Fela; ripreso dalla famiglia Binitie dopo la sua morte.,,,verificato,guardian-afrika-shrines-day-with-history,
+shrine3,New Afrika Shrine,,"Agidingbi, Ikeja",,dal 15/10/2000,6.612,3.358,approssimate,,,,,felakuti.com: circa quattro volte il vecchio Shrine; Guardian Nigeria: cinque volte. Quartiere (Agidingbi) da confermare.,,discordanza,felakuti-new-afrika-shrine,"{""capienza"": 2500}"
+emi,Studio EMI di Lagos,,"Wharf Road, Apapa",,in uso nel 1973,6.447,3.367,approssimate,,,,Un solo registratore a otto piste nel 1973.,,,verificato,wp-band-on-the-run,
+arc,ARC (Batakota) Studio di Ginger Baker,,Ikeja,,dal gennaio 1973,,,mancanti,,,,,,,verificato,wp-ginger-baker,
+alagbon,Alagbon Close (quartier generale della polizia),,"Ikoyi, Lagos",,1974,6.452,3.428,approssimate,,,,,,,verificato,felakuti-1974,
+dodan,Dodan Barracks,,"Ikoyi, Lagos",,1979,6.446,3.418,approssimate,,,,,,,verificato,felakuti-1979,
+kirikiri,Carcere di Kirikiri,,"Apapa, Lagos",,1984,6.444,3.317,approssimate,,,,,,,verificato,felakuti-1984,
+tbs,Tafawa Balewa Square,,Lagos Island,,1997,6.448,3.399,approssimate,,,,,,,verificato,felakuti-1997,
+stadium,National Stadium,,Surulere,,1986 (concerto del ritorno),6.498,3.364,approssimate,,,,,,,verificato,felakuti-1986,

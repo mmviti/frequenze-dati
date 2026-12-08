@@ -1,0 +1,10 @@
+id,nome,ruolo,citta,inizio,fine,serie,nota,discordanza,verifica,stato,fonti,extra
+mayhem,Mayhem,centro,Oslo (Langhus/Ski),1984,,1,Nucleo della scena: Euronymous gestiva Helvete e l'etichetta Deathlike Silence.,,,verificato,wp-mayhem-band,"{""fine"": ""attivi""}"
+burzum,Burzum,centro,Bergen,1991,,2,"Progetto solista di Varg Vikernes; attivo 1991–1999, poi dal 2009 (fonte con date di attività discordanti).",,,verificato,wp-burzum,"{""fine"": ""1999 (primo periodo)""}"
+darkthrone,Darkthrone,centro,Kolbotn,1986,,3,"Nati come Black Death (death metal), Darkthrone dalla fine del 1987.","Data di nascita: infobox 1986, testo 'fine 1986'.",,discordanza,wp-darkthrone,"{""fine"": ""attivi""}"
+emperor,Emperor,centro,Notodden,1991,2001,4,"Riuniti per concerti nel 2005–2007, 2013–2014 e dal 2016.",,,verificato,wp-emperor-norwegian-band,
+immortal,Immortal,centro,Bergen,1991,,5,Nati da membri di Old Funeral e Amputation.,,,verificato,wp-immortal-band,"{""fine"": ""attivi""}"
+enslaved,Enslaved,centro,Haugesund,1991,,6,Fondati da Ivar Bjørnson (13 anni) e Grutle Kjellson (17).,,,verificato,wp-enslaved-band,"{""fine"": ""attivi""}"
+satyricon,Satyricon,centro,Oslo,1991,,,Nati come Eczema nel 1990. Fondano l'etichetta Moonfog.,Infobox: attivi dal 1991; testo: formati nel 1990 come Eczema.,,discordanza,wp-satyricon-band,"{""fine"": ""attivi""}"
+gorgoroth,Gorgoroth,centro,Bergen (origine Hyllestad),1992,,,Fondati dal chitarrista Infernus.,Origine Hyllestad (infobox) e base Bergen (testo).,,discordanza,wp-gorgoroth,"{""fine"": ""attivi""}"
+thorns,Thorns,centro,Trondheim,1989,,,Nati come Stigma Diabolicum; Thorns dal 1991. Snorre Ruch condannato nel 1994.,,,verificato,wp-thorns-band,"{""fine"": ""attivi (discontinui)""}"

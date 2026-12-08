@@ -1,0 +1,59 @@
+{
+ "tour": [
+  {
+   "nome": "Roseland NYC",
+   "anno": 1997,
+   "band": [
+    "ph"
+   ],
+   "nota": "Concerto unico con orchestra; data esatta da raccogliere.",
+   "fonte": "https://en.wikipedia.org/wiki/Portishead_(band)"
+  },
+  {
+   "nome": "All Tomorrow's Parties (curato dai Portishead)",
+   "da": "2007-12-08",
+   "a": "2007-12-09",
+   "luogo": "Minehead",
+   "band": [
+    "ph"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/Portishead_(band)"
+  },
+  {
+   "nome": "I'll Be Your Mirror",
+   "da": "2011-07-23",
+   "a": "2011-07-24",
+   "luogo": "Alexandra Palace, Londra",
+   "band": [
+    "ph"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/Portishead_(band)"
+  },
+  {
+   "nome": "I'll Be Your Mirror",
+   "da": "2011-09-30",
+   "a": "2011-10-02",
+   "luogo": "Asbury Park, New Jersey",
+   "band": [
+    "ph"
+   ],
+   "fonte": "https://en.wikipedia.org/wiki/Portishead_(band)"
+  },
+  {
+   "nome": "Act 1.5",
+   "da": "2024-08-25",
+   "luogo": "Clifton Downs, Bristol",
+   "band": [
+    "ma",
+    "wb"
+   ],
+   "altri": [
+    "Lankum",
+    "Killer Mike",
+    "Sam Morton",
+    "Young Fathers"
+   ],
+   "fonte": "https://www.bristol247.com/culture/music/review-massive-attack-downs-pivotal-climate-forward-event"
+  }
+ ]
+}

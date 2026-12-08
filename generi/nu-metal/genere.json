@@ -1,0 +1,23 @@
+{
+ "id": "nu-metal",
+ "titolo": "Sette corde",
+ "perimetro": "Il nu metal negli Stati Uniti, da Bakersfield (Korn, 1993) a Meteora (2003)",
+ "raccolti_il": "2026-12-06",
+ "nota": "Ogni valore ha la sua fonte. Picchi USA dalle discografie Wikipedia che citano Billboard (billboard.com non si apre da qui). Certificazioni controllate sul database RIAA per Linkin Park, Limp Bizkit, Deftones, System of a Down e Slipknot; per i Korn il database restituisce un altro artista e restano i valori Wikipedia. Picchi UK e settimane controllati su officialcharts.com.",
+ "fonti_uk": {
+  "korn": "https://www.officialcharts.com/artist/355/korn/",
+  "deftones": "https://www.officialcharts.com/artist/202/deftones/",
+  "limp": "https://www.officialcharts.com/artist/3395/limp-bizkit/",
+  "soad": "https://www.officialcharts.com/artist/5272/system-of-a-down/",
+  "slipknot": "https://www.officialcharts.com/artist/7945/slipknot/",
+  "lp": "https://www.officialcharts.com/artist/9854/linkin-park/"
+ },
+ "fonti_riaa": {
+  "lp": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=linkin+park",
+  "limp": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=limp+bizkit",
+  "deftones": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=deftones",
+  "soad": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=system+of+a+down",
+  "slipknot": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=slipknot"
+ },
+ "luoghi_nota": "Coordinate del centro della città o del quartiere, approssimate al millesimo: servono solo a disegnare la mappa."
+}

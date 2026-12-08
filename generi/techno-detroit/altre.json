@@ -1,0 +1,62 @@
+{
+ "radio": [
+  {
+   "persona": "Charles Johnson, The Electrifying Mojo",
+   "luogo_nascita": "Little Rock, Arkansas",
+   "stazioni": [
+    [
+     "WGPR",
+     1977,
+     1982
+    ],
+    [
+     "WJLB",
+     1982,
+     1985
+    ],
+    [
+     "WHYT",
+     1985,
+     1987
+    ],
+    [
+     "WTWR-FM (Toledo)",
+     1987,
+     1990
+    ],
+    [
+     "WMXD",
+     1990,
+     null
+    ]
+   ],
+   "nota": "Gli anni di fine sono dedotti dal passaggio alla stazione successiva. Né Wikipedia né la Detroit Historical Society danno data di nascita o di morte.",
+   "fonte": "https://en.wikipedia.org/wiki/The_Electrifying_Mojo",
+   "fonte2": "https://detroithistorical.org/learn/encyclopedia-of-detroit/electrifying-mojo"
+  },
+  {
+   "persona": "Jeff Mills, The Wizard",
+   "stazioni": [
+    [
+     "WJLB, segmento nel programma di Mojo",
+     null,
+     null
+    ]
+   ],
+   "fonte": "https://detroithistorical.org/learn/encyclopedia-of-detroit/mills-jeff",
+   "verifica": "Anni da raccogliere."
+  },
+  {
+   "persona": "Derrick May",
+   "stazioni": [
+    [
+     "WJLB",
+     null,
+     null
+    ]
+   ],
+   "nota": "Carl Craig comincia dopo aver sentito il suo show (1989).",
+   "fonte": "https://en.wikipedia.org/wiki/Carl_Craig"
+  }
+ ]
+}

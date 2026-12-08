@@ -1,0 +1,234 @@
+{
+ "decessi_eroina_king_county": {
+  "nota": "Decessi legati all'eroina indagati dal Medical Examiner della contea di King (Seattle). Serie 1994-2000 dal rapporto CEWG di ADAI (Università di Washington); 2001 dal comunicato UW del 15/07/2002. 2014-2015 dal rapporto ADAI 2016; 2017 e 2020 dai rapporti annuali del medico legale. Anni mancanti: 1990-1993, 2002-2013, 2016, 2018-2019, 2021-.",
+  "serie": {
+   "1994": 89,
+   "1995": 131,
+   "1996": 135,
+   "1997": 111,
+   "1998": 143,
+   "1999": 117,
+   "2000": 101,
+   "2001": 61,
+   "2014": 156,
+   "2015": 132,
+   "2017": 151,
+   "2020": 166
+  },
+  "fonti": [
+   "https://adai.uw.edu/pubs/cewg/ban02_01.pdf",
+   "https://washington.edu/news/2002/07/15/heroin-and-cocaine-deaths-dropping-in-seattle-king-county-as-use-of-methamphetamines-and-oxycodone-increases",
+   "https://seattle.gov/documents/Departments/CityAttorney/OpioidLitigation/FN64-UW-ADAI-2015%20Drug%20Use%20Trends%20in%20King%20County%20Washington-July%202016.pdf",
+   "Rapporto annuale 2017 del medico legale della contea di King (151 decessi definitivamente o probabilmente da eroina)",
+   "Rapporto annuale 2020 del medico legale della contea di King (166 decessi definitivamente o probabilmente da eroina)"
+  ]
+ },
+ "overdose_oppiacei_cdc": {
+  "nota": "Definizione diversa: overdose non intenzionali da oppiacei, contea di King. MMWR 49(28), 21/07/2000. Non mescolare con la serie sopra.",
+  "1990": {
+   "decessi": 47,
+   "tasso_100k": 3.1
+  },
+  "1998": {
+   "decessi": 140,
+   "tasso_100k": 8.4
+  },
+  "1999": {
+   "decessi": 110,
+   "tasso_100k": 6.6
+  },
+  "altro": "Tre quarti dei decessi avvenuti a Seattle; +134% di decessi dal 1990 al 1999 a fronte di +11,3% di popolazione.",
+  "fonte": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm4928a2.htm"
+ },
+ "fatti": [
+  {
+   "fatto": "Nevermind entra nella Billboard 200 al n. 144 e arriva al n. 1 l'11 gennaio 1992, scalzando Dangerous di Michael Jackson",
+   "fonte": "https://en.wikipedia.org/wiki/Nevermind"
+  },
+  {
+   "fatto": "Nevermind: budget di registrazione 65.000 dollari, Sound City Studios; oltre 30 milioni di copie nel mondo",
+   "fonte": "https://en.wikipedia.org/wiki/Nevermind"
+  },
+  {
+   "fatto": "Bleach: 30 ore di registrazione da Jack Endino a Reciprocal Recording, costo 606,17 dollari; uscito il 15/06/1989 su Sub Pop",
+   "fonte": "https://en.wikipedia.org/wiki/Bleach_(Nirvana_album)"
+  },
+  {
+   "fatto": "Vs. vende circa 950.000 copie nei primi cinque giorni, record dell'epoca",
+   "fonte": "https://loudwire.com/pearl-jam-vs-album-anniversary/"
+  },
+  {
+   "fatto": "Jar of Flies è il primo EP a debuttare al n. 1 della Billboard 200",
+   "fonte": "https://en.wikipedia.com/wiki/Jar_of_Flies"
+  },
+  {
+   "fatto": "Sub Pop: fanzine Subterranean Pop di Bruce Pavitt (primi anni '80), compilation Sub Pop 100 nel 1986, società costituita il 1/4/1988 con 43.000 dollari da Pavitt e Jonathan Poneman; 49% a Warner nel 1995",
+   "fonte": "https://en.wikipedia.org/wiki/Sub_Pop"
+  },
+  {
+   "fatto": "Seattle-Tacoma, normali 1991-2020: 999 mm di pioggia l'anno, 156,2 giorni con precipitazione misurabile",
+   "fonte": "https://en.wikipedia.org/wiki/Climate_of_Seattle"
+  }
+ ],
+ "formazioni": {
+  "nota": "Membri ufficiali dalle pagine Wikipedia di ogni band (consultate il 06/12/2026). * = turnista, ospite o session man.",
+  "Melvins (1983, Montesano)": [
+   "Buzz Osborne",
+   "Matt Lukin (basso, 1983–1987)",
+   "Mike Dillard (batteria, 1983–1984)",
+   "Dale Crover (batteria, 1984–)"
+  ],
+  "Green River (1984–1988)": [
+   "Mark Arm",
+   "Steve Turner (1984–1985)",
+   "Jeff Ament",
+   "Stone Gossard",
+   "Alex Vincent",
+   "Bruce Fairweather (1985–1988)"
+  ],
+  "Soundgarden (1984–1997, 2010–2017)": [
+   "Chris Cornell",
+   "Kim Thayil",
+   "Hiro Yamamoto (1984–1989)",
+   "Scott Sundquist (1985–1986)",
+   "Matt Cameron (1986–)",
+   "Jason Everman (1989–1990)",
+   "Ben Shepherd (1990–)"
+  ],
+  "Nirvana (1987–1994)": [
+   "Kurt Cobain",
+   "Krist Novoselic",
+   "Aaron Burckhard (1987)",
+   "Dale Crover (demo 1988, tour 1990)",
+   "Dave Foster (1988)",
+   "Chad Channing (1988–1990)",
+   "Jason Everman (1989)",
+   "Dan Peters* (singolo Sliver, 1990)",
+   "Dave Grohl (1990–1994)",
+   "Pat Smear* (tour 1993–1994)"
+  ],
+  "Mudhoney (1988–)": [
+   "Mark Arm",
+   "Steve Turner",
+   "Dan Peters",
+   "Matt Lukin (1988–2001)",
+   "Guy Maddison (2001–)"
+  ],
+  "Mother Love Bone (1987–1990)": [
+   "Andrew Wood",
+   "Stone Gossard",
+   "Jeff Ament",
+   "Bruce Fairweather",
+   "Regan Hagar (1987–1988)",
+   "Greg Gilmore (1988–1990)"
+  ],
+  "Alice in Chains (1987–)": [
+   "Layne Staley (1987–2002)",
+   "Jerry Cantrell",
+   "Sean Kinney",
+   "Mike Starr (1987–1993)",
+   "Mike Inez (1993–)",
+   "William DuVall (2006–)"
+  ],
+  "Temple of the Dog (1990–1991)": [
+   "Chris Cornell",
+   "Stone Gossard",
+   "Jeff Ament",
+   "Mike McCready",
+   "Matt Cameron",
+   "Eddie Vedder* (ospite)"
+  ],
+  "Pearl Jam (1990–)": [
+   "Eddie Vedder",
+   "Stone Gossard",
+   "Jeff Ament",
+   "Mike McCready",
+   "Dave Krusen (1990–1991)",
+   "Matt Chamberlain (1991, pochi concerti)",
+   "Dave Abbruzzese (1991–1994)",
+   "Jack Irons (1994–1998)",
+   "Matt Cameron (1998–2025)"
+  ],
+  "fonti": [
+   "https://en.wikipedia.org/wiki/Melvins",
+   "https://en.wikipedia.org/wiki/Green_River_(band)",
+   "https://en.wikipedia.org/wiki/Soundgarden",
+   "https://en.wikipedia.org/wiki/Nirvana_(band)",
+   "https://en.wikipedia.org/wiki/Mudhoney",
+   "https://en.wikipedia.org/wiki/Mother_Love_Bone",
+   "https://en.wikipedia.org/wiki/Alice_in_Chains",
+   "https://en.wikipedia.org/wiki/Temple_of_the_Dog",
+   "https://en.wikipedia.org/wiki/Pearl_Jam",
+   "https://en.wikipedia.org/wiki/Mad_Season_(band)"
+  ],
+  "Mad Season (1994–1999)": [
+   "Layne Staley",
+   "Mike McCready",
+   "Barrett Martin (Screaming Trees)",
+   "John Baker Saunders",
+   "Skerik* (1994–1995)",
+   "Mark Lanegan (1997–1999)"
+  ]
+ },
+ "morti": {
+  "nota": "Musicisti dell'albero genealogico morti; nessun membro deceduto risulta per Melvins, Green River, Mudhoney, Pearl Jam (verifica sulle pagine Wikipedia).",
+  "elenco": [
+   {
+    "nome": "Andrew Wood",
+    "band": "Mother Love Bone",
+    "data": "1990-03-19",
+    "luogo": "Seattle",
+    "causa": "overdose di eroina",
+    "fonte": "https://en.wikipedia.org/wiki/Andrew_Wood_(singer)"
+   },
+   {
+    "nome": "Kurt Cobain",
+    "band": "Nirvana",
+    "data": "1994-04-05",
+    "luogo": "Seattle",
+    "causa": "suicidio",
+    "fonte": "https://en.wikipedia.org/wiki/Kurt_Cobain"
+   },
+   {
+    "nome": "John Baker Saunders",
+    "band": "Mad Season",
+    "data": "1999-01-15",
+    "luogo": "Seattle",
+    "causa": "overdose di eroina",
+    "fonte": "https://en.wikipedia.org/wiki/John_Baker_Saunders"
+   },
+   {
+    "nome": "Layne Staley",
+    "band": "Alice in Chains, Mad Season",
+    "data": "2002-04-05",
+    "luogo": "Seattle",
+    "causa": "overdose di eroina e cocaina (accidentale)",
+    "fonte": "https://en.wikipedia.org/wiki/Layne_Staley"
+   },
+   {
+    "nome": "Mike Starr",
+    "band": "Alice in Chains",
+    "data": "2011-03-08",
+    "luogo": "Salt Lake City",
+    "causa": "overdose sospetta (farmaci da prescrizione), nessuna causa ufficiale pubblicata",
+    "fonte": "https://en.wikipedia.org/wiki/Mike_Starr_(musician)"
+   },
+   {
+    "nome": "Chris Cornell",
+    "band": "Soundgarden, Temple of the Dog",
+    "data": "2017-05-18",
+    "luogo": "Detroit",
+    "causa": "suicidio (medico legale contea di Wayne)",
+    "fonte": "https://en.wikipedia.org/wiki/Chris_Cornell"
+   },
+   {
+    "nome": "Mark Lanegan",
+    "band": "Mad Season (1997–1999)",
+    "data": "2022-02-22",
+    "luogo": "Killarney, Irlanda",
+    "causa": "non resa pubblica",
+    "fonte": "https://www.npr.org/2022/02/22/1082416402/mark-lanegan-screaming-trees-death"
+   }
+  ]
+ }
+}

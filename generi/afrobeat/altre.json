@@ -1,0 +1,442 @@
+{
+ "formazioni_da_crediti": [
+  {
+   "album": "Shakara (1972)",
+   "band": "africa70",
+   "fonte": "https://en.wikipedia.org/wiki/Shakara_(album)",
+   "musicisti": [
+    {
+     "persona": "Tony Njoku",
+     "ruolo": "tromba"
+    },
+    {
+     "persona": "Igo Chico (Okwechime)",
+     "ruolo": "sax tenore"
+    },
+    {
+     "persona": "Lekan Animashaun",
+     "ruolo": "sax baritono"
+    },
+    {
+     "persona": "Segun Edo",
+     "ruolo": "chitarra"
+    },
+    {
+     "persona": "Tutu Shorunmu",
+     "ruolo": "chitarra"
+    },
+    {
+     "persona": "Tommy James",
+     "ruolo": "basso"
+    },
+    {
+     "persona": "Tony Allen",
+     "ruolo": "batteria"
+    },
+    {
+     "persona": "James Abayomi",
+     "ruolo": "percussioni"
+    },
+    {
+     "persona": "Isaac Olaleye",
+     "ruolo": "maracas"
+    },
+    {
+     "persona": "Henry Koffi",
+     "ruolo": "conga"
+    },
+    {
+     "persona": "Daniel Koranteg",
+     "ruolo": "conga"
+    }
+   ]
+  },
+  {
+   "album": "Gentleman (1973)",
+   "band": "africa70",
+   "fonte": "https://en.wikipedia.org/wiki/Gentleman_(Fela_Kuti_album)",
+   "musicisti": [
+    {
+     "persona": "Igo Chico (Okwechime)",
+     "ruolo": "sax tenore"
+    },
+    {
+     "persona": "Tunde Williams",
+     "ruolo": "tromba"
+    }
+   ]
+  },
+  {
+   "album": "Confusion (1975, registrato 1974)",
+   "band": "africa70",
+   "fonte": "https://en.wikipedia.org/wiki/Confusion_(album)",
+   "musicisti": [
+    {
+     "persona": "Tony Allen",
+     "ruolo": "batteria"
+    },
+    {
+     "persona": "James Abayomi",
+     "ruolo": "bacchette"
+    },
+    {
+     "persona": "Lekan Animashaun",
+     "ruolo": "sax baritono"
+    },
+    {
+     "persona": "George Mark Bruce",
+     "ruolo": "basso"
+    },
+    {
+     "persona": "Segun Edo",
+     "ruolo": "chitarra tenore"
+    },
+    {
+     "persona": "Tutu Shoronmu",
+     "ruolo": "chitarra ritmica"
+    },
+    {
+     "persona": "Henry Kofi",
+     "ruolo": "conga"
+    },
+    {
+     "persona": "Daniel Koranteg",
+     "ruolo": "conga"
+    },
+    {
+     "persona": "Tony Njoku",
+     "ruolo": "tromba"
+    },
+    {
+     "persona": "Isaac Olaleye",
+     "ruolo": "maracas"
+    }
+   ]
+  },
+  {
+   "album": "Expensive Shit (1975)",
+   "band": "africa70",
+   "fonte": "https://en.wikipedia.org/wiki/Expensive_Shit",
+   "musicisti": [
+    {
+     "persona": "Tony Allen",
+     "ruolo": "batteria"
+    },
+    {
+     "persona": "Henry Kofi",
+     "ruolo": "conga"
+    },
+    {
+     "persona": "Nicholas Addo",
+     "ruolo": "conga"
+    },
+    {
+     "persona": "Issac Olaleye",
+     "ruolo": "maracas"
+    },
+    {
+     "persona": "James Abayomi",
+     "ruolo": "bacchette"
+    },
+    {
+     "persona": "Christopher Uwaifor",
+     "ruolo": "sax tenore"
+    },
+    {
+     "persona": "Lekan Animashaun",
+     "ruolo": "sax baritono"
+    },
+    {
+     "persona": "Tunde Williams",
+     "ruolo": "tromba solista"
+    },
+    {
+     "persona": "Ukem Stephen",
+     "ruolo": "seconda tromba"
+    },
+    {
+     "persona": "Oghene Kologbo",
+     "ruolo": "chitarra tenore"
+    },
+    {
+     "persona": "Leke Benson",
+     "ruolo": "chitarra ritmica"
+    },
+    {
+     "persona": "Franco Aboddy",
+     "ruolo": "basso"
+    }
+   ]
+  },
+  {
+   "album": "Teacher Don't Teach Me Nonsense (1986)",
+   "band": "egypt80",
+   "fonte": "https://en.wikipedia.org/wiki/Teacher_Don%27t_Teach_Me_Nonsense",
+   "musicisti": [
+    {
+     "persona": "Oyinade Adeniran",
+     "ruolo": "sax"
+    },
+    {
+     "persona": "Yinusa Akinibosun",
+     "ruolo": "sax"
+    },
+    {
+     "persona": "Lekan Animashaun",
+     "ruolo": "sax"
+    },
+    {
+     "persona": "Rilwan Fagbemi",
+     "ruolo": "sax"
+    },
+    {
+     "persona": "Kola Oni",
+     "ruolo": "sax"
+    },
+    {
+     "persona": "Akomeah Dodo",
+     "ruolo": "tromba"
+    },
+    {
+     "persona": "Stephen Nkem",
+     "ruolo": "tromba"
+    },
+    {
+     "persona": "Oye Shobowale",
+     "ruolo": "tromba"
+    },
+    {
+     "persona": "Bola Taiwo",
+     "ruolo": "tromba"
+    },
+    {
+     "persona": "Stephen Ukem",
+     "ruolo": "tromba"
+    },
+    {
+     "persona": "Clifford Itoje",
+     "ruolo": "chitarra"
+    },
+    {
+     "persona": "Itam Mann",
+     "ruolo": "chitarra"
+    },
+    {
+     "persona": "Soji Odukogbe",
+     "ruolo": "chitarra"
+    },
+    {
+     "persona": "Ijagun Benjy Ola",
+     "ruolo": "batteria"
+    },
+    {
+     "persona": "Atiba Tiamiyu",
+     "ruolo": "batteria"
+    },
+    {
+     "persona": "Femi Oladegunwa",
+     "ruolo": "basso"
+    },
+    {
+     "persona": "Lamptey Addo",
+     "ruolo": "shekere"
+    },
+    {
+     "persona": "George Kassim",
+     "ruolo": "shekere"
+    },
+    {
+     "persona": "Ajayi Adebiyi",
+     "ruolo": "conga"
+    },
+    {
+     "persona": "Michael Obeatta",
+     "ruolo": "conga"
+    },
+    {
+     "persona": "Keji Hamilton",
+     "ruolo": "pianoforte"
+    }
+   ],
+   "nota": "Crediti anche di coriste (Fehintola, Folake e Keuwe A. Kuti, Idolo Umokoro, Kemi Williams) e ballerine."
+  }
+ ],
+ "classifiche_postume": {
+  "uk": {
+   "fonte": "https://officialcharts.com/artist/34280/fela-kuti",
+   "nota": "Solo classifiche secondarie (vendite, vinile, indipendenti): nessun ingresso nella Official Albums Chart principale.",
+   "voci": [
+    {
+     "titolo": "Sorrow Tears and Blood",
+     "classifica": "Physical Singles",
+     "ingresso": "2013-04-27",
+     "picco": 75,
+     "settimane": 2
+    },
+    {
+     "titolo": "Se E Tun De",
+     "classifica": "Physical Singles",
+     "ingresso": "2014-04-26",
+     "picco": 61,
+     "settimane": 1
+    },
+    {
+     "titolo": "Music of Many Colours (con Roy Ayers)",
+     "classifica": "Independent Album Breakers",
+     "ingresso": "2019-04-25",
+     "picco": 4,
+     "settimane": 1,
+     "fonte": "https://officialcharts.com/albums/fela-kuti-roy-ayers-music-of-many-colours",
+     "altre": "Albums Sales 92, Physical 75, Vinyl 37, Record Store 32, Independent 25"
+    },
+    {
+     "titolo": "Fela's Special (con Highlife Rakers)",
+     "classifica": "Physical Singles",
+     "ingresso": "2020-09-10",
+     "picco": 38,
+     "settimane": 3,
+     "fonte": "https://www.officialcharts.com/songs/fela-kutihighlife-rakers-felas-special/"
+    },
+    {
+     "titolo": "Open & Close",
+     "classifica": "Independent Albums",
+     "ingresso": "2021-06-24",
+     "picco": 33,
+     "settimane": 1,
+     "altre": "Albums Sales 93, Physical 88"
+    },
+    {
+     "titolo": "Fela's London Scene",
+     "classifica": "Record Store",
+     "ingresso": "2021-11-18",
+     "picco": 12,
+     "settimane": 1,
+     "altre": "Vinyl 40, Independent 41"
+    },
+    {
+     "titolo": "Live with Ginger Baker",
+     "classifica": "Vinyl Albums",
+     "ingresso": "2022-03-10",
+     "picco": 27,
+     "settimane": 1,
+     "altre": "Albums Sales 83, Physical 77, Record Store 24, Independent 35"
+    }
+   ]
+  },
+  "us_billboard_world_albums": {
+   "fonte": "https://notjustok.com/article/longest-charting-nigerian-albums-billboard-world-albums-chart",
+   "nota": "Dato di seconda mano (notJustOk, 2022): billboard.com non è consultabile da qui.",
+   "voci": [
+    {
+     "titolo": "The Best of the Black President",
+     "picco": 3,
+     "settimane": 45,
+     "ingresso": "2009-12-05"
+    },
+    {
+     "titolo": "O.D.O.O.",
+     "picco": null,
+     "settimane": 7
+    },
+    {
+     "titolo": "Fela: Vinyl Box Set 4 (a cura di Erykah Badu)",
+     "picco": null,
+     "settimane": 2
+    },
+    {
+     "titolo": "Open & Close; Vinyl Box Set #1; Live in Detroit 1986; The Best of the Black President 2; Finding Fela (colonna sonora)",
+     "picco": null,
+     "settimane": 1,
+     "nota": "Una settimana ciascuno."
+    }
+   ]
+  }
+ },
+ "riconoscimenti": [
+  {
+   "data": "2010-06-13",
+   "evento": "Tony Awards: Fela! (Broadway) vince 3 premi su 11 candidature (coreografia a Bill T. Jones, costumi a Marina Draghici, suono a Robert Kaplowitz)",
+   "fonte": "https://www.ibdb.com/broadway-production/fela-484350",
+   "fonte2": "https://www.broadwayworld.com/article/2010_Tony_Awards_Bill_T_Jones_Wins_Best_Choreography_20100613"
+  },
+  {
+   "data": "2021-02",
+   "evento": "Prima nomination di Fela alla Rock & Roll Hall of Fame (classe 2021, non eletto)",
+   "fonte": "https://www.channelstv.com/2021/02/11/afrobeat-legend-fela-kuti-named-as-rock-roll-hall-of-fame-nominee/",
+   "verifica": "Data esatta dell'annuncio e anno della seconda nomination da raccogliere."
+  },
+  {
+   "data": "2025-06",
+   "evento": "Zombie entra nella Grammy Hall of Fame",
+   "fonte": "https://www.premiumtimesng.com/entertainment/music/800564-fela-kuti-becomes-first-nigerian-inducted-into-grammy-hall-of-fame.html"
+  },
+  {
+   "data": "2025-12-19",
+   "evento": "Recording Academy annuncia il Lifetime Achievement Award postumo a Fela, primo musicista africano",
+   "fonte": "https://www.grammy.com/news/special-merit-awards-2026/"
+  },
+  {
+   "data": "2026-01-31",
+   "evento": "Cerimonia Special Merit Awards, Wilshire Ebell Theatre, Los Angeles",
+   "fonte": "https://www.grammy.com/news/special-merit-awards-2026/"
+  },
+  {
+   "data": "2026-04-13",
+   "evento": "Rock & Roll Hall of Fame annuncia Fela tra gli inductee 2026 (Early Influence Award), primo artista africano",
+   "fonte": "https://rockhall.com/press-release/the-rock-roll-hall-of-fame-reveals-2026-inductees/",
+   "disaccordo": "NPR parla di categoria 'musical influence'; il comunicato ufficiale dice Early Influence Award. Wikipedia: due nomination precedenti (una nel 2021)."
+  },
+  {
+   "data": "2026-11-14",
+   "evento": "Cerimonia d'ingresso nella Rock & Roll Hall of Fame, Peacock Theater, Los Angeles; ritira la famiglia",
+   "fonte": "https://rockhall.com/press-release/the-rock-roll-hall-of-fame-reveals-2026-inductees/"
+  },
+  {
+   "persona": "Femi Kuti",
+   "evento": "Sei candidature ai Grammy, nessuna vittoria",
+   "candidature": [
+    {
+     "anno": 2003,
+     "categoria": "Traditional World Music Album",
+     "opera": "Fight to Win"
+    },
+    {
+     "anno": 2010,
+     "categoria": "Contemporary World Music Album",
+     "opera": "Day by Day"
+    },
+    {
+     "anno": 2012,
+     "categoria": "Best World Music Album",
+     "opera": "Africa for Africa"
+    },
+    {
+     "anno": 2014,
+     "categoria": "Best World Music Album",
+     "opera": "No Place for My Dream"
+    },
+    {
+     "anno": 2022,
+     "categoria": "Best Global Music Album",
+     "opera": "Legacy + (con Made Kuti)"
+    },
+    {
+     "anno": 2022,
+     "categoria": "Best Global Music Performance",
+     "opera": "Pà Pá Pà"
+    }
+   ],
+   "fonte": "https://www.grammy.com/artists/femi-kuti/",
+   "disaccordo": "Wikipedia dà anni diversi (2002/2009/2011/2013 in una sezione, 2003/2010/2012/2013 nell'introduzione): grammy.com usa l'anno della cerimonia."
+  },
+  {
+   "persona": "Seun Kuti",
+   "evento": "Candidatura Grammy Best World Music Album per Black Times (cerimonia 2019, vinta da Soweto Gospel Choir)",
+   "fonte": "https://en.wikipedia.org/wiki/Seun_Kuti"
+  },
+  {
+   "evento": "Fela non fu mai candidato ai Grammy in vita; figli e nipote (Femi, Seun, Made) hanno in tutto otto candidature",
+   "fonte": "https://www.npr.org/2026/04/15/g-s1-117406/rock-roll-hall-of-fame-africa-fela-kuti"
+  }
+ ]
+}

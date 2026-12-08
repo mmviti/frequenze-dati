@@ -1,0 +1,12 @@
+id,nome,ruolo,citta,inizio,fine,serie,nota,discordanza,verifica,stato,fonti,extra
+highliferakers,Fela Ransome-Kuti and His Highlife Rakers,centro,Londra,1959,1960,,Quattro facciate incise per Melodisc.,,,verificato,felakuti-1959,
+koola1,"Koola Lobitos (prima formazione, Londra)",centro,Londra,1960,1963,,Musicisti dell'Africa occidentale e dei Caraibi; JK Braimah alla chitarra.,Wikipedia non dà l'anno di fondazione; Britannica parla di Koola Lobitos 'riformati' a metà anni '60.,,discordanza,felakuti-1960,
+quintet,Fela Ransome-Kuti Quintet,centro,Lagos,1963,1965,,,,,verificato,felakuti-1963,
+koola,"Koola Lobitos (seconda formazione, Lagos)",centro,Lagos,1965,1969,,"Rinominati Nigeria 70 verso la fine del 1969, durante il tour USA.",,,verificato,felakuti-1965,
+nigeria70,Nigeria 70,centro,Lagos / Los Angeles,1969,1970-12-31,,,,,verificato,felakuti-1969,
+africa70,Africa 70 (poi Afrika 70),centro,Lagos,1971-01-01,1978-11,,"Ultimo concerto della formazione storica: Berliner Jazztage, 4/11/1978; nel 1979 Fela forma un 'nuovo Afrika 70'.",Wikipedia: rinominati 'dopo il ritorno in Nigeria' senza anno; felakuti.com: 1° gennaio 1971.,,discordanza,felakuti-1971,
+egypt80,Egypt 80,centro,Lagos,1981,,,Dopo la morte di Fela (1997) la guida passa a Seun Kuti; attiva come Seun Kuti & Egypt 80.,felakuti.com: Afrika 70 rinominati Egypt 80 nel 1981. Wikipedia (Fela Kuti): Egypt 80 nasce dopo l'esodo del 1978 e viene 'ricreata' nel 1983. Dele Sosimi (Wikipedia) risulta in Egypt 80 dal 1979.,,discordanza,felakuti-1981,
+positiveforce,Femi Kuti & The Positive Force,centro,Lagos,1986,,,,"Stessa pagina: 1986 nell'introduzione, 'fine anni '80' nel testo.",,discordanza,wp-femi-kuti,
+oj,"Orlando Julius (Modern Aces, Afro Sounders)",centro,Lagos,,,,Precursore: Super Afro Soul (1966). Negli USA dal 1973 al 1984.,,,verificato,wp-orlando-julius,"{""perimetro"": ""Wikipedia lo dice 'strettamente associato all'afrobeat', non membro della scena di Fela: da usare come radice/contesto."", ""nascita"": ""primi anni '60""}"
+bucknor,"Segun Bucknor (Hot Four, poi Segun Bucknor and the Assembly)",centro,Lagos,1964,1975,,"Hot Four dal 1964, rinominati The Assembly nel 1969, sciolti nel 1975; poi giornalista.",,,verificato,wp-segun-bucknor,"{""perimetro"": ""Afro-soul contemporaneo: da decidere se dentro il perimetro.""}"
+tonyallen,Tony Allen (solista),centro,"Lagos, poi Londra (1984) e Parigi",1975,2020-04-30,,"Tre album solisti con Africa 70 (1975, 1977, 1979) prima dell'uscita dalla band.",,,verificato,wp-tony-allen-musician,

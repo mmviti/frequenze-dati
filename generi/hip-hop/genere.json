@@ -1,0 +1,31 @@
+{
+ "id": "hip-hop",
+ "titolo": "Hip hop a New York",
+ "perimetro": "L'hip hop a New York (cinque borough e Long Island), dal party di DJ Kool Herc al 1520 di Sedgwick Avenue (11/8/1973) a Fear of a Black Planet (1990)",
+ "raccolti_il": "2026-12-07",
+ "nota": "Ogni valore ha la sua fonte. Picchi USA (Billboard 200, R&B, Hot 100) dalle discografie Wikipedia che citano Billboard; billboard.com si apre solo per gli album dei Run-DMC (pagina in cache) e conferma quei picchi. Certificazioni controllate sul database RIAA (riaa.com/gold-platinum, ricerca per nome) per Run-DMC, Beastie Boys, Public Enemy, LL Cool J, Eric B. & Rakim, Boogie Down Productions, Kurtis Blow e Planet Rock. Picchi, date d'ingresso e settimane UK controllati su officialcharts.com per Run-DMC, Beastie Boys, Public Enemy, LL Cool J, Grandmaster Flash (e Melle Mel), Eric B. & Rakim e Rapper's Delight.",
+ "fonti_billboard": {
+  "rundmc": "https://www.billboard.com/artist/Run-DMC/chart-history/TLP",
+  "sugarhill": "https://www.billboard.com/pro/sugarhill-gang-rappers-delight-first-chart-appearance-anniversary/"
+ },
+ "fonti_uk": {
+  "rundmc": "https://officialcharts.com/artist/22400/Run-DMC",
+  "beastie": "https://www.officialcharts.com/artist/_/Beastie%20Boys",
+  "pe": "https://officialcharts.com/artist/29085/public-enemy",
+  "llcoolj": "https://officialcharts.com/artist/14918/ll-cool-j",
+  "gmff": "https://officialcharts.com/artist/20021/grandmaster-flash",
+  "ericb": "https://officialcharts.com/artist/32956/rakim",
+  "sugarhill": "https://www.officialcharts.com/songs/sugarhill-gang-rappers-delight/"
+ },
+ "fonti_riaa": {
+  "rundmc": "https://www.riaa.com/gold-platinum/?se=run-d.m.c.",
+  "beastie": "https://www.riaa.com/gold-platinum/?se=beastie+boys",
+  "pe": "https://www.riaa.com/gold-platinum/?se=public+enemy",
+  "llcoolj": "https://www.riaa.com/gold-platinum/?se=l.l.+cool+j",
+  "ericb": "https://www.riaa.com/gold-platinum/?se=eric+b",
+  "bdp": "https://www.riaa.com/gold-platinum/?se=boogie+down+productions",
+  "kurtis": "https://www.riaa.com/gold-platinum/?se=kurtis+blow",
+  "bambaataa": "https://www.riaa.com/gold-platinum/?se=planet+rock"
+ },
+ "luoghi_nota": "Le pagine lette danno indirizzi e quartieri, non coordinate: lat/lon vanno ricavate dagli indirizzi prima di disegnare la mappa (1520 Sedgwick Avenue e 1218 Jerome Avenue hanno l'indirizzo esatto; gli altri solo il quartiere)."
+}

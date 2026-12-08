@@ -1,0 +1,44 @@
+{
+ "sanita": {
+  "titolo": "Omicidi in Giamaica per anno",
+  "nota": "Serve per il capitolo sulle perdite: sei musicisti della scena uccisi a colpi d'arma da fuoco tra 1983 e 1999. Nessuna serie ufficiale (Jamaica Constabulary Force o STATIN) consultata per gli anni '70: la serie 1972–1990 viene da un blog che non cita la fonte. Valori da confermare prima del grafico.",
+  "fonte_giornale": "http://past.jamaica-gleaner.com/article/lead-stories/20141231/year-less-deadly-0",
+  "fonte_blog": "https://commonsenseja.wordpress.com/2014/01/01/jamaica-murder-rates-1972-2013/",
+  "serie_gleaner": {
+   "1970": 152,
+   "1980": 889,
+   "1981": 490
+  },
+  "serie_blog": {
+   "1972": 170,
+   "1973": 227,
+   "1974": 195,
+   "1975": 266,
+   "1976": 367,
+   "1977": 409,
+   "1978": 381,
+   "1979": 351,
+   "1980": 899,
+   "1981": 490,
+   "1982": 405,
+   "1983": 424,
+   "1984": 484,
+   "1985": null,
+   "1986": 449,
+   "1987": 442,
+   "1988": 414,
+   "1989": 439,
+   "1990": 543
+  },
+  "discordanza": "1980: 889 omicidi per il Gleaner (record per un anno solare), 899 per il blog. 1985 manca nel blog.",
+  "tassi_harriott_unodc": {
+   "fonte": "https://www.unodc.org/pdf/barbados/caribbean_report_crime-trends.pdf",
+   "nota": "Tassi di omicidio per 100.000 abitanti (Harriott, UNODC 2002, tabella 3, senza fonte primaria dichiarata).",
+   "serie": {
+    "1981": 22.5,
+    "1985": 17.4,
+    "1990": 20.9
+   }
+  }
+ }
+}

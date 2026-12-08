@@ -1,0 +1,14 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+bakersfield,Bakersfield,città,,,,35.373,-119.019,approssimate,,,korn,,,,verificato,,
+sacramento,Sacramento,città,,,,38.582,-121.494,approssimate,,,deftones,,,,verificato,,
+jacksonville,Jacksonville,città,,,,30.332,-81.656,approssimate,,,limp,,,,verificato,,
+glendale,Glendale,città,,,,34.143,-118.255,approssimate,,,soad,,,,verificato,,
+desmoines,Des Moines,città,,,,41.587,-93.625,approssimate,,,slipknot,,,,verificato,,
+agoura,Agoura Hills,città,,,,34.153,-118.762,approssimate,,,lp,,,,verificato,,
+indigo-ranch,Indigo Ranch,studio,,,,34.026,-118.78,approssimate,,,,,,,verificato,,"{""zona"": ""Malibu"", ""id_raccolta"": ""Indigo Ranch""}"
+nrg,NRG Recording Studios,studio,,,,34.187,-118.381,approssimate,,,,,,,verificato,,"{""zona"": ""North Hollywood"", ""id_raccolta"": ""NRG""}"
+cello,Cello Studios,studio,,,,34.098,-118.329,approssimate,,,,,,,verificato,,"{""zona"": ""Hollywood"", ""id_raccolta"": ""Cello""}"
+sound-city,Sound City,studio,,,,34.19,-118.451,approssimate,,,,,,,verificato,,"{""zona"": ""Van Nuys"", ""id_raccolta"": ""Sound City""}"
+studio-litho,Studio Litho,studio,,,,47.606,-122.332,approssimate,,,,,,,verificato,,"{""zona"": ""Seattle"", ""id_raccolta"": ""Studio Litho""}"
+the-plant,The Plant,studio,,,,37.859,-122.485,approssimate,,,,,,,verificato,,"{""zona"": ""Sausalito"", ""id_raccolta"": ""The Plant""}"
+woodstock99,Woodstock '99,festival,,,,43.213,-75.456,approssimate,,,,,,,verificato,wp-woodstock-99,"{""zona"": ""Griffiss Air Force Base, Rome (New York)""}"

@@ -1,0 +1,27 @@
+{
+ "negozi": {
+  "nomi": [
+   "Importes Etc.",
+   "State Street Records",
+   "JR's Music Shop",
+   "Gramaphone Records"
+  ],
+  "nota": "Date e indirizzi non indicati.",
+  "fonte": "https://en.wikipedia.org/wiki/Chicago_house"
+ },
+ "radio": [
+  {
+   "id": "wbmx",
+   "nome": "WBMX-FM 102.7",
+   "sede": "Oak Park",
+   "programmi": [
+    "Hot Mix 5",
+    "Saturday Night Live, Ain't No Jive Dance Party"
+   ],
+   "sigle": "WBMX 1974–1984, WBMX-FM 1984–1988",
+   "fine": "1988-10-18",
+   "nota": "Alle 17 del 18/10/1988 diventa V103 (WVAZ), urban adult contemporary. Venduta a Sky Broadcasting per 27 milioni di dollari.",
+   "fonte": "https://en.wikipedia.org/wiki/WVAZ"
+  }
+ ]
+}

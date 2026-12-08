@@ -1,0 +1,42 @@
+persona,relazione,legame,gruppo,data,luogo,eta,causa,categoria,nota,discordanza,verifica,stato,fonti,extra
+ismael-neto,membro,,cariocas,1956,,,causa non resa pubblica,non nota,Wikipedia dice solo 'morte prematura' nel 1956; giorno non indicato.,,,verificato,wppt-os-cariocas,
+dolores-duran,scena,,,1959-10-24,Rio de Janeiro,,"infarto, associato all'epoca a dosi eccessive di barbiturici, fumo e alcol",cuore,,,,verificato,wppt-dolores-duran,"{""gruppo_testo"": ""contorno""}"
+newton-mendonca,membro,,mendonca,1960-11-22,Rio de Janeiro,,infarto (il secondo),cuore,,,,verificato,wppt-newton-mendonca,
+sylvia-telles,membro,,sylvia,1966-12-17,"Maricá (RJ), Rodovia Amaral Peixoto",,incidente stradale: il fidanzato Horacinho de Carvalho si addormenta al volante,incidente,,,,verificato,wppt-sylvia-telles,
+francisco-tenorio-junior,scena,,,1976-03-18,Buenos Aires (Argentina),,"ucciso a colpi d'arma da fuoco dopo il sequestro, alla vigilia del golpe argentino",violenza,"Pianista del Beco das Garrafas (Embalo, 1964). Scompare il 18/3/1976 uscendo dall'Hotel Normandie in Av. Corrientes, in tour con Vinicius e Toquinho; corpo trovato il 20/3 a Don Torcuato, sepolto senza nome a Benavídez; identificato tramite impronte il 13/9/2025.","Wikipedia: morte 'c. marzo 1976', cinque colpi, identificazione annunciata dall'EAAF (Equipo Argentino de Antropología Forense). Agência Brasil: morto all'alba del 18 marzo; annuncio della Comissão Especial sobre Mortos e Desaparecidos Políticos.",,discordanza,wp-tenorio-jr;com-1658647,"{""categoria_originale"": ""violenza politica"", ""gruppo_testo"": ""contorno""}"
+maysa,membro,,maysa,1977-01-22,"Niterói, Ponte Rio-Niterói",,incidente stradale; l'autopsia la trova sobria,incidente,,,,verificato,wppt-maysa,
+vinicius-de-moraes,membro,,vinicius,1980-07-09,"Rio de Janeiro, casa nella Gávea",,edema polmonare,polmoni,Wikipedia inglese e portoghese non danno la causa (la portoghese: malore nella vasca da bagno); il sito ufficiale indica edema polmonare.,,,verificato,com-life,
+elis-regina,membro,,elis,1982-01-19,São Paulo,,"arresto cardiaco dopo l'assunzione di vermut, cocaina e tranquillanti",overdose,,La stessa pagina altrove dice 'una combinazione di alcol e cocaina'.,,discordanza,wp-elis-regina,
+walter-wanderley,scena,,,1986-09-04,San Francisco,,cancro alle ossa,tumore,,,,verificato,wp-walter-wanderley,"{""categoria_originale"": ""cancro"", ""gruppo_testo"": ""contorno""}"
+dick-farney,membro,,farney,1987-08-04,São Paulo,,edema polmonare,polmoni,,,,verificato,wppt-dick-farney,
+nara-leao,membro,,nara,1989-06-07,"Rio de Janeiro, Casa de Saúde São José",,emorragia per la rottura di un tumore cerebrale maligno (diagnosticato nel 1986),tumore,La pagina inglese cita il tumore ma non lo collega alla morte.,,,verificato,wppt-nara-leao,"{""categoria_originale"": ""cancro""}"
+elizeth-cardoso,membro,,elizeth,1990-05-07,"Rio de Janeiro, Clínica Bambina (Botafogo)",,carcinoma gastrico,tumore,,,,verificato,wppt-elizeth-cardoso,"{""categoria_originale"": ""cancro""}"
+edison-machado,membro,,bossatres,1990-09-15,Rio de Janeiro,,causa non resa pubblica,non nota,,,,verificato,wppt-edison-machado,
+stan-getz,membro,,getz,1991-06-06,Malibu (California),,cancro al fegato,tumore,,,,verificato,wp-stan-getz,"{""categoria_originale"": ""cancro""}"
+luiz-eca,membro,,tamba,1992-05-25,Rio de Janeiro,,causa non resa pubblica,non nota,,"Nascita: Rio de Janeiro, 3/4/1936 nel testo; Sertãozinho nell'infobox.",,discordanza,wppt-luiz-eca,
+lucio-alves,membro,,lucio,1993-08-03,Rio de Janeiro,,attacco cardiaco,cuore,,,,verificato,wppt-lucio-alves,
+ronaldo-boscoli,membro,,boscoli,1994-11-18,Rio de Janeiro,,cancro alla prostata,tumore,,,,verificato,wppt-ronaldo-boscoli,"{""categoria_originale"": ""cancro""}"
+antonio-carlos-jobim,membro,,jobim,1994-12-08,"New York, Mount Sinai Hospital",,"arresto cardiaco causato da embolia polmonare, in convalescenza dall'intervento per un cancro alla vescica",cuore,"Wikipedia portoghese: intervento il 2/12, secondo arresto due ore dopo il primo.",,,verificato,wp-antonio-carlos-jobim,
+aloysio-de-oliveira,scena,,,1995-02-04,Los Angeles,,cancro ai polmoni,tumore,"Produttore, fondatore dell'Elenco.",,,verificato,wppt-aloysio-de-oliveira,"{""categoria_originale"": ""cancro"", ""gruppo_testo"": ""contorno""}"
+milton-banana,scena,,,1999-05-15,"Rio de Janeiro, a casa",,causa non resa pubblica (era in convalescenza da un intervento),non nota,Batterista di Getz/Gilberto.,,,verificato,wppt-milton-banana,"{""gruppo_testo"": ""contorno""}"
+charlie-byrd,membro,,byrd,1999-12-02,"Annapolis (Maryland), a casa",,cancro ai polmoni,tumore,,,,verificato,wp-charlie-byrd,"{""categoria_originale"": ""cancro""}"
+baden-powell,membro,,baden,2000-09-26,Rio de Janeiro,,infezione generalizzata dopo una polmonite batterica (ricoverato dal 22/8/2000 alla Clínica Sorocaba),infezione,,,,verificato,wppt-baden-powell-musico,
+luiz-bonfa,membro,,bonfa,2001-01-12,Rio de Janeiro,,cancro,tumore,,,,verificato,wp-luiz-bonfa,"{""categoria_originale"": ""cancro""}"
+luis-carlos-vinhas,membro,,bossatres,2001-08-22,Rio de Janeiro,,arresto cardiaco ed edema cerebrale dopo un intervento chirurgico del 20/8,cuore,,,,verificato,wppt-luis-carlos-vinhas,
+chico-feitosa,scena,,,2004,Rio de Janeiro,,causa non resa pubblica,non nota,"Giorno non indicato; fonte citata: Estadão, 1/4/2004.",,,verificato,wppt-chico-feitosa,"{""gruppo_testo"": ""contorno""}"
+johnny-alf,membro,,alf,2010-03-04,"Santo André (SP), Hospital Estadual Mário Covas",,cancro alla prostata,tumore,,,,verificato,wppt-johnny-alf,"{""categoria_originale"": ""cancro""}"
+billy-blanco,scena,,,2011-07-08,Rio de Janeiro,,ictus,ictus,,,,verificato,wppt-billy-blanco,"{""gruppo_testo"": ""contorno""}"
+pery-ribeiro,scena,,,2012-02-24,"Rio de Janeiro, Hospital Universitário Pedro Ernesto",,infarto acuto del miocardio dopo 30 giorni di ricovero per endocardite,cuore,,,,verificato,wppt-pery-ribeiro,"{""gruppo_testo"": ""contorno""}"
+oscar-castro-neves,scena,,,2013-09-27,"Los Angeles, a casa",,cancro,tumore,,,,verificato,wppt-oscar-castro-neves,"{""categoria_originale"": ""cancro"", ""gruppo_testo"": ""contorno""}"
+cybele-quarteto-em-cy,membro,,cy,2014,,,polmonite,infezione,,,,verificato,wppt-quarteto-em-cy,
+helcio-milito,membro,,tamba,2014-06-08,,,causa non resa pubblica,non nota,Data dal titolo di una fonte citata da Wikipedia.,,,verificato,wppt-tamba-trio,
+severino-filho,membro,,cariocas,2016-03-01,,,causa non resa pubblica,non nota,,,,verificato,wppt-os-cariocas,
+miucha,scena,,,2018-12-27,"Rio de Janeiro, Hospital Samaritano",,arresto respiratorio durante le cure per un tumore al polmone,tumore,"Seconda moglie di João Gilberto, madre di Bebel.",,,verificato,wppt-miucha,"{""categoria_originale"": ""cancro"", ""gruppo_testo"": ""contorno""}"
+joao-gilberto,membro,,joao,2019-07-06,"Rio de Janeiro, a casa",,causa non resa pubblica,non nota,,,,verificato,wp-joao-gilberto;com-pai-da-bossa-nova-joao-gilberto-morre-aos-88-anos-no-rio,
+cynara-quarteto-em-cy,membro,,cy,2023-04-11,Rio de Janeiro,,"polmonite, complicazione di un intervento per frattura del femore",infezione,,,,verificato,wppt-quarteto-em-cy,
+astrud-gilberto,membro,,astrud,2023-06-05,"Philadelphia, a casa",,causa non resa pubblica,non nota,,,,verificato,npr-astrud-gilberto-the-girl-from-ipanema-singer-dies-at-83;wp-astrud-gilberto,
+joao-donato,membro,,donato,2023-07-17,Rio de Janeiro,,causa non resa pubblica (recente infezione polmonare),non nota,,,,verificato,wppt-joao-donato,
+leny-andrade,membro,,leny,2023-07-24,"Rio de Janeiro, Hospital de Clínicas de Jacarepaguá",,polmonite e peggioramento del quadro clinico,infezione,,,,verificato,wppt-leny-andrade,
+cyva-quarteto-em-cy,membro,,cy,2023-10-22,"Rio de Janeiro, Hospital Casa Rio Botafogo",,setticemia,infezione,,,,verificato,wppt-quarteto-em-cy,
+carlos-lyra,membro,,lyra,2023-12-16,Rio de Janeiro,,sepsi (dichiarazione della figlia Kay Lyra),infezione,,,,verificato,wp-carlos-lyra,
+sergio-mendes,membro,,mendes,2024-09-05,Los Angeles,,complicazioni del long COVID,infezione,,,,verificato,wp-sergio-mendes,

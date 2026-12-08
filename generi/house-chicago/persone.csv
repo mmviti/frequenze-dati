@@ -1,0 +1,42 @@
+id,nome,nascita,luogo_nascita,ruolo_scena,nota,discordanza,verifica,stato,fonti,extra
+knuckles,Frankie Knuckles,1955-01-18,New York (Bronx),"DJ, produttore",,,,verificato,wp-frankie-knuckles,"{""nome_vero"": ""Francis Warren Nicholls Jr."", ""arrivo_chicago"": ""1977-03"", ""arrivo_fonte"": ""https://www.chicago.gov/content/dam/city/depts/zlup/Historic_Preservation/Publications/The_Warehouse_Report.pdf"", ""residenze"": [{""club"": ""warehouse"", ""da"": 1977, ""a"": 1982, ""fonte"": ""https://en.wikipedia.org/wiki/Frankie_Knuckles""}, {""club"": ""powerplant"", ""da"": 1983, ""a"": ""1986 o 1987"", ""fonte"": ""https://www.chicago.gov/content/dam/city/depts/zlup/Historic_Preservation/Publications/The_Warehouse_Report.pdf"", ""nota"": ""Vedi discordanze sulla chiusura.""}]}"
+hardy,Ron Hardy,1958-05-08,,"DJ, produttore",,,,verificato,wp-ron-hardy,"{""nascita_alt"": {""valore"": ""1957-05-08"", ""fonte"": ""https://daily.redbullmusicacademy.com/2015/05/ron-hardy-at-the-music-box""}, ""residenze"": [{""club"": ""den_one"", ""da"": 1974, ""fonte"": ""https://en.wikipedia.org/wiki/Ron_Hardy""}, {""club"": ""musicbox"", ""da"": 1983, ""a"": ""1987 circa"", ""fonte"": ""https://en.wikipedia.org/wiki/Ron_Hardy""}]}"
+saunders,Jesse Saunders,1962-03-10,Chicago (South Side),"DJ, produttore, fondatore di etichetta",,,,verificato,wp-jesse-saunders,"{""etichette"": [""jessay"", ""dancemania""]}"
+lawrence,Vince Lawrence,,,"produttore, autore",Co-autore di On and On e del testo di Love Can't Turn Around; firmava gli artisti per Trax (pagina Trax).,,,verificato,wp-jesse-saunders,
+farley,"Farley ""Jackmaster"" Funk",1962-01-25,Chicago,"DJ, produttore",,,,verificato,wp-farley-jackmaster-funk;wp-hot-mix-5,"{""nome_vero"": ""Farley Keith Williams"", ""gruppi"": [""hotmix5""], ""residenze"": [{""club"": ""playground"", ""fonte"": ""https://en.wikipedia.org/wiki/Farley_%22Jackmaster%22_Funk"", ""nota"": ""Anni non indicati; il locale diventa poi Candy Store.""}]}"
+hurley,"Steve ""Silk"" Hurley",1962-11-09,Chicago,"DJ, produttore",,,,verificato,wp-steve-silk-hurley,"{""nome_vero"": ""Steven W. Hurley"", ""gruppi"": [""jmsilk""]}"
+nunnally,Keith Nunnally,,,voce,,,,verificato,wp-steve-silk-hurley;electronicgroove-chicago-house-pioneer-keith-nunnally-has-pa,"{""gruppi"": [""jmsilk""]}"
+jefferson,Marshall Jefferson,1959-09-19,Chicago,produttore,,,,verificato,wp-marshall-jefferson,"{""nome_vero"": ""Marshall Julius Jefferson""}"
+heard,Larry Heard (Mr. Fingers),1960-05-31,Chicago (South Side),"produttore, musicista",,,,verificato,wp-larry-heard,"{""nome_vero"": ""Larry Heard"", ""gruppi"": [""fingersinc""]}"
+owens,Robert Owens,1961-08-17,Ohio,"voce, DJ",,,,verificato,wp-robert-owens-musician,"{""nome_vero"": ""Robert James Owens"", ""gruppi"": [""fingersinc""]}"
+wilson,Ron Wilson,,,musicista,,,,verificato,wp-larry-heard,"{""gruppi"": [""fingersinc""]}"
+principle,Jamie Principle,1960-07-05,Chicago,"voce, autore, produttore",,,,verificato,wp-jamie-principle,"{""nome_vero"": ""Bryan Walton"", ""nome_vero_fonte"": ""https://en.wikipedia.org/wiki/Your_Love_(Frankie_Knuckles_song)""}"
+pierre,DJ Pierre,,Chicago,"DJ, produttore",La pagina di Acid Tracks lo chiama Nathan Pierre Jones.,,,verificato,wp-dj-pierre,"{""nome_vero"": ""Nathaniel Pierre Jones"", ""gruppi"": [""phuture""]}"
+spanky,"Earl ""Spanky"" Smith Jr.",,,produttore,,,,verificato,wp-acid-tracks,"{""nome_vero"": ""Earl Smith Jr."", ""gruppi"": [""phuture""]}"
+herbj,Herb J,,,produttore,,,,verificato,wp-dj-pierre,"{""nome_vero"": ""Herbert R. Jackson Jr."", ""gruppi"": [""phuture""]}"
+adonis,Adonis,1963-01-04,Chicago (West Side),produttore,,,,verificato,wp-adonis-musician,"{""nome_vero"": ""Michael A. Smith""}"
+chipe,Chip E.,1966,Chicago,"DJ, produttore",,,,verificato,wp-chip-e,"{""nome_vero"": ""Irwin Larry Eberhart II""}"
+louis,Lil Louis,1962-05-13,Chicago,"DJ, produttore",,,,verificato,wp-lil-louis,"{""nome_vero"": ""Marvin Louis Burns""}"
+smooth,Joe Smooth,1963-05-09,,"DJ, produttore",,,,verificato,wp-joe-smooth,"{""nome_vero"": ""Joseph Lorenzo Welbon Jr."", ""residenze"": [{""club"": ""smartbar"", ""da"": 1983, ""a"": 1985, ""fonte"": ""https://en.wikipedia.org/wiki/Joe_Smooth""}]}"
+pandy,Darryl Pandy,1962-12-24,,voce,,,,verificato,wp-darryl-pandy;djmag-2213,
+armando,Armando,1970-02-12,Chicago,"DJ, produttore",,,,verificato,wp-armando-gallop,"{""nome_vero"": ""Armando Gallop""}"
+dunn,Mike Dunn,,,"DJ, produttore",,,,verificato,wp-armando-gallop,
+pjohnson,Paul Johnson,1971-01-11,,"DJ, produttore",,,,verificato,wp-paul-johnson-dj,
+tyree,Tyree Cooper,,Chicago,produttore,,,,verificato,wp-tyree-cooper,"{""nome_vero"": ""Tyree Cooper""}"
+fasteddie,Fast Eddie,,Chicago,"produttore, rapper",,,,verificato,wp-fast-eddie-producer,"{""nome_vero"": ""Edwin A. Smith""}"
+sleezy,Sleezy D,,Chicago,voce,,,,verificato,wp-derrick-harris-musician,"{""nome_vero"": ""Derrick Harris""}"
+stingily,Byron Stingily,,,voce,,,,verificato,wp-ten-city,"{""gruppi"": [""tencity""]}"
+rosario,Ralphi Rosario,,,"DJ, produttore",,,,verificato,wp-chicago-house;wp-hot-mix-5,"{""gruppi"": [""hotmix5""]}"
+oliver,"Mickey ""Mixin"" Oliver",,Chicago (South Side),DJ,,,,verificato,wp-mickey-oliver;wp-hot-mix-5,"{""gruppi"": [""hotmix5""]}"
+jason,"Kenny ""Jammin"" Jason",,,DJ,,,,verificato,wp-hot-mix-5,"{""gruppi"": [""hotmix5""]}"
+silz,"Scott ""Smokin"" Silz",,,DJ,,,,verificato,wp-hot-mix-5,"{""gruppi"": [""hotmix5""]}"
+williams,"Robert ""Robbie"" Williams",,New York (Queens),gestore di club,"Fondatore di US Studios, del Warehouse e del Music Box.",,,verificato,5mag-who-is-robert-williams,
+sherman,Larry Sherman,,,discografico,,,,verificato,wp-larry-sherman,
+rjones,Rocky Jones,,,discografico,,,,verificato,wp-dj-international-records,
+espinoza,Benji Espinoza,,,discografico,,,,verificato,mixmag-rip-benji-espinoza-house-music-obituary;mixmag-dj-international-records-co-founder-benji-espinoza-ha,
+michaels,Lee Michaels,,,direttore di programmi radio,,,,verificato,wp-hot-mix-5,
+shelton,Dave Shelton,,,gestore di club,,,,verificato,wbez-what-happened-to-medusas-in-lakeview,
+shanahan,Joe Shanahan,,,gestore di club,,,,verificato,wp-metro-chicago,
+julian-perez,Julian Perez,,,,,,,verificato,wp-hot-mix-5,
+mario-smokin-diaz,"Mario ""Smokin"" Diaz",,,,,,,verificato,wp-hot-mix-5,
+rodney-bakerr,Rodney Bakerr,,,,,,,verificato,djmag-chicago-house-music-legend-rodney-bakerr-has-died,

@@ -1,0 +1,19 @@
+{
+ "id": "glam-metal-la",
+ "titolo_di_lavoro": "Lacca",
+ "perimetro": "Il glam metal del Sunset Strip, Los Angeles, dal primo concerto dei Mötley Crüe (1981) al declino dopo Nevermind (1991-1992)",
+ "raccolti_il": "2026-12-07",
+ "nota": "Ogni valore ha la sua fonte. Picchi USA (Billboard 200) e UK dalle discografie Wikipedia che citano Billboard e Official Charts (billboard.com e officialcharts.com non sono stati consultati direttamente). Certificazioni album controllate sul database RIAA per tutte le otto band, con la data: dove la RIAA e Wikipedia non combaciano vale la RIAA e la differenza è in 'discordanze'. Il database RIAA mostra un pulsante 'Show more': gli elenchi potrebbero essere parziali per le raccolte.",
+ "presente": 2026,
+ "fonti_riaa": {
+  "motley": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=motley+crue",
+  "gnr": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=guns+n+roses",
+  "poison": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=poison",
+  "ratt": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=ratt",
+  "qr": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=quiet+riot",
+  "warrant": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=warrant",
+  "wasp": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=w.a.s.p.",
+  "laguns": "https://www.riaa.com/gold-platinum/?tab_active=default-award&se=l.a.+guns"
+ },
+ "luoghi_nota": "Coordinate dei locali stimate dall'indirizzo, al decimillesimo; per gli studi senza indirizzo raccolto, centro del quartiere o della città, oppure null. Servono solo a disegnare la mappa. Il Sunset Strip è il tratto di 1,7 miglia (2,7 km) di Sunset Boulevard tra Marmont Lane e Phyllis Street, nella città di West Hollywood (fonte: https://en.wikipedia.org/wiki/Sunset_Strip)."
+}

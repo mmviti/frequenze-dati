@@ -1,2 +1,71 @@
 # frequenze-dati
-Frequenze: dati strutturati dei generi musicali (tabelle CSV, schema, validatore)
+
+I dati verificati delle storie di [Frequenze](https://mmviti.github.io/frequenze/): ogni genere con le stesse tabelle, ogni riga con le sue fonti. Il design sta in [frequenze-design-system](https://github.com/mmviti/frequenze-design-system), le pagine in [frequenze](https://github.com/mmviti/frequenze): dati e design si incontrano solo nella pagina, che legge i dati pubblicati qui.
+
+```
+schema.json                  tabelle, campi, tipi, valori ammessi, collegamenti
+generi/<genere>/*.csv        una tabella per file, prima riga = nomi dei campi
+generi/<genere>/genere.json  perimetro, data di raccolta, note generali
+generi/<genere>/altre.json   tabelle di un solo genere non ancora nello schema (tour, processi, serie sanitarie…)
+v1/                          i dati pubblicati che le pagine leggono (generati, non si toccano a mano)
+strumenti/                   controllo, pubblicazione, Grist, conversione
+```
+
+## Dove si modificano i dati
+
+**In Grist.** Il documento "Frequenze dati" ha una tabella per ogni tabella dello schema, con tutti i generi insieme: si filtra per la colonna `genere`. I campi a valori fissi sono menu a tendina; `stato` si calcola da solo. Ogni notte (o subito, da *Actions → Grist → Run workflow → scarica*) le modifiche arrivano qui come pull request: il controllo è già fatto e `v1/` già aggiornata, basta unire. Se il controllo trova errori la pull request è una bozza con l'elenco: si correggono in Grist e si rilancia.
+
+**Oppure direttamente qui**, con la matita su un CSV di GitHub: il controllo gira sulla pull request. In questo caso lancia `python3 strumenti/pubblica.py` per aggiornare `v1/`, o chiedi a Claude. Attenzione: dopo il primo caricamento Grist è la copia di riferimento, e lo scaricamento successivo riscrive i CSV con quello che c'è in Grist.
+
+## I dati pubblicati
+
+Con GitHub Pages su `main`, le pagine leggono:
+
+| Indirizzo | Contenuto |
+| --- | --- |
+| `https://mmviti.github.io/frequenze-dati/v1/indice.json` | i generi, con perimetro e conteggi |
+| `…/v1/<genere>/tabelle.json` | tutte le tabelle del genere con i tipi dello schema (numeri, liste di fonti, `extra` come oggetto), più `genere` e `altre` |
+| `…/v1/<genere>/storia.json` | per le storie già collegate (oggi `rock-and-roll`): la forma che usano gli script della pagina |
+
+`v1` non cambia forma: un cambio che rompe le pagine va in `v2/`, e `v1/` resta finché tutte le pagine non sono passate.
+
+## Le tabelle
+
+| Tabella | Una riga è… | Collegata a |
+| --- | --- | --- |
+| `fonti` | una fonte (URL, titolo, editore, tipo, data di consultazione) | citata da tutte le altre |
+| `gruppi` | chi firma le uscite: band, solisti, collettivi, DJ (`ruolo`: centro, antenato, contorno) | |
+| `persone` | un musicista, produttore, DJ, familiare | |
+| `membri` | un periodo di una persona in un gruppo | gruppi, persone |
+| `uscite` | un singolo, album, EP, raccolta, demo (`non_indicato` se la fonte non lo dice) | gruppi |
+| `classifiche` | un picco: uscita × classifica × lato (picco vuoto = la fonte conferma che non entra) | uscite |
+| `certificazioni` | un livello di un ente (RIAA, BPI, BVMI…), con data se c'è | uscite |
+| `eventi` | un fatto datato | gruppi, luoghi |
+| `luoghi` | un posto sulla mappa (`coordinate`: da_fonte, approssimate, mancanti) | gruppi |
+| `morti` | una morte con causa ufficiale (`relazione`: membro, scena, familiare) | persone, gruppi |
+| `etichette` | un'etichetta o un negozio-etichetta | |
+| `da_fare` | una discordanza generale o un dato da raccogliere | fonti |
+
+Ogni riga ha `fonti` (id della tabella fonti, separati da `;`) e i campi `nota`, `discordanza`, `verifica`, `stato`. Lo stato si calcola: `discordanza` se le fonti non concordano, `da_verificare` se manca o è dedotto qualcosa, altrimenti `verificato`. Una riga senza fonti è ammessa solo se `verifica` dice cosa manca. Quello che vale per un solo genere va in `extra` (JSON); se serve a più generi diventa una colonna.
+
+Le date hanno la precisione della fonte (`1956`, `1956-03`, `1956-03-23`), mai di più. Una data vuota resta vuota: il testo della fonte (`1980/1981`, `circa 2006`) sta in `extra.data_testo`.
+
+## Gli strumenti
+
+```bash
+python3 strumenti/controlla.py               # controlla tutti i generi (esce con errore se qualcosa non va)
+python3 strumenti/pubblica.py                # controlla e riscrive v1/
+python3 strumenti/grist.py scarica           # da Grist ai CSV (servono GRIST_API_KEY e GRIST_DOC_ID)
+python3 strumenti/grist.py carica            # dai CSV a un documento Grist vuoto (solo la prima volta)
+python3 strumenti/a_json.py rock-and-roll    # la vista "storia" di un genere, a schermo
+python3 strumenti/da_json.py <dati.json> <genere>   # converte una raccolta in formato libero nelle tabelle
+```
+
+Il controllo guarda colonne, campi obbligatori, tipi, valori ammessi, chiavi ripetute, collegamenti tra tabelle, fonti mai citate e coerenza dello stato. Gira su GitHub a ogni pull request.
+
+## Configurazione (una volta sola)
+
+1. Segreto del repo (*Settings → Secrets and variables → Actions*): `GRIST_API_KEY` (dal profilo Grist, sezione API). L'id del documento è già in `.github/workflows/grist.yml`; un segreto `GRIST_DOC_ID` lo sostituisce. Per un sito di squadra Grist, la variabile `GRIST_URL` (es. `https://squadra.getgrist.com`).
+2. *Settings → Actions → General → Workflow permissions*: "Allow GitHub Actions to create and approve pull requests", perché lo scaricamento possa aprire la pull request.
+3. *Settings → Pages*: "Deploy from a branch", `main`, cartella `/ (root)`.
+4. Primo caricamento: *Actions → Grist → Run workflow → carica*.

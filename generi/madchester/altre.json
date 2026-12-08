@@ -1,0 +1,136 @@
+{
+ "legami": [
+  {
+   "persona": "Simon Wolstencroft",
+   "da": "stoneroses",
+   "a": "The Fall",
+   "verifica": "Non dalla fonte consultata."
+  },
+  {
+   "persona": "Mani (Gary Mounfield)",
+   "da": "stoneroses",
+   "a": "Primal Scream",
+   "fonte": "https://en.wikipedia.org/wiki/Mani_(musician)"
+  },
+  {
+   "persona": "Gerald Simpson",
+   "da": "808state",
+   "a": "A Guy Called Gerald (solista)",
+   "verifica": "Non dalla fonte consultata."
+  },
+  {
+   "persona": "Noel Gallagher",
+   "da": "inspirals (roadie)",
+   "a": "Oasis",
+   "fonte": "https://en.wikipedia.org/wiki/Inspiral_Carpets",
+   "verifica": "Sulla voce Wikipedia ha 'citation needed'."
+  }
+ ],
+ "durate": [
+  {
+   "band": "stoneroses",
+   "album": "The Stone Roses",
+   "anno": 1989,
+   "fonte": "https://en.wikipedia.org/wiki/The_Stone_Roses_(album)",
+   "brani": [
+    {
+     "titolo": "I Wanna Be Adored",
+     "secondi": 292
+    },
+    {
+     "titolo": "She Bangs the Drums",
+     "secondi": 223
+    },
+    {
+     "titolo": "Waterfall",
+     "secondi": 277
+    },
+    {
+     "titolo": "Don't Stop",
+     "secondi": 317
+    },
+    {
+     "titolo": "Bye Bye Badman",
+     "secondi": 244
+    },
+    {
+     "titolo": "Elizabeth My Dear",
+     "secondi": 53
+    },
+    {
+     "titolo": "(Song for My) Sugar Spun Sister",
+     "secondi": 205
+    },
+    {
+     "titolo": "Made of Stone",
+     "secondi": 250
+    },
+    {
+     "titolo": "Shoot You Down",
+     "secondi": 250
+    },
+    {
+     "titolo": "This Is the One",
+     "secondi": 298
+    },
+    {
+     "titolo": "I Am the Resurrection",
+     "secondi": 492
+    }
+   ],
+   "nota": "Edizione UK 1989. L'edizione USA aggiunge Elephant Stone (3:00) e Fools Gold (9:53)."
+  },
+  {
+   "band": "mondays",
+   "album": "Pills 'n' Thrills and Bellyaches",
+   "anno": 1990,
+   "fonte": "https://en.wikipedia.org/wiki/Pills_%27n%27_Thrills_and_Bellyaches",
+   "brani": [
+    {
+     "titolo": "Kinky Afro",
+     "secondi": 239
+    },
+    {
+     "titolo": "God's Cop",
+     "secondi": 298
+    },
+    {
+     "titolo": "Donovan",
+     "secondi": 244
+    },
+    {
+     "titolo": "Grandbag's Funeral",
+     "secondi": 200
+    },
+    {
+     "titolo": "Loose Fit",
+     "secondi": 307
+    },
+    {
+     "titolo": "Dennis and Lois",
+     "secondi": 264
+    },
+    {
+     "titolo": "Bob's Yer Uncle",
+     "secondi": 310
+    },
+    {
+     "titolo": "Step On",
+     "secondi": 317
+    },
+    {
+     "titolo": "Holiday",
+     "secondi": 208
+    },
+    {
+     "titolo": "Harmony",
+     "secondi": 241
+    }
+   ]
+  }
+ ],
+ "factory": {
+  "factory_numerazione": "Prefisso FAC per tutto (dischi, locali, oggetti), FACT per gli album; numeri non in ordine cronologico. Happy Mondays e A Certain Ratio di solito finivano in 2; Joy Division/New Order in 3, 5 o 0. La bara di Tony Wilson ebbe il numero FAC 501.",
+  "fonte": "https://en.wikipedia.org/wiki/Factory_Records"
+ }
+}
