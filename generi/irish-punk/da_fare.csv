@@ -1,0 +1,10 @@
+id,tipo,testo,stato,fonti
+r01,da_raccogliere,Ricontrollare cifra per cifra picchi e certificazioni sulle tabelle originali di Wikipedia: la lettura è passata da un riassunto automatico (il sito non era raggiungibile direttamente da qui).,aperto,
+r02,da_raccogliere,"Certificazioni controllate sui siti BPI, RIAA, Music Canada, ARIA e RMNZ, con data.",aperto,
+r03,discordanza,"Etichette dei Pogues: la discografia dà Warner Music Group per tutti gli album (titolare del catalogo), la voce dà Stiff per i primi dischi e cita Island, Chameleon e Pogue Mahone senza periodi. Da raccogliere le etichette originali di ogni album.",aperto,
+r04,da_raccogliere,Flogging Molly: strumenti e anni di ingresso dei membri non dati dalla voce; produttori degli album non citati.,aperto,
+r05,da_raccogliere,"Lo schema non ha la classifica degli album irlandesi (irl_album) né quelle neozelandesi, svedesi dei singoli, Bubbling Under, US Alternative, Canada Rock: i picchi relativi sono nella nota delle uscite. Da decidere se aggiungere le colonne allo schema.",aperto,
+r06,da_raccogliere,"Contorno: Real McKenzies, Tossers e le altre band (Flatfoot 56, Mahones, Greenland Whalefishers, Roaring Jack, Nyah Fearties) senza anni né discografie; scena irlandese in Irlanda non descritta dalla voce Celtic punk.",aperto,
+r07,da_raccogliere,"Coordinate dei luoghi approssimate (Pindar of Wakefield, Gossips, Avalon Ballroom e Molly Malone's da confermare): da geocodificare prima della UI.",aperto,
+r08,da_raccogliere,Kirsty MacColl (morta nel 2000) e Joe Strummer (2002): dati della morte da raccogliere dalle loro voci se entrano nella storia.,aperto,
+r09,discordanza,"Perimetro: due scene distinte, Londra 1982–1996 (Pogues, con l'antefatto degli Skids) e Nord America dal 1996 (Dropkick Murphys, Flogging Molly, Real McKenzies, Tossers). Sono marcate in gruppi.extra.scena: da decidere se la storia le tiene insieme.",aperto,
