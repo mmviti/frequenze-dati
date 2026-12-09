@@ -1,0 +1,13 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+roundhouse,The Roundhouse,locale,,Londra (Camden),,51.5432,-0.1519,approssimate,,,pogues,1977: MacGowan e Stacy si conoscono a un concerto dei Ramones.,,,verificato,wp-pogues,
+pindar-of-wakefield,The Pindar of Wakefield,pub,,Londra (King's Cross),,51.5296,-0.1194,approssimate,,,pogues,"Primo concerto dei Pogue Mahone, 4 ottobre 1982.",,,verificato,wp-pogues,
+100-club,100 Club,locale,,Londra (Oxford Street),,51.516,-0.1352,approssimate,,,pogues,"29 ottobre 1982, già con Cait O'Riordan e John Hasler.",,,verificato,wp-pogues,
+gossips,Gossips,locale,,"Londra (Soho, Dean Street)",,51.5137,-0.1322,approssimate,,,pogues,Concerto del 3 novembre 1983.,,,verificato,wp-pogues,
+hyde-park,Hyde Park,parco,,Londra,,51.5073,-0.1657,approssimate,,,pogues,"Ultimo concerto britannico, 6 luglio 2014 (British Summer Time).",,,verificato,wp-pogues,
+hackney-empire,Hackney Empire,teatro,,Londra,,51.5455,-0.0554,approssimate,,,pogues,"3 maggio 2024: i 40 anni di Red Roses for Me, con la formazione riformata.",,,verificato,wp-pogues,
+quincy,Quincy,città,,Quincy (Massachusetts),,42.2529,-71.0023,approssimate,,,dropkick-murphys,Dove nascono i Dropkick Murphys; concerto gratuito il 12 luglio 2025.,,,verificato,wp-dropkick-murphys,
+avalon-ballroom,Avalon Ballroom,locale,,Boston,,42.3469,-71.0957,approssimate,,,dropkick-murphys,Concerti di San Patrizio registrati nel 2002: diventano una tradizione annuale.,,,verificato,wp-dropkick-murphys,
+fenway-park,Fenway Park,stadio,,Boston,,42.3467,-71.0972,approssimate,,,dropkick-murphys,"Stadio dei Red Sox: Winter Classic 2010, concerto senza pubblico del 2020.",,,verificato,wp-dropkick-murphys,
+td-garden,TD Garden,arena,,Boston,,42.3662,-71.0621,approssimate,,,dropkick-murphys,Il più grande concerto da headliner negli Stati Uniti (2013).,,,verificato,wp-dropkick-murphys,
+house-of-blues-boston,House of Blues,locale,,Boston,,42.347,-71.0955,approssimate,,,dropkick-murphys,"Concerti di San Patrizio, tra cui il 17 marzo 2026 con Al Barr.",,,verificato,wp-dropkick-murphys,
+molly-malones,Molly Malone's,pub,,Los Angeles,,34.0665,-118.3615,approssimate,,,flogging-molly,Il pub dei lunedì sera che dà il nome ai Flogging Molly.,,,verificato,wp-flogging-molly,
