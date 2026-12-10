@@ -1,0 +1,7 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+goteborg,Göteborg,città,,Göteborg,,57.7072,11.9668,approssimate,,,,"Città degli At the Gates, degli In Flames e dei The Haunted.",,,verificato,wp-at-the-gates;wp-in-flames;wp-the-haunted,"{""precisione"": ""localita""}"
+billdal,Billdal,quartiere,,Göteborg,,57.5717,11.9433,approssimate,,,,"Dove nascono i Septic Broiler, poi Dark Tranquillity.",,,verificato,wp-dark-tranquillity,"{""precisione"": ""localita""}"
+molndal,Mölndal,città,,Mölndal,,57.6554,12.0138,approssimate,,,,La città dei Ceremonial Oath.,,,verificato,wp-ceremonial-oath,"{""precisione"": ""localita""}"
+fredman,Studio Fredman,studio,,Göteborg,fino al 2005 circa,,,mancanti,,,,Di Fredrik Nordström; il primo studio era in comproprietà con Anders Fridén. Indirizzo originale non indicato.,,La fonte non dà indirizzo né anno di apertura.,da_verificare,wp-studio-fredman,
+hyssna,Studio Fredman a Hyssna,studio,,Hyssna,2005–2008,57.5544,12.5378,approssimate,,,,Circa 30 miglia fuori Göteborg.,,,verificato,wp-studio-fredman,"{""precisione"": ""localita""}"
+frolunda,"Studio Fredman, Västra Frölunda",studio,,Göteborg,dal 2008,57.66,11.93,approssimate,,,,Västra Frölunda/Högsbo.,,,verificato,wp-studio-fredman,"{""precisione"": ""localita""}"

@@ -1,0 +1,7 @@
+id,tipo,testo,stato,fonti
+r01,da_raccogliere,"Anni di ingresso di Tomas Lindberg, Jonas Björler e Adrian Erlandsson negli At the Gates, e il primo bassista: la pagina della band non dà gli anni.",aperto,wp-at-the-gates
+r02,da_raccogliere,"Studi e produttori di Skydancer, Haven, Damage Done, Character e dei dischi dei The Haunted; anni di registrazione dei dischi dello Studio Fredman.",aperto,wp-studio-fredman
+r03,da_raccogliere,Indirizzo e anno di apertura dello Studio Fredman a Göteborg; le coordinate qui sono il centro delle località.,aperto,wp-studio-fredman
+r04,da_raccogliere,"Classifiche in Giappone e Francia (non ancora nello schema): Whoracle 75, Colony 35, Clayman 36, Reroute to Remain 23 e 81, Soundtrack to Your Escape 29 e 82, Come Clarity 17 e 89; Slaughter of the Soul 200 in Giappone; Damage Done e Character in Francia.",aperto,wp-if-discografia;wp-dt-discografia;wp-atg-discografia
+d01,discordanza,"Dark Tranquillity: la discografia dà lo stesso numero di catalogo (Century Media 77615) a Fiction (2007) e We Are the Void (2010), e data We Are the Void al 9 marzo 2010 contro l'1 marzo della pagina della band.",aperto,wp-dt-discografia;wp-dark-tranquillity
+d02,discordanza,"At War with Reality degli At the Gates: 27 ottobre 2014 nella pagina della band, 28 ottobre nella discografia.",aperto,wp-at-the-gates;wp-atg-discografia
