@@ -2,37 +2,37 @@ persona,relazione,legame,gruppo,data,luogo,eta,causa,categoria,nota,discordanza,
 janis-joplin,membro,,bbhc,1970-10-04,"Landmark Motor Hotel, Los Angeles",27,"overdose di eroina, forse aggravata dall'alcol (morte accidentale secondo il medico legale Thomas Noguchi)",overdose,,,,verificato,wp-janis-joplin,
 ron-pigpen-mckernan,membro,,gd,1973-03-08,Corte Madera,27,emorragia gastrointestinale,alcol,,"La pagina della band parla di 'complicazioni da danno al fegato'; quella personale di emorragia gastrointestinale, con alcolismo e colangite biliare primitiva.",,discordanza,wp-ron-pigpen-mckernan,"{""categoria_originale"": ""alcol/fegato""}"
 mike-ferguson,membro,,charlatans,1979,,,complicazioni del diabete,malattia,,,Data esatta da raccogliere.,da_verificare,wp-the-charlatans-american-band,
-keith-godchaux,membro,,gd,1980-07-23,Marin County,,"incidente stradale (trauma cranico), avvenuto il 19/7/1980",incidente,,,,verificato,wp-keith-godchaux,
-john-cipollina,membro,,qms,1989-05-29,San Francisco,,deficit di alfa-1 antitripsina aggravato dal fumo,malattia,,La pagina della band parla di enfisema aggravato dal deficit; la pagina personale del deficit.,,discordanza,wp-john-cipollina,
-brent-mydland,membro,,gd,1990-07-26,Lafayette,,intossicazione acuta da cocaina e morfina (medico legale di Contra Costa),overdose,,,,verificato,wp-brent-mydland,
-papa-john-creach,membro,,ja,1994-02-22,Los Angeles,,insufficienza cardiaca congestizia,cuore,,,,verificato,wp-papa-john-creach,
-nicky-hopkins,membro,,qms,1994-09-06,Nashville,,complicazioni di un intervento intestinale legato al morbo di Crohn,malattia,,,,verificato,wp-nicky-hopkins,
-dino-valenti,membro,,qms,1994-11-16,Santa Rosa,,causa non resa pubblica ('morto improvvisamente'),non resa pubblica,,,,verificato,wp-dino-valenti,"{""categoria_originale"": ""non_pubblica""}"
-jerry-garcia,membro,,gd,1995-08-09,Forest Knolls (clinica di riabilitazione),,"infarto, probabilmente legato al diabete",cuore,Coma diabetico il 10/7/1986.,,,verificato,wp-jerry-garcia,
-skip-spence,membro,,mg,1999-04-16,Santa Cruz,,cancro ai polmoni,tumore,Anche nei Jefferson Airplane (1965–66).,,,verificato,wp-skip-spence,"{""categoria_originale"": ""cancro""}"
-david-brown,membro,,santana,2000-09-04,,,insufficienza epatica e renale,alcol,,,La pagina non collega l'insufficienza a una causa: categoria 'fegato' da confermare.,da_verificare,wp-david-brown-american-musician,"{""categoria_originale"": ""alcol/fegato""}"
-spencer-dryden,membro,,ja,2005-01-11,,,cancro al colon,tumore,,,,verificato,wp-jefferson-airplane,"{""categoria_originale"": ""cancro""}"
-vince-welnick,membro,,gd,2006-06-02,Sonoma County,,"suicidio, dopo dieci anni di depressione",suicidio,,,,verificato,wp-vince-welnick,
-james-gurley,membro,,bbhc,2009-12-20,,,infarto,cuore,,,,verificato,wp-big-brother-and-the-holding-company,
-jim-murray,membro,,qms,2013-03-01,,,causa non resa pubblica,non resa pubblica,,,,verificato,wp-jim-murray-musician,"{""categoria_originale"": ""non_pubblica""}"
-joey-covington,membro,,ja,2013-06-04,Palm Springs,,incidente stradale (secondo la polizia niente alcol né droghe),incidente,,,,verificato,wp-joey-covington,
-sam-andrew,membro,,bbhc,2015-02-12,,,"complicazioni di un intervento a cuore aperto, dieci settimane dopo un infarto",cuore,,,,verificato,wp-big-brother-and-the-holding-company,
-signe-toly-anderson,membro,,ja,2016-01-28,"Beaverton, Oregon",,broncopneumopatia cronica ostruttiva (BPCO),malattia,,,,verificato,wp-signe-toly-anderson,
-paul-kantner,membro,,ja,2016-01-28,San Francisco,,insufficienza multiorgano e shock settico dopo un infarto,cuore,Stesso giorno di Signe Anderson.,,,verificato,wp-paul-kantner,
-dan-hicks,membro,,charlatans,2016-02-06,Mill Valley,,cancro alla gola e al fegato,tumore,,,,verificato,wp-the-charlatans-american-band,"{""categoria_originale"": ""cancro""}"
-marty-balin,membro,,ja,2018-09-27,"Tampa, Florida",,causa non resa pubblica,non resa pubblica,,,,verificato,variety-marty-balin-jefferson-airplane-starship-dies-dead-12,"{""categoria_originale"": ""non_pubblica""}"
-mike-wilhelm,membro,,charlatans,2019-05-14,,,causa non resa pubblica nella fonte,non resa pubblica,,,,verificato,wp-the-charlatans-american-band,"{""categoria_originale"": ""non_pubblica""}"
-gary-duncan,membro,,qms,2019-06-29,Woodland,,"crisi epilettica dopo una caduta (19/6), arresti cardiaci e coma",malattia,,,,verificato,wp-gary-duncan,
+keith-godchaux,membro,,gd,1980-07-23,Marin County,32,"incidente stradale (trauma cranico), avvenuto il 19/7/1980",incidente,,,,verificato,wp-keith-godchaux,
+john-cipollina,membro,,qms,1989-05-29,San Francisco,45,deficit di alfa-1 antitripsina aggravato dal fumo,malattia,,La pagina della band parla di enfisema aggravato dal deficit; la pagina personale del deficit.,,discordanza,wp-john-cipollina,
+brent-mydland,membro,,gd,1990-07-26,Lafayette,37,intossicazione acuta da cocaina e morfina (medico legale di Contra Costa),overdose,,,,verificato,wp-brent-mydland,
+papa-john-creach,membro,,ja,1994-02-22,Los Angeles,76,insufficienza cardiaca congestizia,cuore,,,,verificato,wp-papa-john-creach,
+nicky-hopkins,membro,,qms,1994-09-06,Nashville,50,complicazioni di un intervento intestinale legato al morbo di Crohn,malattia,,,,verificato,wp-nicky-hopkins,
+dino-valenti,membro,,qms,1994-11-16,Santa Rosa,57,causa non resa pubblica ('morto improvvisamente'),non resa pubblica,,,,verificato,wp-dino-valenti,"{""categoria_originale"": ""non_pubblica""}"
+jerry-garcia,membro,,gd,1995-08-09,Forest Knolls (clinica di riabilitazione),53,"infarto, probabilmente legato al diabete",cuore,Coma diabetico il 10/7/1986.,,,verificato,wp-jerry-garcia,
+skip-spence,membro,,mg,1999-04-16,Santa Cruz,52,cancro ai polmoni,tumore,Anche nei Jefferson Airplane (1965–66).,,,verificato,wp-skip-spence,"{""categoria_originale"": ""cancro""}"
+david-brown,membro,,santana,2000-09-04,,53,insufficienza epatica e renale,alcol,,,La pagina non collega l'insufficienza a una causa: categoria 'fegato' da confermare.,da_verificare,wp-david-brown-american-musician,"{""categoria_originale"": ""alcol/fegato""}"
+spencer-dryden,membro,,ja,2005-01-11,,66,cancro al colon,tumore,,,,verificato,wp-jefferson-airplane;wp-spencer-dryden,"{""categoria_originale"": ""cancro""}"
+vince-welnick,membro,,gd,2006-06-02,Sonoma County,55,"suicidio, dopo dieci anni di depressione",suicidio,,,,verificato,wp-vince-welnick,
+james-gurley,membro,,bbhc,2009-12-20,,69,infarto,cuore,,,,verificato,wp-big-brother-and-the-holding-company;wp-james-gurley,
+jim-murray,membro,,qms,2013-03-01,,70,causa non resa pubblica,non resa pubblica,,,,verificato,wp-jim-murray-musician,"{""categoria_originale"": ""non_pubblica""}"
+joey-covington,membro,,ja,2013-06-04,Palm Springs,67,incidente stradale (secondo la polizia niente alcol né droghe),incidente,,,,verificato,wp-joey-covington,
+sam-andrew,membro,,bbhc,2015-02-12,,73,"complicazioni di un intervento a cuore aperto, dieci settimane dopo un infarto",cuore,,,,verificato,wp-big-brother-and-the-holding-company;wp-sam-andrew,
+signe-toly-anderson,membro,,ja,2016-01-28,"Beaverton, Oregon",74,broncopneumopatia cronica ostruttiva (BPCO),malattia,,,,verificato,wp-signe-toly-anderson,
+paul-kantner,membro,,ja,2016-01-28,San Francisco,74,insufficienza multiorgano e shock settico dopo un infarto,cuore,Stesso giorno di Signe Anderson.,,,verificato,wp-paul-kantner,
+dan-hicks,membro,,charlatans,2016-02-06,Mill Valley,74,cancro alla gola e al fegato,tumore,,,,verificato,wp-the-charlatans-american-band;wp-dan-hicks-singer,"{""categoria_originale"": ""cancro""}"
+marty-balin,membro,,ja,2018-09-27,"Tampa, Florida",76,causa non resa pubblica,non resa pubblica,,,,verificato,variety-marty-balin-jefferson-airplane-starship-dies-dead-12;wp-marty-balin,"{""categoria_originale"": ""non_pubblica""}"
+mike-wilhelm,membro,,charlatans,2019-05-14,,,causa non resa pubblica nella fonte,non resa pubblica,,,"La fonte dà solo gli anni di nascita e morte (1942–2019): età 76 o 77, non indicata.",da_verificare,wp-the-charlatans-american-band,"{""categoria_originale"": ""non_pubblica""}"
+gary-duncan,membro,,qms,2019-06-29,Woodland,72,"crisi epilettica dopo una caduta (19/6), arresti cardiaci e coma",malattia,,,,verificato,wp-gary-duncan,
 jerry-slick,membro,,greatsociety,2020,,,causa non resa pubblica nella fonte,non resa pubblica,,,Data esatta da raccogliere (articolo del San Francisco Chronicle citato dalla pagina).,da_verificare,wp-the-great-society-band,"{""categoria_originale"": ""non_pubblica""}"
-gary-chicken-hirsh,membro,,cjf,2021-08-17,"Ashland, Oregon",,causa non resa pubblica nella fonte,non resa pubblica,,,,verificato,wp-gary-hirsh,"{""categoria_originale"": ""non_pubblica""}"
-bruce-barthol,membro,,cjf,2023-02-20,Sebastopol,,causa non resa pubblica nella fonte (morto in hospice),non resa pubblica,,,,verificato,wp-bruce-barthol,"{""categoria_originale"": ""non_pubblica""}"
-john-barbata,membro,,ja,2024-05-08,"Ada, Oklahoma",,complicazioni cardiache,cuore,,,,verificato,wp-john-barbata,
-jerry-miller,membro,,mg,2024-07-20,Tacoma,,causa non resa pubblica nella fonte,non resa pubblica,,,,verificato,wp-jerry-miller,"{""categoria_originale"": ""non_pubblica""}"
-phil-lesh,membro,,gd,2024-10-25,,,causa non resa pubblica,non resa pubblica,,,,verificato,wp-phil-lesh,"{""categoria_originale"": ""non_pubblica""}"
-donna-jean-godchaux,membro,,gd,2025-11-02,Nashville (hospice),,cancro,tumore,,,,verificato,wp-donna-jean-godchaux,"{""categoria_originale"": ""cancro""}"
-bob-weir,membro,,gd,2026-01-10,Mill Valley,,"problemi polmonari pregressi, dopo un cancro diagnosticato nel luglio 2025",malattia,,,,verificato,wp-bob-weir,
-country-joe-mcdonald,membro,,cjf,2026-03-07,Berkeley,,complicazioni del morbo di Parkinson,malattia,La pagina Wikipedia della band riporta la data senza causa.,,,verificato,relix-country-joe-mcdonald-woodstock-legend-and-anti-war-mus,
-greg-elmore,membro,,qms,2026-03-29,,,causa non resa pubblica,non resa pubblica,,,,verificato,bestclassicbands-greg-elmore-quicksilver-messenger-service-o,"{""categoria_originale"": ""non_pubblica""}"
+gary-chicken-hirsh,membro,,cjf,2021-08-17,"Ashland, Oregon",81,causa non resa pubblica nella fonte,non resa pubblica,,,,verificato,wp-gary-hirsh,"{""categoria_originale"": ""non_pubblica""}"
+bruce-barthol,membro,,cjf,2023-02-20,Sebastopol,75,causa non resa pubblica nella fonte (morto in hospice),non resa pubblica,,,,verificato,wp-bruce-barthol,"{""categoria_originale"": ""non_pubblica""}"
+john-barbata,membro,,ja,2024-05-08,"Ada, Oklahoma",79,complicazioni cardiache,cuore,,,,verificato,wp-john-barbata,
+jerry-miller,membro,,mg,2024-07-20,Tacoma,81,causa non resa pubblica nella fonte,non resa pubblica,,,,verificato,wp-jerry-miller,"{""categoria_originale"": ""non_pubblica""}"
+phil-lesh,membro,,gd,2024-10-25,,84,causa non resa pubblica,non resa pubblica,,,,verificato,wp-phil-lesh,"{""categoria_originale"": ""non_pubblica""}"
+donna-jean-godchaux,membro,,gd,2025-11-02,Nashville (hospice),78,cancro,tumore,,,,verificato,wp-donna-jean-godchaux,"{""categoria_originale"": ""cancro""}"
+bob-weir,membro,,gd,2026-01-10,Mill Valley,78,"problemi polmonari pregressi, dopo un cancro diagnosticato nel luglio 2025",malattia,,,,verificato,wp-bob-weir,
+country-joe-mcdonald,membro,,cjf,2026-03-07,Berkeley,84,complicazioni del morbo di Parkinson,malattia,La pagina Wikipedia della band riporta la data senza causa.,,,verificato,relix-country-joe-mcdonald-woodstock-legend-and-anti-war-mus;wp-country-joe-mcdonald,
+greg-elmore,membro,,qms,2026-03-29,,79,causa non resa pubblica,non resa pubblica,,,,verificato,bestclassicbands-greg-elmore-quicksilver-messenger-service-o;wp-greg-elmore,"{""categoria_originale"": ""non_pubblica""}"
 charles-sullivan,scena,,,1966-08-02,,,"ucciso a colpi d'arma da fuoco, caso mai risolto",violenza,,,,verificato,wikiwand-the-fillmore,"{""tabella_origine"": ""morti_altri"", ""gruppo_testo"": ""scena""}"
-meredith-hunter,scena,,,1969-12-06,,,accoltellato da un Hells Angel ad Altamont (l'accusato fu assolto per legittima difesa nel 1971),violenza,,,,verificato,wp-altamont-free-concert,"{""tabella_origine"": ""morti_altri"", ""gruppo_testo"": ""scena""}"
-bill-graham,scena,,,1991-10-25,,,incidente in elicottero,incidente,,,,verificato,wp-bill-graham-promoter,"{""tabella_origine"": ""morti_altri"", ""gruppo_testo"": ""scena""}"
+meredith-hunter,scena,,,1969-12-06,,18,accoltellato da un Hells Angel ad Altamont (l'accusato fu assolto per legittima difesa nel 1971),violenza,,,,verificato,wp-altamont-free-concert,"{""tabella_origine"": ""morti_altri"", ""gruppo_testo"": ""scena""}"
+bill-graham,scena,,,1991-10-25,,60,incidente in elicottero,incidente,,,,verificato,wp-bill-graham-promoter,"{""tabella_origine"": ""morti_altri"", ""gruppo_testo"": ""scena""}"
