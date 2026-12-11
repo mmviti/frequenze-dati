@@ -13,6 +13,8 @@ strumenti/                   controllo, pubblicazione, Grist, conversione
 
 ## Dove si modificano i dati
 
+**Per ora nei CSV su GitHub**: si apre il file in `generi/<genere>/`, si preme la matita, si salva come pull request. Il controllo gira da solo; poi `python3 strumenti/pubblica.py` aggiorna `v1/` (o lo chiede a Claude). Grist è pronto ma in pausa: il piano gratuito tiene 5.000 righe per documento e i dati ne hanno più di 9.000. Lo scaricamento notturno è spento.
+
 **In Grist.** Il documento "Frequenze dati" ha una tabella per ogni tabella dello schema, con tutti i generi insieme: si filtra per la colonna `genere`. I campi a valori fissi sono menu a tendina; `stato` si calcola da solo. Ogni notte (o subito, da *Actions → Grist → Run workflow → scarica*) le modifiche arrivano qui come pull request: il controllo è già fatto e `v1/` già aggiornata, basta unire. Se il controllo trova errori la pull request è una bozza con l'elenco: si correggono in Grist e si rilancia.
 
 **Oppure direttamente qui**, con la matita su un CSV di GitHub: il controllo gira sulla pull request. In questo caso lancia `python3 strumenti/pubblica.py` per aggiornare `v1/`, o chiedi a Claude. Attenzione: dopo il primo caricamento Grist è la copia di riferimento, e lo scaricamento successivo riscrive i CSV con quello che c'è in Grist.
