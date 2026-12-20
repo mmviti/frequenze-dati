@@ -15,11 +15,11 @@ e013,1995,premio,"Ai Brit Awards i Blur vincono quattro premi, fra cui miglior a
 e014,1995-06,concerto,A Glastonbury i Pulp sostituiscono all'ultimo gli Stone Roses,pulp,glastonbury,Pilton,,,,verificato,wp-pulp,
 e015,1995-08-12,stampa,Il NME chiama la sfida «British Heavyweight Championship»,,,Londra,,,,verificato,wp-britpop,
 e016,1995-08-14,disco,Country House dei Blur e Roll with It degli Oasis escono lo stesso giorno,,,,,,,verificato,wp-blur-discography;wp-oasis-discography;wp-britpop,
-e017,1995-08-20,classifica,"Classifica: Country House n. 1 con 274.000 copie, Roll with It n. 2 con 216.000",blur,,,,,,verificato,wp-britpop,
+e017,1995-08-20,classifica,"Classifica: Country House n. 1 con 274.000 copie, Roll with It n. 2 con 216.000",blur,,,,,,verificato,wp-britpop,"{""copie"": {""bl-country-house-1995"": 274000, ""oa-roll-with-it-1995"": 216000}}"
 e018,1996,premio,"Ai Brit Awards gli Oasis vincono miglior album, miglior gruppo e miglior video (Wonderwall)",oasis,,Londra,,,,verificato,wp-britpop,
 e019,1996,premio,Ai Brit Awards Jarvis Cocker sale sul palco durante «Earth Song» di Michael Jackson,pulp,,Londra,,,,verificato,wp-pulp,
 e020,1996-04-27,concerto,"Oasis a Maine Road, primi grandi concerti all'aperto (27 e 28 aprile)",oasis,maine-road,Manchester,,,,verificato,wp-oasis,
-e021,1996-08-10,concerto,"Oasis a Knebworth, due sere da circa 125.000 persone (10 e 11 agosto)",oasis,knebworth,Knebworth,,,,verificato,wp-oasis,
+e021,1996-08-10,concerto,"Oasis a Knebworth, due sere da circa 125.000 persone (10 e 11 agosto)",oasis,knebworth,Knebworth,,,,verificato,wp-oasis,"{""persone_a_sera"": 125000, ""sere"": 2}"
 e022,1997-08-21,disco,"Esce Be Here Now, il disco più atteso dell'epoca",oasis,,,,,,verificato,wp-oasis-discography;wp-britpop,
 e023,2002,scioglimento,"I Pulp lasciano la Island; ultimo concerto all'Auto festival di Rotherham, poi la pausa",pulp,rotherham,Rotherham,,,,verificato,wp-pulp,
 e024,2002-06,formazione,Graham Coxon lascia i Blur durante le registrazioni di Think Tank,blur,,Londra,,,,verificato,wp-blur,
