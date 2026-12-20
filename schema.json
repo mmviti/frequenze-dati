@@ -183,6 +183,24 @@
     "fondatori": {"tipo": "testo", "descrizione": "Nomi separati da ';'."},
     "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}, "extra": {}
    }
+  },
+  "canone": {
+   "descrizione": "I dischi e le canzoni fondamentali del genere, per consenso delle liste della critica. Una riga è un posto in una lista (voce × lista); si raccolgono tutte le voci di ogni lista, non solo le prime. FQ.canone del design system somma i punteggi e sceglie i 5 dischi e le 10 canzoni.",
+   "chiave": "id",
+   "campi": {
+    "id": {"tipo": "id", "obbligatorio": true, "descrizione": "<voce>-<lista>: toxicity-kerrang-dischi."},
+    "voce": {"tipo": "id", "obbligatorio": true, "descrizione": "Lo stesso disco o la stessa canzone in liste diverse ha la stessa voce: toxicity, chop-suey."},
+    "tipo": {"tipo": "elenco", "valori": ["disco", "canzone"], "obbligatorio": true},
+    "artista": {"tipo": "testo", "obbligatorio": true},
+    "titolo": {"tipo": "testo", "obbligatorio": true},
+    "anno": {"tipo": "anno", "descrizione": "L'anno che dà la lista; vuoto se non lo dà."},
+    "gruppo": {"tipo": "rif", "tabella": "gruppi", "descrizione": "Se l'artista è nella tabella gruppi del genere."},
+    "uscita": {"tipo": "rif", "tabella": "uscite", "descrizione": "Il disco nella tabella uscite, se c'è."},
+    "lista": {"tipo": "rif", "tabella": "fonti", "obbligatorio": true, "descrizione": "La lista della critica, cioè una riga della tabella fonti."},
+    "posizione": {"tipo": "intero", "obbligatorio": true, "descrizione": "1 = primo posto."},
+    "su": {"tipo": "intero", "obbligatorio": true, "descrizione": "Quante voci ha la lista in tutto."},
+    "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}
+   }
   }
  }
 }
