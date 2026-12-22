@@ -1,0 +1,10 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+neworleans,New Orleans,città,,"New Orleans, Louisiana",,29.97611,-90.07833,da_fonte,wp-new-orleans,,,"496.938 abitanti nel 1990, 484.674 nel 2000, 343.829 nel 2010.",,,verificato,wp-new-orleans;wp-take-as-needed;louder-nola-20,
+oddfellows,Odd Fellows Rest,cimitero,Canal Street e City Park Avenue,"New Orleans, Louisiana",,29.98167,-90.11056,da_fonte,wp-odd-fellows-cemetery,1849,,,,,verificato,wp-odd-fellows-cemetery;wp-odd-fellows,
+metairie,Side One,studio,,Metairie,,29.99778,-90.1775,approssimate,wp-metairie,,,Il punto è il centro di Metairie.,,,verificato,wp-kite-string;hammer-acid-bath-2025;wp-soilent-green,
+kenner,Festival Studios,studio,,Kenner,,30.00972,-90.255,approssimate,wp-kenner,,,Il punto è il centro di Kenner.,,,verificato,wp-in-the-name;wp-odd-fellows;wp-paegan;wp-equilibrium,
+mandeville,Balance Productions,studio,,Mandeville,,30.36917,-90.07806,approssimate,wp-mandeville,,,Il punto è il centro di Mandeville.,,,verificato,wp-confederacy;wp-deleted-symphony,
+houma,Houma,città,,"Houma, Louisiana",,29.5875,-90.71611,da_fonte,wp-houma,,,30.495 abitanti nel 1990.,,,verificato,wp-houma;wp-acid-bath,
+chalmette,Chalmette,abitato,,"Chalmette, Louisiana",,29.94556,-89.96167,da_fonte,wp-chalmette,,,,,,verificato,wp-chalmette;wp-soilent-green,
+violet,Violet,abitato,,"Violet, Louisiana",,29.90111,-89.89694,da_fonte,wp-violet,,,,,,verificato,wp-violet;blabbermouth-rambo;revolver-katrina-2005,
+morgancity,Morgan City,città,,"Morgan City, Louisiana",,29.70083,-91.19722,da_fonte,wp-morgan-city,,,,,,verificato,wp-morgan-city;vice-katrina-2005;musicradar-duet-2026,
