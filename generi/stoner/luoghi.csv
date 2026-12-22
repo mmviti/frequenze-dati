@@ -1,0 +1,10 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+palmdesert,Palm Desert,città,,"Palm Desert, California",,33.72222,-116.37444,da_fonte,wp-palm-desert,,,"11.801 abitanti nel 1980, 23.252 nel 1990, 41.155 nel 2000.",,,verificato,wp-palm-desert,
+laquinta,La Quinta,città,,"La Quinta, California",,33.67528,-116.2975,da_fonte,wp-la-quinta,,,,,,verificato,wp-la-quinta;wp-yawning-man,
+palmsprings,Mario's,ristorante,,Palm Springs,,33.83028,-116.54528,approssimate,wp-palm-springs,,,"Il ristorante dei genitori di Mario Lalli, cantanti d’opera. Il punto è il centro della città.",,,verificato,arthur-lalli,
+nudebowl,Nude Bowl,piscina abbandonata,,Desert Hot Springs,,33.9675,-116.62028,da_fonte,wp-nude-bowl,,,,,,verificato,wp-nude-bowl;cv-weekly-tornay,
+indiohills,Indio Hills,canyon,,"Indio Hills, California",,33.84167,-116.24806,approssimate,wp-indio-hills,,,Il punto è l’abitato: le feste erano nei canyon intorno.,,,verificato,laweekly-desert-boys;cv-weekly-tornay,
+edomhill,Edom Hill,collina,,"Indio Hills, California",,33.87018,-116.42961,da_fonte,wp-edom-hill,,,,,,verificato,joshua-tree-voice,
+rhythmbrews,Rhythm & Brews,club,,Indio,,33.72056,-116.21556,approssimate,wp-indio,,,Il punto è il centro di Indio.,,,verificato,desert-rock-chronicles;wp-fatso-jetson,
+skyvalley,Sky Valley,abitato,,"Sky Valley, California",,33.89111,-116.355,da_fonte,wp-sky-valley,,,,,,verificato,wp-sky-valley,
+rancho,Rancho De La Luna,studio,,Joshua Tree,dal 1993,34.13472,-116.31167,approssimate,wp-joshua-tree,,,Il punto è il centro di Joshua Tree.,,,verificato,wp-rancho,
