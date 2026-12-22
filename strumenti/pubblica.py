@@ -5,6 +5,7 @@ Uso:  python3 strumenti/pubblica.py             controlla e riscrive v1/
 
 v1/indice.json              l'elenco dei generi con i conteggi
 v1/<genere>/tabelle.json    tutte le tabelle del genere, con i tipi dello schema (numeri, liste di fonti, extra come oggetto)
+v1/influenze.json           il grafo delle influenze tra i generi (influenze.py)
 v1/<genere>/storia.json     per le storie già collegate: la forma che usano gli script della pagina (a_json.py)
 
 Una versione pubblicata non cambia forma: un cambio che rompe le pagine va in v2/, e v1/ resta finché serve.
@@ -14,6 +15,7 @@ import csv, json, pathlib, shutil, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from a_json import esporta
 from controlla import controlla
+from influenze import controlla_influenze, pubblicabile
 
 R = pathlib.Path(__file__).resolve().parents[1]
 S = json.loads((R / 'schema.json').read_text())
@@ -64,6 +66,10 @@ def costruisci(dest):
             scrivi(dest / g / 'storia.json', esporta(g))
         indice['generi'].append({'id': g, 'perimetro': dati['genere'].get('perimetro'), 'storia': g in STORIE,
                                  'righe': {t: len(v) for t, v in dati['tabelle'].items() if v}})
+    err, T = controlla_influenze()
+    if err:
+        sys.exit(f'influenze: {len(err)} errori nel controllo, niente pubblicato\n' + '\n'.join(err[:20]))
+    scrivi(dest / 'influenze.json', pubblicabile(T))
     scrivi(dest / 'indice.json', indice)
 
 

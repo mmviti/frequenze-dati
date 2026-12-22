@@ -1,0 +1,56 @@
+da,a,tipo,nota,discordanza,verifica,stato,fonti
+rhythm-and-blues,rock-and-roll,influenza,È la radice più diretta: il rock and roll parte dal rhythm and blues.,,,verificato,wp-rock-and-roll
+country,rock-and-roll,influenza,L’altra metà della miscela: il country degli anni 40 e 50.,,,verificato,wp-rock-and-roll
+rock-and-roll,merseybeat,influenza,I gruppi beat fondono il rock and roll americano e quello britannico.,,,verificato,wp-beat-music
+skiffle,merseybeat,influenza,"Molti gruppi nascono dalla scena skiffle, in declino a fine anni 50.",,,verificato,wp-beat-music
+rhythm-and-blues,merseybeat,influenza,Il ritmo usa il backbeat comune a rock and roll e rhythm and blues.,,,verificato,wp-beat-music
+samba,bossa-nova,influenza,Al centro della bossa nova c’è un ritmo che viene dal samba.,,,verificato,wp-bossa-nova
+jazz,bossa-nova,influenza,"Il jazz moderno ha formato la generazione della bossa nova, che poi ha sedotto i jazzisti.",Quanto pesi è discusso: per Tom Jobim l’influenza è reciproca.,,discordanza,wp-bossa-nova;senado-tom-jobim
+mento,ska-reggae,influenza,Lo ska unisce il mento caraibico al jazz e al rhythm and blues americani.,,,verificato,wp-ska
+jazz,ska-reggae,influenza,"Con il rhythm and blues, è la parte americana della miscela.",,,verificato,wp-ska
+rhythm-and-blues,ska-reggae,influenza,"Il ritmo di Fats Domino, con l’accento sul levare, è un’influenza particolare.",,,verificato,wp-ska
+merseybeat,psichedelia-sf,influenza,"Beatles e Rolling Stones aiutano a far nascere la nuova musica americana, soprattutto a San Francisco.",,,verificato,wp-psychedelic-rock
+folk,psichedelia-sf,influenza,Diversi musicisti folk californiani passano al folk rock e formano il «San Francisco Sound».,,,verificato,wp-psychedelic-rock
+merseybeat,garage-rock,influenza,I Beatles e la British Invasion aprono il periodo più attivo del garage americano.,,,verificato,wp-garage-rock
+blues,heavy-metal,influenza,La base è il blues rock suonato a volume alto.,,,verificato,wp-heavy-metal-music
+psichedelia-sf,heavy-metal,influenza,Il blues rock si combina con il rock psichedelico e l’acid rock.,,,verificato,wp-heavy-metal-music
+heavy-metal,doom-metal,influenza,I Black Sabbath sono considerati i capostipiti del doom.,,,verificato,wp-doom-metal
+rock-and-roll,punk,influenza,"Il punk torna al rock and roll degli anni 50, contro il rock da stadio.",,,verificato,wp-punk-rock
+garage-rock,punk,influenza,I primi gruppi punk imitano gli arrangiamenti minimi del garage anni 60.,,,verificato,wp-punk-rock
+ska-reggae,punk,influenza,Il primo album dei Clash contiene la cover di un successo reggae giamaicano.,,,verificato,wp-punk-rock
+psichedelia-sf,punk,reazione,"Per il critico Robert Christgau, il punk rifiuta l’idealismo hippie della California.",,,verificato,wp-punk-rock;vice-blur
+funk,hip-hop,influenza,I dischi funk e disco sono la fonte principale dei primi DJ.,,,verificato,wp-hip-hop
+ska-reggae,hip-hop,influenza,"Cindy Campbell, sorella di Kool Herc: le feste con i sound system in Giamaica hanno influenzato moltissimo le loro nel Bronx.",Altrove Kool Herc nega un legame diretto e cita la musica americana.,,discordanza,wp-hip-hop;grammy-herc-campbell
+hip-hop,west-coast,influenza,"Schoolly D, di Filadelfia, ispira Ice-T, Eazy-E e gli N.W.A.",,,verificato,wp-gangsta-rap
+funk,west-coast,influenza,Il G-funk campiona i Parliament e i Funkadelic.,,,verificato,wp-gangsta-rap
+punk,hardcore-punk,influenza,"Nasce dentro il punk a fine anni 70, più veloce e più duro.",,,verificato,wp-hardcore-punk
+heavy-metal,thrash,influenza,La doppia cassa e le chitarre complesse arrivano dalla new wave dell’heavy metal britannico.,,,verificato,wp-thrash-metal
+hardcore-punk,thrash,influenza,"Velocità e aggressività: Discharge, GBH e Black Flag tra i riferimenti.",,,verificato,wp-thrash-metal
+hardcore-punk,nyhc,influenza,È la scena di New York dell’hardcore: usa quel nome per staccarsi dal punk.,,,verificato,wp-new-york-hardcore
+punk,nyhc,influenza,Viene dopo la scena punk cresciuta attorno al CBGB dal 1974.,,,verificato,wp-new-york-hardcore
+thrash,nyhc,influenza,A metà anni 80 Cro-Mags e Leeway assorbono il thrash appena nato.,,,verificato,wp-new-york-hardcore
+thrash,death-metal,influenza,Il death metal parte dalla struttura del thrash.,,,verificato,wp-death-metal
+hardcore-punk,grunge,influenza,Il grunge fonde l’hardcore americano e l’heavy metal: «My War» dei Black Flag colpisce Seattle.,,,verificato,wp-grunge
+heavy-metal,grunge,influenza,Per il critico Clinton Heylin i Black Sabbath sono l’influenza pre-punk più diffusa nel Nord-Ovest.,,,verificato,wp-grunge
+thrash,grunge,influenza,Per la studiosa Catherine Strong è l’influenza metal più forte sul grunge.,,,verificato,wp-grunge
+psichedelia-sf,stoner,influenza,Lo stoner combina il doom con il rock psichedelico e l’acid rock.,,,verificato,wp-stoner-rock
+doom-metal,stoner,influenza,«Master of Reality» dei Black Sabbath è spesso citato come primo album del genere.,,,verificato,wp-stoner-rock
+hardcore-punk,stoner,influenza,Josh Homme e John Garcia dei Kyuss citano «My War» dei Black Flag più dell’heavy metal.,,,verificato,wp-stoner-rock
+doom-metal,sludge,influenza,Dal doom arriva la lentezza: Mike Williams degli Eyehategod parla di metal lento alla Black Sabbath.,,,verificato,wp-sludge-metal;rs-eyehategod
+hardcore-punk,sludge,influenza,"L’altra metà della miscela: «Black Flag incontrano Black Sabbath», dice Mike Williams degli Eyehategod.",,,verificato,wp-sludge-metal;rs-eyehategod
+thrash,sludge,reazione,In Louisiana si suona lento perché tutto il resto era veloce e thrash.,,,verificato,wp-sludge-metal
+thrash,black-metal,influenza,La voce lo mette per primo tra le origini del genere.,,,verificato,wp-black-metal
+hardcore-punk,black-metal,influenza,"Tom G. Warrior cita i Discharge, gruppo punk inglese.",,,verificato,wp-black-metal
+death-metal,black-metal,influenza,La voce lo indica tra le origini del genere.,,,verificato,wp-black-metal
+death-metal,goteborg,influenza,È la base su cui si innesta la melodia.,,,verificato,wp-melodic-death-metal
+heavy-metal,goteborg,influenza,I riff devono molto a Iron Maiden e Judas Priest.,,,verificato,wp-melodic-death-metal
+black-metal,goteborg,influenza,Molti gruppi del genere si ispirano al black metal.,,,verificato,wp-melodic-death-metal
+merseybeat,britpop,influenza,Il britpop riprende il pop britannico degli anni 60; gli Oasis si rifanno ai Beatles.,,,verificato,wp-britpop
+punk,britpop,influenza,"Tra i riferimenti c’è il punk degli anni 70, con il glam.",,,verificato,wp-britpop
+madchester,britpop,influenza,È la radice immediata del britpop.,,,verificato,wp-britpop
+grunge,britpop,reazione,"Damon Albarn dei Blur dichiara di voler cacciare il grunge, come il punk aveva fatto con gli hippie.",,,verificato,wp-britpop;vice-blur
+hip-hop,nu-metal,influenza,Le voci sono spesso ritmiche e vengono dall’hip hop.,,,verificato,wp-nu-metal
+grunge,nu-metal,influenza,È tra gli elementi che il nu metal mescola.,,,verificato,wp-nu-metal
+thrash,nu-metal,influenza,"Il nu metal combina elementi di thrash, grunge, rap e funk.",,,verificato,wp-nu-metal
+funk,nu-metal,influenza,Costruisce sul funk metal di gruppi come i Faith No More.,,,verificato,wp-nu-metal
+nyhc,nu-metal,influenza,"I Korn citano tra le influenze i Biohazard, di New York.",,,verificato,wp-new-york-hardcore

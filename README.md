@@ -8,6 +8,7 @@ generi/<genere>/*.csv        una tabella per file, prima riga = nomi dei campi
 generi/<genere>/genere.json  perimetro, data di raccolta, note generali
 generi/<genere>/altre.json   tabelle di un solo genere non ancora nello schema (tour, processi, serie sanitarie…)
 v1/                          i dati pubblicati che le pagine leggono (generati, non si toccano a mano)
+influenze/*.csv              il grafo delle influenze tra i generi: fili, radici, fonti
 strumenti/                   controllo, pubblicazione, Grist, conversione
 ```
 
@@ -27,6 +28,7 @@ Con GitHub Pages su `main`, le pagine leggono:
 | --- | --- |
 | `https://mmviti.github.io/frequenze-dati/v1/indice.json` | i generi, con perimetro e conteggi |
 | `…/v1/<genere>/tabelle.json` | tutte le tabelle del genere con i tipi dello schema (numeri, liste di fonti, `extra` come oggetto), più `genere` e `altre` |
+| `…/v1/influenze.json` | il grafo delle influenze: `radici`, `influenze`, `fonti` (lo legge `FQ.influenze` del design system) |
 | `…/v1/<genere>/storia.json` | per le storie già collegate (oggi `rock-and-roll`): la forma che usano gli script della pagina |
 
 `v1` non cambia forma: un cambio che rompe le pagine va in `v2/`, e `v1/` resta finché tutte le pagine non sono passate.
@@ -51,6 +53,16 @@ Con GitHub Pages su `main`, le pagine leggono:
 Ogni riga ha `fonti` (id della tabella fonti, separati da `;`) e i campi `nota`, `discordanza`, `verifica`, `stato`. Lo stato si calcola: `discordanza` se le fonti non concordano, `da_verificare` se manca o è dedotto qualcosa, altrimenti `verificato`. Una riga senza fonti è ammessa solo se `verifica` dice cosa manca. Quello che vale per un solo genere va in `extra` (JSON); se serve a più generi diventa una colonna.
 
 Le date hanno la precisione della fonte (`1956`, `1956-03`, `1956-03-23`), mai di più. Una data vuota resta vuota: il testo della fonte (`1980/1981`, `circa 2006`) sta in `extra.data_testo`.
+
+## Le influenze tra i generi
+
+Le tabelle in `influenze/` stanno fuori da `generi/` perché ogni riga lega due generi (campi in `schema.json`, sotto `trasversali`).
+
+- `influenze.csv`: una riga per filo, `da` chi influenza `a` chi riceve; `tipo` è `influenza` o `reazione` (il genere nasce contro l'altro); `nota` è la riga che si legge nella pagina, `discordanza` dice se il legame è discusso. Mai senza fonte.
+- `radici.csv`: i generi senza una storia (heavy metal, blues…), con il periodo da mostrare e un anno indicativo per l'asse.
+- `fonti.csv`: come nei generi.
+
+Per un genere nuovo si aggiungono i suoi fili in arrivo e, se servono, le radici che mancano; `controlla.py` e `pubblica.py` fanno il resto.
 
 ## Gli strumenti
 
