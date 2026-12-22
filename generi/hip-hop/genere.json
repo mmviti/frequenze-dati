@@ -1,9 +1,9 @@
 {
  "id": "hip-hop",
  "titolo": "Hip hop a New York",
- "perimetro": "L'hip hop a New York (cinque borough e Long Island), dal party di DJ Kool Herc al 1520 di Sedgwick Avenue (11/8/1973) a Fear of a Black Planet (1990)",
- "raccolti_il": "2026-12-07",
- "nota": "Ogni valore ha la sua fonte. Picchi USA (Billboard 200, R&B, Hot 100) dalle discografie Wikipedia che citano Billboard; billboard.com si apre solo per gli album dei Run-DMC (pagina in cache) e conferma quei picchi. Certificazioni controllate sul database RIAA (riaa.com/gold-platinum, ricerca per nome) per Run-DMC, Beastie Boys, Public Enemy, LL Cool J, Eric B. & Rakim, Boogie Down Productions, Kurtis Blow e Planet Rock. Picchi, date d'ingresso e settimane UK controllati su officialcharts.com per Run-DMC, Beastie Boys, Public Enemy, LL Cool J, Grandmaster Flash (e Melle Mel), Eric B. & Rakim e Rapper's Delight.",
+ "perimetro": "L'hip hop a New York (cinque borough e Long Island), dal party di DJ Kool Herc al 1520 di Sedgwick Avenue (11/8/1973) a Vol. 2... Hard Knock Life di Jay-Z (1998)",
+ "raccolti_il": "2026-12-22",
+ "nota": "Ogni valore ha la sua fonte. Picchi USA (Billboard 200, R&B, Hot 100) dalle discografie Wikipedia che citano Billboard; billboard.com si apre solo per gli album dei Run-DMC (pagina in cache) e conferma quei picchi. Certificazioni controllate sul database RIAA (riaa.com/gold-platinum, ricerca per nome) per Run-DMC, Beastie Boys, Public Enemy, LL Cool J, Eric B. & Rakim, Boogie Down Productions, Kurtis Blow e Planet Rock. Picchi, date d'ingresso e settimane UK controllati su officialcharts.com per Run-DMC, Beastie Boys, Public Enemy, LL Cool J, Grandmaster Flash (e Melle Mel), Eric B. & Rakim e Rapper's Delight. Il periodo 1991–1998 è stato raccolto il 22/12/2026 dalle discografie Wikipedia (picchi e certificazioni), con il database RIAA per The Notorious B.I.G.",
  "fonti_billboard": {
   "rundmc": "https://www.billboard.com/artist/Run-DMC/chart-history/TLP",
   "sugarhill": "https://www.billboard.com/pro/sugarhill-gang-rappers-delight-first-chart-appearance-anniversary/"
@@ -27,5 +27,5 @@
   "kurtis": "https://www.riaa.com/gold-platinum/?se=kurtis+blow",
   "bambaataa": "https://www.riaa.com/gold-platinum/?se=planet+rock"
  },
- "luoghi_nota": "Le pagine lette danno indirizzi e quartieri, non coordinate: lat/lon vanno ricavate dagli indirizzi prima di disegnare la mappa (1520 Sedgwick Avenue e 1218 Jerome Avenue hanno l'indirizzo esatto; gli altri solo il quartiere)."
+ "luoghi_nota": "Coordinate da Wikipedia dove coordinate = da_fonte; le approssimate servono solo per disegnare la mappa."
 }
