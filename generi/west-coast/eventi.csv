@@ -13,7 +13,7 @@ e011,1987-11-06,uscita,La Macola pubblica N.W.A. and the Posse,nwa,,,,,,verifica
 e012,1988,etichetta,Ice-T fonda la Rhyme $yndicate Records,icet,,,,,,verificato,wp-ice-t,
 e013,1988,formazione,Nascono i Cypress Hill a South Gate,cypress,southgate,,,,,verificato,wp-cypress-hill,
 e014,1988-11-22,uscita,"Eazy-Duz-It, esordio solista di Eazy-E",eazy,,,,,,verificato,wp-eazy-duz-it,
-e015,1988-12,tour,Gli N.W.A in tour con Public Enemy e Ice-T (dicembre 1988 – gennaio 1989),nwa,,,,,,verificato,wp-n-w-a,
+e015,1988-12,tour,Gli N.W.A in tour con Public Enemy e Ice-T (dicembre 1988 – gennaio 1989),nwa,,,,,,verificato,wp-n-w-a,"{""scambio"": ""insieme"", ""breve"": ""N.W.A con Public Enemy""}"
 e016,1989,censura,"L'FBI, con una lettera dell'assistente direttore Milt Ahlerich, avverte Ruthless e Priority per Fuck tha Police (data non indicata in Wikipedia)",nwa,,,,,,verificato,wp-n-w-a,
 e017,1989-01,formazione,Arabian Prince lascia gli N.W.A,nwa,,,,,,verificato,wp-n-w-a,
 e018,1989-01-25,uscita,Straight Outta Compton (data RIAA),nwa,,,,,,verificato,wp-straight-outta-compton,
@@ -21,7 +21,7 @@ e019,1989-11-14,incidente,The D.O.C. si addormenta alla guida e si schianta: le 
 e020,1989-12,formazione,Ice Cube lascia gli N.W.A per una disputa sulle royalties,cube,,,,,,verificato,wp-ice-cube,
 e021,1990,formazione,"Snoop, Warren G e Nate Dogg formano i 213 a Long Beach",w213,longbeach,,,,,verificato,wp-nate-dogg,
 e022,1990,formazione,Ice-T fonda i Body Count,icet,,,,,,verificato,wp-ice-t,
-e023,1990-05-16,uscita,"AmeriKKKa's Most Wanted, registrato a New York con la Bomb Squad",cube,,,,,,verificato,wp-amerikkka-s-most-wanted,
+e023,1990-05-16,uscita,"Ice Cube va a New York: AmeriKKKa's Most Wanted nasce ai Greene Street Studios con la Bomb Squad dei Public Enemy, e Chuck D rappa in un brano",cube,,,,,,verificato,wp-amerikkka-s-most-wanted,"{""scambio"": ""est-ovest"", ""breve"": ""AmeriKKKa's Most Wanted""}"
 e024,1991,formazione,Gli N.W.A si sciolgono; Dr. Dre lascia la Ruthless,nwa,,,,,,verificato,wp-n-w-a,
 e025,1991,etichetta,"The D.O.C., Suge Knight, Dr. Dre e Dick Griffey fondano la Death Row Records",,deathrow,,,,,verificato,wp-death-row-records,
 e026,1991-03-03,cronaca,Agenti della LAPD picchiano Rodney King,,,,,,,verificato,wp-1992-los-angeles-riots,
@@ -36,24 +36,24 @@ e034,1993-08,arresto,"Snoop è arrestato per la morte di Philip Woldemariam, dur
 e035,1993-10-19,uscita,Eazy-E risponde a Dre con It's On (Dr. Dre) 187um Killa,eazy,,,,,,verificato,wp-it-s-on-dr-dre-187um-killa,
 e036,1993-11-23,uscita,Doggystyle: 806.858 copie nella prima settimana,snoop,,,,,,verificato,wp-doggystyle,
 e037,1994-06-07,uscita,Regulate...G Funk Era di Warren G,warren,,,,,,verificato,wp-regulate-g-funk-era,
-e038,1994-11-30,sparatoria,2Pac ferito ai Quad Studios di New York,pac,,,,,,verificato,wp-tupac-shakur,
+e038,1994-11-30,sparatoria,2Pac viene ferito con cinque colpi e rapinato ai Quad Studios di New York,pac,,,,,,verificato,wp-tupac-shakur;wp-east-coastwest-coast-hip-hop-rivalry,"{""scambio"": ""scontro"", ""breve"": ""Quad Studios""}"
 e039,1995-02-07,processo,2Pac condannato; a marzo entra nel carcere di Clinton (New York),pac,,,,,,verificato,wp-tupac-shakur,
 e040,1995-03-14,uscita,Me Against the World: n. 1 con 2Pac in carcere,pac,,,,,,verificato,wp-me-against-the-world,
 e041,1995-03-16,malattia,Eazy-E annuncia di avere l'AIDS,eazy,cedars,,,,,verificato,wp-eazy-e,
 e042,1995-03-26,morte,Muore Eazy-E,eazy,cedars,,,,,verificato,wp-eazy-e,
 e043,1995-08-01,uscita,Gangsta's Paradise di Coolio,coolio,,,,,,verificato,wp-gangsta-s-paradise,
-e044,1995-08-03,rivalità,Source Awards a New York: la frase di Suge Knight contro la East Coast,,,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry,
-e045,1995-10-12,etichetta,"2Pac esce di prigione con una cauzione da 1,4 milioni pagata da Suge Knight e passa alla Death Row",pac,,,,,,verificato,wp-tupac-shakur,
+e044,1995-08-03,rivalità,Ai Source Awards di New York Suge Knight attacca Puff Daddy dal palco. Puff Daddy risponde con un invito all’unità,,,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry,"{""scambio"": ""scontro"", ""breve"": ""Source Awards""}"
+e045,1995-10-12,etichetta,"2Pac esce di prigione con una cauzione da 1,4 milioni pagata da Suge Knight e passa alla Death Row",pac,,,,,,verificato,wp-tupac-shakur,"{""scambio"": ""scontro"", ""breve"": ""2Pac alla Death Row""}"
 e046,1995-10-31,uscita,Dogg Food di Tha Dogg Pound,doggpound,,,,,,verificato,wp-dogg-food,
 e047,1996-02-13,uscita,All Eyez on Me,pac,,,,,,verificato,wp-all-eyez-on-me,
 e048,1996-02-20,processo,Snoop assolto per la morte di Woldemariam,snoop,,,,,,verificato,wp-snoop-dogg,
 e049,1996-03-22,etichetta,Dr. Dre lascia la Death Row e fonda la Aftermath,dre,,,,,,verificato,wp-aftermath-entertainment,
-e050,1996-09-07,sparatoria,"2Pac colpito a Las Vegas (Flamingo Road e Koval Lane), dopo l'incontro Tyson–Seldon all'MGM Grand",pac,vegas,,,,,verificato,wp-murder-of-tupac-shakur,
+e050,1996-09-07,sparatoria,"2Pac colpito a Las Vegas (Flamingo Road e Koval Lane), dopo l'incontro Tyson–Seldon all'MGM Grand",pac,vegas,,,,,verificato,wp-murder-of-tupac-shakur,"{""scambio"": ""scontro"", ""breve"": ""Las Vegas""}"
 e051,1996-09-13,morte,Muore 2Pac allo University Medical Center di Las Vegas,pac,vegas,,,,,verificato,wp-tupac-shakur,
 e052,1996-11-05,uscita,"The Don Killuminati, firmato Makaveli",pac,,,,,,verificato,wp-the-don-killuminati-the-7-day-theory,
 e053,1996-11-12,uscita,"Tha Doggfather, senza Dr. Dre",snoop,,,,,,verificato,wp-tha-doggfather,
 e054,1997-02-28,processo,Suge Knight condannato a nove anni per violazione della libertà vigilata; Interscope lascia la Death Row,,,,,,,verificato,wp-death-row-records,
-e055,1997-03-09,morte,The Notorious B.I.G. ucciso a Los Angeles,,petersen,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry,
+e055,1997-03-09,morte,"The Notorious B.I.G., 24 anni, viene ucciso a Los Angeles dopo una festa al Petersen Automotive Museum",,petersen,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry;wp-notorious-big,"{""scambio"": ""scontro"", ""breve"": ""Los Angeles""}"
 e056,1998-03,etichetta,Snoop firma con la No Limit di Master P,snoop,,,,,,verificato,wp-snoop-dogg,
 e057,1998-03-09,etichetta,Eminem firma con la Aftermath,dre,,,,,,verificato,wp-aftermath-entertainment,
 e058,1999-11-16,uscita,2001 di Dr. Dre,dre,,,,,,verificato,wp-2001-dr-dre-album,
@@ -65,3 +65,22 @@ e063,2016,riconoscimento,Gli N.W.A entrano nella Rock and Roll Hall of Fame,nwa,
 e064,2023-09-29,processo,"Arrestato Duane ""Keffe D"" Davis per l'omicidio di 2Pac",pac,,,,,,verificato,wp-murder-of-tupac-shakur,
 e065,2026-08-31,processo,Davis condannato per omicidio di primo grado con arma,pac,,,,,,verificato,cbsnews-tupac-shakur-murder-trial-verdict-duane-davis,
 e066,2026-10-13,processo,Davis condannato a una pena da 40 anni all'ergastolo,pac,,,,,,verificato,fox13news-tupac-shakur-murder-duane-keffe-d-davis-sentencing,
+e067,1986,uscita,Ice-T pubblica 6 in the Mornin' e dice di aver preso il modello da P.S.K. di Schoolly D (1985),icet,,,"Schoolly D è di Philadelphia, non di New York.",,,verificato,wp-gangsta-rap,"{""scambio"": ""est-ovest"", ""breve"": ""6 in the Mornin'""}"
+e068,1988,arrivo,"2Pac, nato a East Harlem nel 1971, arriva a Marin City dopo quattro anni a Baltimora",pac,,,,,,verificato,wp-tupac-shakur,"{""scambio"": ""est-ovest"", ""breve"": ""Da East Harlem alla California""}"
+e069,1991-08-13,uscita,"Il primo album dei Cypress Hill lo produce DJ Muggs, nato nel Queens e arrivato in California a quattordici anni",cypress,,,,,,verificato,wp-dj-muggs;wp-cypress-hill-album,"{""scambio"": ""est-ovest"", ""breve"": ""Cypress Hill""}"
+e070,1991-11-12,rivalità,"Tim Dog, del Bronx, mette Fuck Compton nel suo album Penicillin on Wax",,,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry,"{""scambio"": ""scontro"", ""breve"": ""Fuck Compton""}"
+e071,1992-12-15,rivalità,Dr. Dre risponde a Tim Dog nei brani di The Chronic,dre,,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry,"{""scambio"": ""scontro"", ""breve"": ""Fuck wit Dre Day""}"
+e072,1993,incontro,"In visita a Los Angeles, The Notorious B.I.G. si fa presentare 2Pac: diventano amici e salgono sul palco insieme",pac,,,,,,verificato,wp-tupac-shakur;wp-notorious-big,"{""scambio"": ""insieme"", ""breve"": ""2Pac e Biggie, amici""}"
+e073,1994-09-13,uscita,"Per il suo primo album Biggie guarda ai successi di Snoop Dogg e cerca uno stile simile, con un’impronta dell’Est",,,,,,,verificato,wp-notorious-big;wp-ready-to-die,"{""scambio"": ""ovest-est"", ""breve"": ""Ready to Die""}"
+e074,1995-02,rivalità,"Esce Who Shot Ya?, lato B di Big Poppa: 2Pac la legge come una presa in giro. Biggie dirà di averla scritta prima dell’agguato",,,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry;wp-hit-em-up,"{""scambio"": ""scontro"", ""breve"": ""Who Shot Ya?""}"
+e075,1995-03-14,uscita,"Easy Mo Bee, che ha prodotto gran parte di Ready to Die, firma due brani di Me Against the World di 2Pac",pac,,,,,,verificato,wp-easy-mo-bee;wp-me-against-the-world,"{""scambio"": ""est-ovest"", ""breve"": ""Easy Mo Bee per tutti e due""}"
+e076,1995-04,stampa,"Dal carcere, su Vibe, 2Pac chiama in causa Biggie, Puff Daddy e Andre Harrell per l’agguato. Loro negano",pac,,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry,"{""scambio"": ""scontro"", ""breve"": ""L’intervista a Vibe""}"
+e077,1995-09,cronaca,"Jai «Big Jake» Robles, vicino a Suge Knight, viene ucciso fuori da un locale di Atlanta. Knight accusa Puff Daddy",,,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry,"{""scambio"": ""scontro"", ""breve"": ""Atlanta""}"
+e078,1995-12-16,rivalità,"Tha Dogg Pound girano a New York il video di un brano che campiona Grandmaster Flash: a Red Hook, Brooklyn, qualcuno spara sul loro camper",doggpound,,,Il 16 dicembre è l’inizio delle riprese; le fonti datano gli spari solo a dicembre 1995.,,,verificato,wp-new-york-new-york-dogg-pound;wp-east-coastwest-coast-hip-hop-rivalry,"{""scambio"": ""scontro"", ""breve"": ""New York, New York""}"
+e079,1996,rivalità,"Capone-N-Noreaga, Mobb Deep e Tragedy Khadafi rispondono a Tha Dogg Pound con L.A., L.A.",,,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry,"{""scambio"": ""scontro"", ""breve"": ""L.A., L.A.""}"
+e080,1996,uscita,"Dr. Dre produce un brano di It Was Written di Nas, in cui i due ridono della rivalità",dre,,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry,"{""scambio"": ""ovest-est"", ""breve"": ""Nas Is Coming""}"
+e081,1996-06-04,rivalità,"2Pac attacca Biggie e la Bad Boy in Hit 'Em Up, lato B di How Do U Want It",pac,,,,,,verificato,wp-hit-em-up,"{""scambio"": ""scontro"", ""breve"": ""Hit 'Em Up""}"
+e082,1996-08,rivalità,I Mobb Deep rispondono a Hit 'Em Up,,,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry,"{""scambio"": ""scontro"", ""breve"": ""Drop a Gem on 'Em""}"
+e083,1997-02,televisione,Snoop Dogg e Puff Daddy chiedono insieme una tregua allo Steve Harvey Show,snoop,,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry,"{""scambio"": ""insieme"", ""breve"": ""La tregua in tv""}"
+e084,1997-03-25,uscita,"Esce Life After Death: in Going Back to Cali Easy Mo Bee campiona gli Zapp di Roger Troutman, la voce di California Love",,,,,,,verificato,wp-life-after-death;wp-easy-mo-bee,"{""scambio"": ""ovest-est"", ""breve"": ""Going Back to Cali""}"
+e085,1997-04-03,incontro,Louis Farrakhan riunisce a Chicago rapper delle due coste per chiudere la rivalità,,,,,,,verificato,wp-east-coastwest-coast-hip-hop-rivalry,"{""scambio"": ""insieme"", ""breve"": ""L’incontro di Chicago""}"
