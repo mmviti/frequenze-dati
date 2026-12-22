@@ -1,0 +1,4 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+ritz,The Ritz,sala da ballo,,Manchester,,53.4736,-2.2424,approssimate,,,smiths,"Il primo concerto, 4 ottobre 1982.",,,verificato,wp-smiths-live,
+hacienda,The Haçienda,club,,Manchester,,53.4743,-2.2479,approssimate,,,smiths,4 febbraio 1983.,,,verificato,wp-smiths-live,
+brixton-academy,Brixton Academy,teatro,,Londra,,51.4651,-0.1151,approssimate,,,smiths,"L’ultimo concerto, 12 dicembre 1986.",,,verificato,wp-smiths-live,
