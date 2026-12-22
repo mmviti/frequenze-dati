@@ -1,5 +1,11 @@
 id,nome,ruolo,citta,inizio,fine,serie,nota,discordanza,verifica,stato,fonti,extra
-nirvana,Nirvana,centro,,,,,,,,verificato,wp-nirvana-discography,"{""creato_da"": ""firma di un'uscita o di un evento, senza scheda nella raccolta""}"
-pearl-jam,Pearl Jam,centro,,,,,,,,verificato,wp-pearl-jam-discography,"{""creato_da"": ""firma di un'uscita o di un evento, senza scheda nella raccolta""}"
-soundgarden,Soundgarden,centro,,,,,,,,verificato,wp-soundgarden-discography,"{""creato_da"": ""firma di un'uscita o di un evento, senza scheda nella raccolta""}"
-alice-in-chains,Alice in Chains,centro,,,,,,,,verificato,wp-alice-in-chains-discography,"{""creato_da"": ""firma di un'uscita o di un evento, senza scheda nella raccolta""}"
+melvins,Melvins,antenato,Montesano,1983,,,,,,verificato,wp-melvins,"{""anni_testo"": ""1983""}"
+green-river,Green River,antenato,Seattle,1984,1988,,,,,verificato,wp-green-river,
+soundgarden,Soundgarden,centro,Seattle,1984,1997,3,,,,verificato,wp-soundgarden;wp-soundgarden-discography,"{""nota_anni"": ""di nuovo insieme dal 2010 al 2017""}"
+nirvana,Nirvana,centro,Aberdeen,1987,1994,1,,,,verificato,wp-nirvana;wp-nirvana-discography,
+mudhoney,Mudhoney,contorno,Seattle,1988,,5,,,,verificato,wp-mudhoney,
+mother-love-bone,Mother Love Bone,contorno,Seattle,1987,1990,6,,,,verificato,wp-mother-love-bone,
+alice-in-chains,Alice in Chains,centro,Seattle,1987,,4,,,,verificato,wp-alice-in-chains;wp-alice-in-chains-discography,
+temple-of-the-dog,Temple of the Dog,contorno,Seattle,1990,1991,,,,,verificato,wp-temple-of-the-dog,
+pearl-jam,Pearl Jam,centro,Seattle,1990,,2,,,,verificato,wp-pearl-jam;wp-pearl-jam-discography,
+mad-season,Mad Season,contorno,Seattle,1994,1999,,,,,verificato,wp-mad-season,
