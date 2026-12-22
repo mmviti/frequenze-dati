@@ -1,0 +1,32 @@
+id,voce,tipo,artista,titolo,anno,gruppo,uscita,lista,posizione,su,nota,discordanza,verifica,stato,fonti
+british-steel-disco-rs-metal-2017,british-steel-disco,disco,Judas Priest,British Steel,1980,judas-priest,judas-priest-british-steel-1980,rs-metal-2017,3,100,,,,verificato,rs-metal-2017
+the-number-of-the-beast-disco-rs-metal-2017,the-number-of-the-beast-disco,disco,Iron Maiden,The Number of the Beast,1982,iron-maiden,iron-maiden-the-number-of-the-beast-1982,rs-metal-2017,4,100,,,,verificato,rs-metal-2017
+no-remorse-disco-rs-metal-2017,no-remorse-disco,disco,Motörhead,No Remorse,1984,motorhead,motorhead-no-remorse-1984,rs-metal-2017,7,100,,,,verificato,rs-metal-2017
+screaming-for-vengeance-disco-rs-metal-2017,screaming-for-vengeance-disco,disco,Judas Priest,Screaming for Vengeance,1982,judas-priest,judas-priest-screaming-for-vengeance-1982,rs-metal-2017,12,100,,,,verificato,rs-metal-2017
+iron-maiden-disco-rs-metal-2017,iron-maiden-disco,disco,Iron Maiden,Iron Maiden,1980,iron-maiden,iron-maiden-iron-maiden-1980,rs-metal-2017,13,100,,,,verificato,rs-metal-2017
+powerslave-disco-rs-metal-2017,powerslave-disco,disco,Iron Maiden,Powerslave,1984,iron-maiden,iron-maiden-powerslave-1984,rs-metal-2017,38,100,,,,verificato,rs-metal-2017
+lightning-to-the-nations-disco-rs-metal-2017,lightning-to-the-nations-disco,disco,Diamond Head,Lightning to the Nations,1980,diamond-head,diamond-head-lightning-to-the-nations-1980,rs-metal-2017,42,100,,,,verificato,rs-metal-2017
+stained-class-disco-rs-metal-2017,stained-class-disco,disco,Judas Priest,Stained Class,1978,judas-priest,judas-priest-stained-class-1978,rs-metal-2017,43,100,,,,verificato,rs-metal-2017
+pyromania-disco-rs-metal-2017,pyromania-disco,disco,Def Leppard,Pyromania,1983,def-leppard,def-leppard-pyromania-1983,rs-metal-2017,52,100,,,,verificato,rs-metal-2017
+welcome-to-hell-disco-rs-metal-2017,welcome-to-hell-disco,disco,Venom,Welcome to Hell,1981,venom,venom-welcome-to-hell-1981,rs-metal-2017,74,100,,,,verificato,rs-metal-2017
+the-number-of-the-beast-wikimetal-2015,the-number-of-the-beast,canzone,Iron Maiden,The Number of the Beast,1982,iron-maiden,,wikimetal-2015,1,11,,,,verificato,wikimetal-2015
+breaking-the-law-wikimetal-2015,breaking-the-law,canzone,Judas Priest,Breaking the Law,1980,judas-priest,,wikimetal-2015,2,11,,,,verificato,wikimetal-2015
+power-and-the-glory-wikimetal-2015,power-and-the-glory,canzone,Saxon,Power and the Glory,1983,saxon,,wikimetal-2015,3,11,,,,verificato,wikimetal-2015
+am-i-evil-wikimetal-2015,am-i-evil,canzone,Diamond Head,Am I Evil?,1980,diamond-head,,wikimetal-2015,4,11,,,,verificato,wikimetal-2015
+another-hit-and-run-wikimetal-2015,another-hit-and-run,canzone,Def Leppard,Another Hit and Run,1981,def-leppard,,wikimetal-2015,5,11,,,,verificato,wikimetal-2015
+riding-with-the-angels-wikimetal-2015,riding-with-the-angels,canzone,Samson,Riding with the Angels,1981,samson,,wikimetal-2015,6,11,,,,verificato,wikimetal-2015
+night-of-the-demon-wikimetal-2015,night-of-the-demon,canzone,Demon,Night of the Demon,1981,,,wikimetal-2015,7,11,,,,verificato,wikimetal-2015
+wiped-out-wikimetal-2015,wiped-out,canzone,Raven,Wiped Out,1983,raven,,wikimetal-2015,8,11,,,,verificato,wikimetal-2015
+angel-witch-wikimetal-2015,angel-witch,canzone,Angel Witch,Angel Witch,1980,angel-witch,,wikimetal-2015,9,11,,,,verificato,wikimetal-2015
+see-you-in-hell-wikimetal-2015,see-you-in-hell,canzone,Grim Reaper,See You in Hell,1984,,,wikimetal-2015,10,11,,,,verificato,wikimetal-2015
+love-on-smack-wikimetal-2015,love-on-smack,canzone,Witchfinder General,Love on Smack,1983,,,wikimetal-2015,11,11,,,,verificato,wikimetal-2015
+hallowed-be-thy-name-ilhmr-2024,hallowed-be-thy-name,canzone,Iron Maiden,Hallowed Be Thy Name,1982,iron-maiden,,ilhmr-2024,1,10,,,,verificato,ilhmr-2024
+breaking-the-law-ilhmr-2024,breaking-the-law,canzone,Judas Priest,Breaking the Law,1980,judas-priest,,ilhmr-2024,2,10,,,,verificato,ilhmr-2024
+denim-and-leather-ilhmr-2024,denim-and-leather,canzone,Saxon,Denim and Leather,1981,saxon,,ilhmr-2024,3,10,,,,verificato,ilhmr-2024
+ace-of-spades-ilhmr-2024,ace-of-spades,canzone,Motörhead,Ace of Spades,1980,motorhead,,ilhmr-2024,4,10,,,,verificato,ilhmr-2024
+am-i-evil-ilhmr-2024,am-i-evil,canzone,Diamond Head,Am I Evil?,1980,diamond-head,,ilhmr-2024,5,10,,,,verificato,ilhmr-2024
+wasted-ilhmr-2024,wasted,canzone,Def Leppard,Wasted,1980,def-leppard,,ilhmr-2024,6,10,,,,verificato,ilhmr-2024
+spellbound-ilhmr-2024,spellbound,canzone,Tygers of Pan Tang,Spellbound,1981,tygers-of-pan-tang,,ilhmr-2024,7,10,,,,verificato,ilhmr-2024
+rock-until-you-drop-ilhmr-2024,rock-until-you-drop,canzone,Raven,Rock Until You Drop,1981,raven,,ilhmr-2024,8,10,,,,verificato,ilhmr-2024
+black-metal-ilhmr-2024,black-metal,canzone,Venom,Black Metal,1982,venom,,ilhmr-2024,9,10,,,,verificato,ilhmr-2024
+angel-witch-ilhmr-2024,angel-witch,canzone,Angel Witch,Angel Witch,1980,angel-witch,,ilhmr-2024,10,10,,,,verificato,ilhmr-2024
