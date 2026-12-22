@@ -1,0 +1,37 @@
+id,data,tipo,testo,gruppo,luogo,citta,nota,discordanza,verifica,stato,fonti,extra
+e001,1983,formazione,"A Montesano, nello stato di Washington, si formano i Melvins",melvins,,,,,,verificato,wp-melvins,
+e002,1984-03,uscita,I Black Flag pubblicano My War: il lato B rallenta fino quasi a fermarsi,black-flag,,,,,,verificato,wp-my-war;wp-sludge,
+e003,1986-01,formazione,"Nascono a New Orleans gli Exhorder, thrash",exhorder,,,,,,verificato,wp-exhorder,
+e004,1987,uscita,I Melvins pubblicano Gluey Porch Treatments,melvins,,,,,,verificato,wp-melvins,
+e005,1988,formazione,"Kirk Windstein entra negli Shell Shock, gruppo hardcore in cui suona già Jimmy Bower",shell-shock,,,,,,verificato,wp-crowbar;wp-jimmy-bower,
+e006,1988-04-20,formazione,Jimmy Bower e Joey LaCaze fondano gli Eyehategod,eyehategod,neworleans,,,,,verificato,wp-eyehategod,
+e007,1988,formazione,"Si formano i Soilent Green, fra Metairie e Chalmette",soilent-green,chalmette,,,,,verificato,wp-soilent-green,
+e008,1988-11,scioglimento,Gli Shell Shock finiscono dopo il suicidio del chitarrista Mike Hatch,shell-shock,,,,,,verificato,wp-crowbar;wp-jimmy-bower,
+e009,1989,uscita,"Primo demo degli Eyehategod, Garden Dwarf Woman Driver",eyehategod,,,,,,verificato,wp-eyehategod,
+e010,1989,etichetta,Gli Eyehategod firmano per la Century Media,eyehategod,,,,1989 per NPR; per Wikipedia il primo album esce nel 1990 per Intellectual Convulsion e Century Media lo ripubblica nel 1992.,,discordanza,npr-williams-2014,
+e011,1990,uscita,"Esce in Francia In the Name of Suffering, in meno di 2.000 copie; poi l’etichetta chiude",eyehategod,,,,,,verificato,wp-in-the-name,
+e012,1990,uscita,"Demo dei The Slugs, il gruppo di Kirk Windstein che diventerà Crowbar",crowbar,,,,,,verificato,wp-crowbar,
+e013,1991,formazione,"I The Slugs diventano Crowbar, a metà anno: esiste già un altro gruppo con quel nome",crowbar,,,,,,verificato,wp-crowbar,
+e014,1991,formazione,"Primo giorno dei Down, in un garage: tre canzoni, poi un demo su cassetta",down,neworleans,,,,,verificato,louder-nola-20;wp-down,
+e015,1991,formazione,"Dai Dark Karnival e dai Golgotha nascono gli Acid Bath, a Houma",acid-bath,houma,,,,,verificato,wp-acid-bath;hammer-acid-bath-2025,
+e016,1994-08,studio,Un temporale allaga gli Ultrasonic Studios mentre i Down registrano Bury Me in Smoke,down,neworleans,,,,,verificato,louder-nola-20,
+e017,1997-01-23,lutto,Un guidatore ubriaco uccide Audie Pitre e i suoi genitori,acid-bath,,,,,,verificato,wp-acid-bath;hammer-acid-bath-2025,
+e018,1997-04-25,concerto,"Ultimo concerto degli Acid Bath, con i Crowbar, a Shreveport: meno di 500 persone in una sala da oltre 3.000",acid-bath,,,,,,verificato,hammer-acid-bath-2025;wp-acid-bath,"{""posti"": 3000, ""pubblico"": 500, ""breve"": ""Shreveport Municipal Auditorium"", ""quando"": ""25 aprile 1997, ultimo concerto"", ""pubblico_testo"": ""meno di 500 persone"", ""posti_testo"": ""oltre 3.000 posti""}"
+e019,1997,formazione,Sammy Duet degli Acid Bath fonda i Goatwhore,goatwhore,,,,,,verificato,wp-goatwhore,
+e020,2004-04-26,lutto,"Scott Williams, ex bassista dei Soilent Green, viene ucciso",soilent-green,,,,,,verificato,blabbermouth-scott-williams;wp-soilent-green,
+e021,2005-08-29,uragano,L’uragano Katrina arriva a New Orleans. Si allaga circa l’80% della città,,neworleans,,,,,verificato,wp-new-orleans;revolver-katrina-2005,"{""breve"": ""Katrina arriva a New Orleans"", ""calendario"": true}"
+e022,2005-09-06,arresto,Il giornale di Morgan City dà notizia dell’arresto di Mike Williams e della compagna,eyehategod,morgancity,,,,,verificato,vice-katrina-2005,"{""breve"": ""il giornale di Morgan City scrive dell’arresto di Williams"", ""calendario"": true}"
+e023,2005-10-01,lutto,"Glenn Rambo, primo cantante dei Soilent Green, e la madre vengono trovati morti in casa, a Violet",soilent-green,violet,,,,,verificato,blabbermouth-rambo;revolver-katrina-2005,"{""breve"": ""Glenn Rambo e la madre vengono trovati in casa, a Violet"", ""calendario"": true}"
+e024,2005-12-02,arresto,Mike Williams esce dal carcere dopo 91 giorni; la cauzione la paga Phil Anselmo,eyehategod,morgancity,,"Il primo giorno di carcere, 2 settembre, è ricavato contando 91 giorni all’indietro.",,,verificato,wp-eyehategod;austin-chronicle-2007,"{""breve"": ""Williams esce dal carcere"", ""calendario"": true, ""giorni_carcere"": 91}"
+e025,2006,concerto,"Gli Eyehategod tornano sul palco per il Mardi Gras, la prima volta dopo l’uragano",eyehategod,neworleans,,,,,verificato,wp-eyehategod,
+e026,2007-09-25,uscita,"Down, Over the Under: diversi brani parlano di Katrina",down,,,,,,verificato,wp-over-the-under,
+e027,2013-08-23,lutto,"Muore Joey LaCaze, batterista degli Eyehategod",eyehategod,,,,,,verificato,wp-eyehategod,
+e028,2016-01-22,concerto,Phil Anselmo fa il saluto nazista e grida «white power» sul palco del Dimebash. Un festival olandese cancella i Down,down,,,"Prima parla di uno scherzo, poi si scusa.",,,verificato,wp-phil-anselmo;wp-down,
+e029,2016-12,salute,Mike Williams riceve un trapianto di fegato,eyehategod,,,,,,verificato,wp-eyehategod;hammer-williams-2021,
+e030,2018,formazione,Brian Patton lascia gli Eyehategod: Jimmy Bower resta l’unico chitarrista,eyehategod,,,,,,verificato,wp-eyehategod;wp-jimmy-bower,
+e031,2019-11,formazione,Kirk Windstein torna nei Down,down,,,,,,verificato,wp-down,
+e032,2024-10-15,formazione,"Gli Acid Bath annunciano la riunione, dopo 27 anni",acid-bath,,,,,,verificato,wp-acid-bath;hammer-acid-bath-2025,
+e033,2025-08,concerto,Gli Acid Bath riempiono due volte il Palladium di Los Angeles,acid-bath,,,,,,verificato,hammer-acid-bath-2025,"{""posti"": 8000, ""pubblico"": 8000, ""breve"": ""Hollywood Palladium"", ""quando"": ""agosto 2025, due sere"", ""pubblico_testo"": ""due serate esaurite"", ""posti_testo"": ""4.000 posti a sera""}"
+e034,2026,concerto,"Eyehategod e Crowbar in tour insieme, fra marzo e aprile",crowbar,,,,,,verificato,wp-crowbar;wp-eyehategod,
+e035,2026,concerto,Gli Acid Bath aprono la tournée europea negli stadi dei System of a Down,acid-bath,,,,,,verificato,musicradar-duet-2026,
+e036,2026-11-20,uscita,"Esce Volume V, il primo album dei Down dal 2007",down,,,,,,verificato,wp-down,

@@ -1,0 +1,15 @@
+{
+ "id": "smiths",
+ "tipo": "focus",
+ "titolo_di_lavoro": "This Charming Man",
+ "perimetro": "The Smiths, Manchester, 1982–1987, e quello che è venuto dopo",
+ "raccolti_il": "2026-12-22",
+ "nota": "Nessuna riga degli Smiths esisteva negli altri generi, quindi qui non c’è \"riusa\": i dati sono tutti nuovi. In uscite.extra.copertina ci sono il soggetto della copertina e, se la fonte lo dà, l’anno dell’immagine.",
+ "scena": {
+  "id": "britrock",
+  "pagina": "britpop/",
+  "titolo": "Cool Britannia",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/britpop/the-smiths/."
+ },
+ "foto": "Le foto stanno in foto/smiths/ (copie ridotte da Wikimedia Commons, solo licenze libere); autore, licenza e pagina di ognuna in altre.json (foto). Vanno sempre mostrate con il credito."
+}
