@@ -34,14 +34,15 @@ def leggi(cart):
 
 
 def riusate(genere):
-    """Le righe di una band prese da un altro genere (campo "riusa" di genere.json), tabella per tabella."""
+    """Le righe di una band prese da un altro genere (campo "riusa" di genere.json), tabella per tabella.
+    "salta": ["canone"] nella voce di riusa lascia fuori quelle tabelle (es. il canone del genere, quando il focus ha il suo)."""
     g = R / 'generi' / genere / 'genere.json'
     out = {}
     for ru in (json.loads(g.read_text()).get('riusa', []) if g.exists() else []):
         Q, b = leggi(R / 'generi' / ru['genere']), ru['gruppo']
         sel = {'gruppi': [r for r in Q.get('gruppi', []) if r['id'] == b]}
         for t in ('membri', 'uscite', 'eventi', 'morti', 'canone'):
-            sel[t] = [r for r in Q.get(t, []) if r.get('gruppo') == b]
+            sel[t] = [] if t in ru.get('salta', []) else [r for r in Q.get(t, []) if r.get('gruppo') == b]
         us = {r['id'] for r in sel['uscite']}
         for t in ('classifiche', 'certificazioni'):
             sel[t] = [r for r in Q.get(t, []) if r['uscita'] in us]

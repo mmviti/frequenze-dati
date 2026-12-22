@@ -1,0 +1,24 @@
+{
+ "id": "korn",
+ "tipo": "focus",
+ "titolo_di_lavoro": "Twisted Transistor",
+ "perimetro": "I Korn, da Bakersfield (1993) a Requiem (2022) e oltre",
+ "raccolti_il": "2026-12-22",
+ "riusa": [
+  {
+   "genere": "nu-metal",
+   "gruppo": "korn",
+   "salta": [
+    "canone"
+   ]
+  }
+ ],
+ "nota": "Qui ci sono solo i dati che il genere nu-metal non ha: gli album dal 2007, gli eventi dopo il 2005 e il canone della band. Le righe dei Korn di nu-metal (gruppo, membri, persone, album 1994–2005, classifiche, certificazioni, eventi) si riprendono da lì con \"riusa\", senza il canone del genere. Fonti: Wikipedia in inglese; tre liste per i dischi e tre per le canzoni.",
+ "foto": "Le foto stanno in foto/korn/ (copie ridotte da Wikimedia Commons, solo licenze libere: pubblico dominio, CC BY, CC BY-SA); autore, licenza e pagina di ognuna in altre.json (foto). Vanno sempre mostrate con il credito.",
+ "scena": {
+  "id": "numetal",
+  "pagina": "nu-metal/",
+  "titolo": "Sette corde",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/nu-metal/korn/."
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "foto": [
+  {
+   "id": "londra-1997",
+   "file": "londra-1997.jpg",
+   "didascalia": "I Korn alla Brixton Academy di Londra, 1997",
+   "data": "1997",
+   "luogo": "Londra, Brixton Academy",
+   "autore": "Pete Still from the United Kingdom",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Korn_London_1997.jpg",
+   "larghezza": 960,
+   "altezza": 628,
+   "consultata": "2026-12-22"
+  },
+  {
+   "id": "milwaukee-2006",
+   "file": "milwaukee-2006.jpg",
+   "didascalia": "David Silveria alla batteria a Milwaukee, marzo 2006",
+   "data": "2006-03-31",
+   "luogo": "Milwaukee",
+   "autore": "Chad Davis",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Korn_03362006_Milwaukee.jpg",
+   "larghezza": 1280,
+   "altezza": 960,
+   "consultata": "2026-12-22"
+  },
+  {
+   "id": "pinkpop-2007",
+   "file": "pinkpop-2007.jpg",
+   "didascalia": "I Korn al Pinkpop, maggio 2007",
+   "data": "2007-05-28",
+   "luogo": "Landgraaf, Pinkpop",
+   "autore": "Hoebele",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pinkpop_2007_-_KoRn_2.jpg",
+   "larghezza": 1280,
+   "altezza": 960,
+   "consultata": "2026-12-22"
+  },
+  {
+   "id": "metaltown-2011",
+   "file": "metaltown-2011.jpg",
+   "didascalia": "I Korn al Metaltown di Göteborg, giugno 2011",
+   "data": "2011-06-18",
+   "luogo": "Göteborg, Metaltown",
+   "autore": "Dark Apostrophe",
+   "licenza": "CC BY 3.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Korn-Live-Metaltown_2011.jpg",
+   "larghezza": 1280,
+   "altezza": 960,
+   "consultata": "2026-12-22"
+  },
+  {
+   "id": "montreal-2013",
+   "file": "montreal-2013.jpg",
+   "didascalia": "I Korn in concerto, febbraio 2013",
+   "data": "2013-02-19",
+   "luogo": "",
+   "autore": "Sébastien Paquet",
+   "licenza": "CC BY-SA 3.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Korn%2C_2013.jpg",
+   "larghezza": 1280,
+   "altezza": 988,
+   "consultata": "2026-12-22"
+  }
+ ]
+}
