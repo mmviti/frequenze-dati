@@ -1,0 +1,34 @@
+id,data,tipo,testo,gruppo,luogo,citta,nota,discordanza,verifica,stato,fonti,extra
+sm-e01,1978-08-31,formazione,"Morrissey, 19 anni, e Marr, 14, si incontrano a un concerto di Patti Smith all’Apollo di Manchester",smiths,,,,,,verificato,wp-smiths,
+sm-e02,1982-05,formazione,"Marr bussa a casa di Morrissey, a Stretford, e gli propone di fare un gruppo",smiths,,,,,,verificato,wp-smiths,
+sm-e03,1982-08,fatto,"Il primo demo, in una notte ai Decibel Studios, con Dale Hibbert al basso",smiths,,,,,,verificato,wp-smiths,
+sm-e04,1982-10-04,concerto,"Primo concerto, al Ritz di Manchester, prima dei Blue Rondo à la Turk",smiths,ritz,,,,,verificato,wp-smiths-live;wp-smiths,
+sm-e05,1982-12,fatto,Secondo demo ai Drone Studios: la EMI li rifiuta,smiths,,,,,,verificato,wp-smiths,
+sm-e06,1983-02-04,concerto,Suonano all’Haçienda,smiths,hacienda,,,,,verificato,wp-smiths-live,
+sm-e07,1983-05-13,disco,"Esce Hand in Glove, il primo singolo, per la Rough Trade",smiths,,,,,,verificato,wp-s-hand-in-glove,
+sm-e08,1983-08,fatto,John Porter giudica le registrazioni del primo album «scordate e fuori tempo»: si rifà tutto,smiths,,,,,,verificato,wp-lp-smiths,
+sm-e09,1984-04,fatto,"Sandie Shaw, cantante degli anni Sessanta, incide Hand in Glove: n. 27",smiths,,,,,,verificato,wp-s-hand-in-glove,
+sm-e10,1985-02,fatto,Meat Is Murder toglie il n. 1 a Born in the U.S.A. di Bruce Springsteen,smiths,,,,,,verificato,wp-lp-meat,
+sm-e11,1986,formazione,Andy Rourke viene licenziato per l’eroina; torna dopo circa due settimane,smiths,,,,,,verificato,wp-smiths;wp-rourke,
+sm-e12,1986,formazione,Craig Gannon entra come secondo chitarrista: per qualche mese sono in cinque,smiths,,,,,,verificato,wp-smiths;wp-gannon,
+sm-e13,1986-10,formazione,"Finito il tour britannico, Gannon è fuori",smiths,,,,,,verificato,wp-smiths;wp-gannon,
+sm-e14,1986-12-12,concerto,"Ultimo concerto, alla Brixton Academy di Londra, contro l’apartheid",smiths,brixton-academy,,,,,verificato,wp-smiths-live;wp-smiths,
+sm-e15,1987-07,formazione,Marr lascia dopo l’articolo del NME «Smiths to Split»,smiths,,,,,,verificato,wp-smiths,
+sm-e16,1987-09-28,disco,"Esce Strangeways, Here We Come: il gruppo non c’è già più",smiths,,,,,,verificato,wp-lp-strangeways,
+sm-e17,1989-03,processo,Joyce e Rourke fanno causa a Morrissey e Marr; Rourke si accorda per 83.000 sterline e il 10% dei diritti,smiths,,,,,,verificato,wp-smiths,
+sm-e18,1996-12,processo,L’Alta Corte dà ragione a Joyce: circa un milione di sterline di arretrati e il 25% dei diritti,smiths,,,,,,verificato,wp-smiths;wp-joyce,
+sm-e19,1998-11-06,processo,Respinto l’appello di Morrissey,smiths,,,,,,verificato,wp-joyce;wp-smiths,
+sm-e20,2006-03,fatto,Morrissey dice di aver rifiutato 5 milioni di dollari per una reunion al Coachella,smiths,,,,,,verificato,wp-smiths,
+sm-e21,2013,fatto,Per il NME The Queen Is Dead è il miglior album di sempre,smiths,,,,,,verificato,wp-lp-queen,
+sm-e22,2023-05-19,morte,"Andy Rourke muore a New York, a 59 anni",smiths,,,,,,verificato,wp-rourke,
+sm-e23,2024-08,fatto,Morrissey racconta di un’offerta per una reunion nel 2025; Marr dirà di averla rifiutata,smiths,,,,,,verificato,wp-smiths,
+sm-s01,1988,solista,"Esce Viva Hate, il primo album solista di Morrissey: n. 1",smiths,,,,,,verificato,wp-morrissey,"{""persona"": ""morrissey""}"
+sm-s02,1994-03,solista,Vauxhall and I di Morrissey: n. 1,smiths,,,,,,verificato,wp-morrissey,"{""persona"": ""morrissey""}"
+sm-s03,2006-04,solista,Ringleader of the Tormentors di Morrissey: n. 1,smiths,,,,,,verificato,wp-morrissey,"{""persona"": ""morrissey""}"
+sm-s04,1988,solista,Marr entra nei The The,smiths,,,,,,verificato,wp-marr,"{""persona"": ""johnny-marr""}"
+sm-s05,2006,solista,Marr è nei Modest Mouse,smiths,,,,,,verificato,wp-marr,"{""persona"": ""johnny-marr""}"
+sm-s06,2013,solista,"Esce The Messenger, il primo album da solista di Marr: n. 10",smiths,,,,,,verificato,wp-marr,"{""persona"": ""johnny-marr""}"
+sm-s07,2026,solista,Esce The Age of Everything di Marr: n. 5,smiths,,,,,,verificato,wp-marr,"{""persona"": ""johnny-marr""}"
+sm-s08,2007,solista,Rourke forma i Freebass,smiths,,,,,,verificato,wp-rourke,"{""persona"": ""andy-rourke""}"
+sm-s09,2016,solista,"Esce Science Agrees dei D.A.R.K., con Rourke e Dolores O’Riordan",smiths,,,,,,verificato,wp-rourke,"{""persona"": ""andy-rourke""}"
+sm-s10,2007-10,solista,Joyce in tour nel Regno Unito con Vinny Peculiar,smiths,,,,,,verificato,wp-joyce,"{""persona"": ""mike-joyce""}"
