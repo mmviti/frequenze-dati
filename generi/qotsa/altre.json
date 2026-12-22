@@ -1,0 +1,60 @@
+{
+ "foto": [
+  {
+   "id": "v-festival-2003",
+   "file": "v-festival-2003.jpg",
+   "didascalia": "Nick Oliveri al V Festival, agosto 2003",
+   "data": "2003-08",
+   "luogo": "V Festival, Inghilterra",
+   "autore": "Clare Wilkinson",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Nick_Oliveri_V_Festival_2003.jpg",
+   "larghezza": 960,
+   "altezza": 1149,
+   "consultata": "2026-12-22"
+  },
+  {
+   "id": "cal-jam-2017",
+   "file": "cal-jam-2017.jpg",
+   "didascalia": "Josh Homme al Cal Jam di San Bernardino, ottobre 2017",
+   "data": "2017-10-07",
+   "luogo": "San Bernardino, Cal Jam",
+   "autore": "Raph_PH",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:CalJam17_071017-60_%2837612524042%29.jpg",
+   "larghezza": 960,
+   "altezza": 541,
+   "consultata": "2026-12-22"
+  },
+  {
+   "id": "saint-paul-2017",
+   "file": "saint-paul-2017.jpg",
+   "didascalia": "Josh Homme a Saint Paul, dicembre 2017",
+   "data": "2017-12-03",
+   "luogo": "Saint Paul, Minnesota",
+   "autore": "Mike.sprandel",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:QOTSA-StPaul-12-03-2017.jpg",
+   "larghezza": 960,
+   "altezza": 640,
+   "consultata": "2026-12-22"
+  },
+  {
+   "id": "hellfest-2024",
+   "file": "hellfest-2024.jpg",
+   "didascalia": "Josh Homme all’Hellfest, giugno 2024",
+   "data": "2024-06-30",
+   "luogo": "Clisson, Hellfest",
+   "autore": "Selbymay",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:HF2024QueensoftheStoneAge_1.jpg",
+   "larghezza": 960,
+   "altezza": 1440,
+   "consultata": "2026-12-22"
+  }
+ ]
+}
