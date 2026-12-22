@@ -1,0 +1,8 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+jericho-tavern,Jericho Tavern,locale,,Oxford,,51.7601,-1.2665,approssimate,,,radiohead,Il primo concerto degli On a Friday (1987).,,,verificato,wp-radiohead,
+downsview-park,Downsview Park,festival,,Toronto,,43.7425,-79.4783,approssimate,,,radiohead,Il palco provvisorio crollato il 16 giugno 2012.,,,verificato,wp-radiohead,
+movistar-arena,Movistar Arena,arena,,Madrid,,40.4237,-3.6717,approssimate,,,radiohead,"Tour 2025: 4, 5, 7, 8 novembre.",,,verificato,radiox-tour-2025,
+unipol-arena,Unipol Arena,arena,,Casalecchio di Reno,,44.4936,11.2771,approssimate,,,radiohead,"Tour 2025: 14, 15, 17, 18 novembre.",,,verificato,radiox-tour-2025,
+o2-arena,The O2,arena,,Londra,,51.503,0.0032,approssimate,,,radiohead,"Tour 2025: 21, 22, 24, 25 novembre.",,,verificato,radiox-tour-2025,
+royal-arena,Royal Arena,arena,,Copenaghen,,55.6256,12.5747,approssimate,,,radiohead,"Tour 2025: 1, 2, 4, 5 dicembre.",,,verificato,radiox-tour-2025,
+uber-arena,Uber Arena,arena,,Berlino,,52.5053,13.4432,approssimate,,,radiohead,"Tour 2025: 8, 9, 11, 12 dicembre.",,,verificato,radiox-tour-2025,
