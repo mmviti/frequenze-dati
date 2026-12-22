@@ -1,0 +1,114 @@
+gruppo,persona,da,a,ruolo,nota,discordanza,verifica,stato,fonti,extra
+kyuss,john-garcia,1987,1995,voce,,,,verificato,wp-kyuss,
+kyuss,josh-homme,1987,1995,chitarra,,,,verificato,wp-kyuss,
+kyuss,brant-bjork,1987,1994,batteria,,,,verificato,wp-kyuss,
+kyuss,chris-cockrell,1987,1991,basso,,,,verificato,wp-kyuss,
+kyuss,nick-oliveri,1987,1988,chitarra,,,,verificato,wp-kyuss,
+kyuss,nick-oliveri,1991,1992,basso,,,,verificato,wp-kyuss,
+kyuss,scott-reeder,1992,1995,basso,,,,verificato,wp-kyuss,
+kyuss,alfredo-hernandez,1994,1995,batteria,,,,verificato,wp-kyuss,
+qotsa,josh-homme,1996,,"voce, chitarra",,,,verificato,wp-qotsa,
+qotsa,alfredo-hernandez,1998,,batteria,,,,verificato,wp-qotsa,
+qotsa,nick-oliveri,1998,2004,"basso, voce",,,,verificato,wp-qotsa,
+qotsa,dave-catching,1998,,"chitarra, tastiere",,,,verificato,wp-qotsa,
+qotsa,mark-lanegan,2001,2005,voce,,,,verificato,wp-qotsa,
+qotsa,dave-grohl,2002,,batteria,,,,verificato,wp-qotsa,
+qotsa,joey-castillo,2004,2011,batteria,,,,verificato,wp-qotsa,
+qotsa,troy-van-leeuwen,,,chitarra,,,Anno di ingresso non dato dalle fonti lette.,da_verificare,wp-qotsa,
+qotsa,michael-shuman,,,basso,,,Anno di ingresso non dato dalle fonti lette.,da_verificare,wp-qotsa,
+qotsa,dean-fertita,,,"tastiere, chitarra",,,Anno di ingresso non dato dalle fonti lette.,da_verificare,wp-qotsa,
+qotsa,jon-theodore,2013,,batteria,,,,verificato,wp-qotsa,
+yawning,gary-arce,1986,,chitarra,,,,verificato,wp-yawning-man,
+yawning,mario-lalli,1986,,"basso, voce",,,,verificato,wp-yawning-man,
+yawning,alfredo-hernandez,1986,2011,batteria,,,,verificato,wp-yawning-man,
+yawning,larry-lalli,1986,,"chitarra, basso",,,,verificato,wp-yawning-man,
+yawning,billy-cordell,2005,2012,basso,,,,verificato,wp-yawning-man,
+yawning,bill-stinson,2011,,batteria,,,,verificato,wp-yawning-man,
+across,mario-lalli,1985,,"chitarra, voce",,,,verificato,desert-rock-chronicles,
+across,scott-reeder,1985,,basso,,,,verificato,desert-rock-chronicles,
+across,alfredo-hernandez,1985,,batteria,,,,verificato,desert-rock-chronicles,
+across,mark-anderson,1985,,chitarra,,,,verificato,desert-rock-chronicles,
+fatso,mario-lalli,1994,,"voce, chitarra",,,,verificato,wp-fatso-jetson,
+fatso,larry-lalli,1994,,basso,,,,verificato,wp-fatso-jetson,
+fatso,tony-tornay,1994,,batteria,,,,verificato,wp-fatso-jetson,
+fatso,brant-bjork,1997,1998,chitarra,,,,verificato,wp-fatso-jetson,
+fatso,gary-arce,1998,2000,chitarra,,,,verificato,wp-fatso-jetson,
+sortof,alfredo-hernandez,,,batteria,,,Anno di ingresso non dato dalle fonti lette.,da_verificare,arthur-lalli,
+sortof,larry-lalli,,,basso,,,Anno di ingresso non dato dalle fonti lette.,da_verificare,arthur-lalli,
+sortof,gary-arce,,,chitarra,,,Anno di ingresso non dato dalle fonti lette.,da_verificare,arthur-lalli,
+fumanchu,scott-hill,1990,,"voce, chitarra",,,,verificato,wp-fu-manchu,
+fumanchu,ruben-romano,1990,1996,batteria,,,,verificato,wp-fu-manchu,
+fumanchu,eddie-glass,1993,1996,chitarra,,,,verificato,wp-fu-manchu,
+fumanchu,brad-davis,1995,,basso,,,,verificato,wp-fu-manchu,
+fumanchu,bob-balch,1996,,chitarra,,,,verificato,wp-fu-manchu,
+fumanchu,brant-bjork,1996,2001,batteria,,"Ingresso nel 1996 per la voce dei Fu Manchu, nel 1997 per la sua.",,discordanza,wp-fu-manchu,
+sloburn,john-garcia,1996,1997,voce,,,,verificato,wp-slo-burn,
+sloburn,chris-hale,1996,1997,chitarra,,,,verificato,wp-slo-burn,
+sloburn,damon-garrison,1996,1997,basso,,,,verificato,wp-slo-burn,
+sloburn,brady-houghton,1996,1997,batteria,,,,verificato,wp-slo-burn,
+unida,john-garcia,1998,2014,voce,,,,verificato,wp-unida,
+unida,arthur-seay,1998,,chitarra,,,,verificato,wp-unida,
+unida,miguel-cancino,1998,,batteria,,,,verificato,wp-unida,
+unida,dave-dinsmore,1998,2000,basso,,,,verificato,wp-unida,
+unida,scott-reeder,1999,2003,basso,,,,verificato,wp-unida,
+hermano,john-garcia,1998,,voce,,,,verificato,wp-hermano,
+hermano,dandy-brown,1998,,basso,,,,verificato,wp-hermano,
+hermano,david-angstrom,1998,,chitarra,,,,verificato,wp-hermano,
+mondo,nick-oliveri,1997,,"voce, basso",,,,verificato,wp-mondo-generator,
+mondo,brant-bjork,1997,2004,batteria,,,,verificato,wp-brant-bjork,
+eodm,jesse-hughes,1998,,"voce, chitarra",,,,verificato,wp-eodm,
+eodm,josh-homme,1998,,batteria,,,,verificato,wp-eodm,
+vistachino,john-garcia,2010,2014,voce,,,,verificato,wp-vista-chino,
+vistachino,brant-bjork,2010,2014,batteria,,,,verificato,wp-vista-chino,
+vistachino,nick-oliveri,2010,2012,basso,,,,verificato,wp-vista-chino,
+vistachino,bruno-fevery,2010,2014,chitarra,,,,verificato,wp-vista-chino,
+desert-sessions,josh-homme,1997,2018,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [1, 3, 5, 7, 9, 11]}"
+desert-sessions,fred-drake,1997,2001,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [1, 3, 5, 7]}"
+desert-sessions,dave-catching,1997,2018,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [1, 3, 5, 9, 11]}"
+desert-sessions,brant-bjork,1997,1999,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [1, 5]}"
+desert-sessions,alfredo-hernandez,1997,1998,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [1, 3]}"
+desert-sessions,pete-stahl,1997,1998,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [1, 3]}"
+desert-sessions,ben-shepherd,1997,1998,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [1, 3]}"
+desert-sessions,john-mcbain,1997,1998,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [1, 3]}"
+desert-sessions,nick-oliveri,1998,1999,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [3, 5]}"
+desert-sessions,mario-lalli,1998,1999,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [3, 5]}"
+desert-sessions,larry-lalli,1998,1998,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [3]}"
+desert-sessions,jesse-hughes,1998,1998,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [3]}"
+desert-sessions,craig-armstrong,1998,1998,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [3]}"
+desert-sessions,loo-balls,1998,1998,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [3]}"
+desert-sessions,t-fresh,1998,1998,sessioni aperte,,,,verificato,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [3]}"
+desert-sessions,chris-goss,1998,2003,sessioni aperte,,"Nei Volumes 3 & 4 lo indica la voce del disco, non la tabella della voce sulle Desert Sessions.",,discordanza,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [3, 7, 9]}"
+desert-sessions,tony-tornay,1998,1998,sessioni aperte,,"Nei Volumes 3 & 4 lo indica la voce del disco, non la tabella della voce sulle Desert Sessions.",,discordanza,wp-desert-sessions;wp-ds-3-4,"{""volumi"": [3]}"
+desert-sessions,blag-dahlia,1999,1999,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [5]}"
+desert-sessions,gene-trautmann,1999,1999,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [5]}"
+desert-sessions,barrett-martin,1999,1999,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [5]}"
+desert-sessions,adam-maples,1999,1999,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [5]}"
+desert-sessions,teddy-quinn,1999,1999,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [5]}"
+desert-sessions,tony-mason,1999,1999,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [5]}"
+desert-sessions,alain-johannes,2001,2003,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [7, 9]}"
+desert-sessions,natasha-shneider,2001,2001,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [7]}"
+desert-sessions,mark-lanegan,2001,2001,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [7]}"
+desert-sessions,brendon-mcnichol,2001,2001,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [7]}"
+desert-sessions,samantha-maloney,2001,2001,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [7]}"
+desert-sessions,nick-eldorado,2001,2001,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [7]}"
+desert-sessions,pj-harvey,2003,2003,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [9]}"
+desert-sessions,troy-van-leeuwen,2003,2003,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [9]}"
+desert-sessions,joey-castillo,2003,2003,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [9]}"
+desert-sessions,dean-ween,2003,2003,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [9]}"
+desert-sessions,josh-freese,2003,2003,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [9]}"
+desert-sessions,jeordie-white,2003,2003,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [9]}"
+desert-sessions,brian-o-connor,2003,2003,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [9]}"
+desert-sessions,christian-grahn,2003,2003,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [9]}"
+desert-sessions,sasha-vallely,2003,2003,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [9]}"
+desert-sessions,matt-berry,2018,2018,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [11]}"
+desert-sessions,billy-gibbons,2018,2018,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [11]}"
+desert-sessions,stella-mozgawa,2018,2018,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [11]}"
+desert-sessions,jake-shears,2018,2018,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [11]}"
+desert-sessions,mike-kerr,2018,2018,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [11]}"
+desert-sessions,carla-azar,2018,2018,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [11]}"
+desert-sessions,les-claypool,2018,2018,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [11]}"
+desert-sessions,matt-sweeney,2018,2018,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [11]}"
+desert-sessions,libby-grace,2018,2018,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [11]}"
+desert-sessions,toornst-hulpft,2018,2018,sessioni aperte,,,,verificato,wp-desert-sessions,"{""volumi"": [11]}"
+masters,chris-goss,1981,,"voce, chitarra",,,,verificato,wp-masters-of-reality,
+masters,tim-harrington,1981,,chitarra,,,,verificato,wp-masters-of-reality,
