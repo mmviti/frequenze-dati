@@ -4,6 +4,9 @@ Uso:  python3 strumenti/controlla.py            (tutti i generi in generi/)
       python3 strumenti/controlla.py rock-and-roll
 Esce con codice 1 se trova errori. Controlla: colonne, campi obbligatori, tipi, valori ammessi,
 chiavi uniche, riferimenti tra tabelle, una fonte per ogni riga, stato coerente con discordanza e verifica.
+Un focus su una band (genere.json con "riusa": [{"genere": "post-britpop", "gruppo": "radiohead"}]) ha nei suoi CSV solo
+le righe nuove: quelle della band nel genere indicato si aggiungono qui (riusate), così si controlla e si pubblica il tutto
+senza copiare righe da un genere all'altro.
 """
 import csv, json, pathlib, re, sys
 
@@ -20,6 +23,40 @@ def campo(tab, nome):
     return c
 
 
+def leggi(cart):
+    T = {}
+    for tab in S['tabelle']:
+        f = cart / f'{tab}.csv'
+        if f.exists():
+            with open(f, newline='') as h:
+                T[tab] = list(csv.DictReader(h))
+    return T
+
+
+def riusate(genere):
+    """Le righe di una band prese da un altro genere (campo "riusa" di genere.json), tabella per tabella."""
+    g = R / 'generi' / genere / 'genere.json'
+    out = {}
+    for ru in (json.loads(g.read_text()).get('riusa', []) if g.exists() else []):
+        Q, b = leggi(R / 'generi' / ru['genere']), ru['gruppo']
+        sel = {'gruppi': [r for r in Q.get('gruppi', []) if r['id'] == b]}
+        for t in ('membri', 'uscite', 'eventi', 'morti', 'canone'):
+            sel[t] = [r for r in Q.get(t, []) if r.get('gruppo') == b]
+        us = {r['id'] for r in sel['uscite']}
+        for t in ('classifiche', 'certificazioni'):
+            sel[t] = [r for r in Q.get(t, []) if r['uscita'] in us]
+        pe = {r['persona'] for r in sel['membri'] + sel['morti']} | {p for r in sel['uscite'] for p in r.get('produttore', '').split(';')}
+        nomi = {r['produttore'].strip() for r in sel['uscite'] if r.get('produttore')}
+        sel['persone'] = [r for r in Q.get('persone', []) if r['id'] in pe or r['nome'] in nomi]
+        lu = {r['luogo'] for r in sel['eventi'] if r.get('luogo')}
+        sel['luoghi'] = [r for r in Q.get('luoghi', []) if r.get('gruppo') == b or r['id'] in lu]
+        fo = {x for rr in sel.values() for r in rr for k in ('fonti', 'fonte_coordinate', 'lista') for x in r.get(k, '').split(';') if x}
+        sel['fonti'] = [r for r in Q.get('fonti', []) if r['id'] in fo]
+        for t, rr in sel.items():
+            out.setdefault(t, []).extend(rr)
+    return out
+
+
 def controlla(genere):
     cart = R / 'generi' / genere
     err, T = [], {}
@@ -34,6 +71,8 @@ def controlla(genere):
             if rd.fieldnames != attese:
                 err.append(f'{tab}: colonne {rd.fieldnames} invece di {attese}')
             T[tab] = list(rd)
+    for tab, rr in riusate(genere).items():  # prima le righe riusate, poi quelle del focus
+        T[tab] = rr + T.get(tab, [])
     chiavi = {t: {r[S['tabelle'][t]['chiave']] for r in T.get(t, [])} for t in S['tabelle'] if 'chiave' in S['tabelle'][t]}
     for tab, righe in T.items():
         k = S['tabelle'][tab].get('chiave')
