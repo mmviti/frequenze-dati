@@ -1,0 +1,20 @@
+{
+ "id": "qotsa",
+ "tipo": "focus",
+ "titolo_di_lavoro": "No One Knows",
+ "perimetro": "I Queens of the Stone Age, dai Gamma Ray (1996) a Perfecth (2026)",
+ "raccolti_il": "2026-12-22",
+ "riusa": [
+  {
+   "genere": "stoner",
+   "gruppo": "qotsa"
+  }
+ ],
+ "nota": "Qui ci sono solo i dati che la scena stoner non ha: gli eventi della band e le tre liste dei dischi. Gruppo, membri, persone, uscite, classifiche, certificazioni e le tre liste delle canzoni si riprendono da stoner con \"riusa\".",
+ "scena": {
+  "id": "stoner",
+  "pagina": "stoner/",
+  "titolo": "Un solo generatore",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/stoner/queens-of-the-stone-age/."
+ }
+}
