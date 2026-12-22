@@ -1,0 +1,5 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+south-kensington,Stazione di South Kensington,luogo,,Londra,,51.4941,-0.1738,approssimate,,,placebo,Dove Molko e Olsdal si incontrano nel 1994.,,,verificato,wp-placebo,
+madison-square-garden,Madison Square Garden,arena,,New York,,40.7505,-73.9934,approssimate,,,placebo,"La festa dei 50 anni di Bowie, gennaio 1997.",,,verificato,wp-placebo,
+wembley-arena,Wembley Arena,arena,,Londra,,51.558,-0.2817,approssimate,,,placebo,5 novembre 2004.,,,verificato,wp-placebo,
+versailles,Reggia di Versailles,luogo,,Versailles,,48.8049,2.1204,approssimate,,,placebo,"Live 8, 2 luglio 2005.",,,verificato,wp-placebo,

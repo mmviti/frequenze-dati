@@ -1,0 +1,15 @@
+{
+ "id": "placebo",
+ "tipo": "focus",
+ "titolo_di_lavoro": "Bruise Pristine",
+ "perimetro": "I Placebo, da South Kensington (1994) a Never Let Me Go (2022) e al documentario del 2024",
+ "raccolti_il": "2026-12-22",
+ "nota": "Focus su una band, senza righe da riprendere da altri generi. Fonti: Wikipedia in inglese per fatti e discografia; tre liste per i dischi (Louder, BestEverAlbums, la classifica di Brian Molko su Vice) e tre per le canzoni (Gigwise, Diffuser, voto dei lettori di TheTopTens).",
+ "foto": "Le foto stanno in foto/placebo/ (copie ridotte da Wikimedia Commons, solo licenze libere: pubblico dominio, CC BY, CC BY-SA); autore, licenza e pagina di ognuna in altre.json (foto). Vanno sempre mostrate con il credito.",
+ "scena": {
+  "id": "britrock",
+  "pagina": "britpop/",
+  "titolo": "Cool Britannia",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/britpop/placebo/."
+ }
+}
