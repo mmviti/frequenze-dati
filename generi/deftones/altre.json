@@ -1,0 +1,60 @@
+{
+ "foto": [
+  {
+   "id": "milano-2007",
+   "file": "milano-2007.jpg",
+   "didascalia": "I Deftones a Milano, aprile 2007",
+   "data": "2007-04-04",
+   "luogo": "Milano",
+   "autore": "Daniele Dalledonne",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Deftones_-_Milan_2007_-_002.jpg",
+   "larghezza": 1280,
+   "altezza": 960,
+   "consultata": "2026-12-22"
+  },
+  {
+   "id": "hellfest-2010",
+   "file": "hellfest-2010.jpg",
+   "didascalia": "I Deftones all’Hellfest, giugno 2010",
+   "data": "2010-06-18",
+   "luogo": "Clisson, Hellfest",
+   "autore": "Tilly antoine",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Deftones_au_Hellfest_2010.jpg",
+   "larghezza": 1280,
+   "altezza": 960,
+   "consultata": "2026-12-22"
+  },
+  {
+   "id": "londra-2011",
+   "file": "londra-2011.jpg",
+   "didascalia": "I Deftones allo Shepherd’s Bush Empire di Londra, agosto 2011",
+   "data": "2011-08-24",
+   "luogo": "Londra, Shepherd’s Bush Empire",
+   "autore": "benjgibbs",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Deftones2011.jpg",
+   "larghezza": 1280,
+   "altezza": 854,
+   "consultata": "2026-12-22"
+  },
+  {
+   "id": "rock-im-park-2022",
+   "file": "rock-im-park-2022.jpg",
+   "didascalia": "I Deftones a Rock im Park, giugno 2022",
+   "data": "2022-06-03",
+   "luogo": "Norimberga, Rock im Park",
+   "autore": "Fred Gasch (Mr. Rossi)",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Deftones_-_Rock_im_Park_2022_-_IMG_2953_-_4.jpg",
+   "larghezza": 1280,
+   "altezza": 853,
+   "consultata": "2026-12-22"
+  }
+ ]
+}
