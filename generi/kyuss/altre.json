@@ -1,0 +1,386 @@
+{
+ "brani": [
+  {
+   "uscita": "kyuss-wretch-1991",
+   "n": 1,
+   "titolo": "(Beginning of What's About to Happen) Hwy 74",
+   "secondi": 283,
+   "fonti": "wp-wretch"
+  },
+  {
+   "uscita": "kyuss-wretch-1991",
+   "n": 2,
+   "titolo": "Love Has Passed Me By",
+   "secondi": 192,
+   "fonti": "wp-wretch"
+  },
+  {
+   "uscita": "kyuss-wretch-1991",
+   "n": 3,
+   "titolo": "Son of a Bitch",
+   "secondi": 363,
+   "fonti": "wp-wretch"
+  },
+  {
+   "uscita": "kyuss-wretch-1991",
+   "n": 4,
+   "titolo": "Black Widow",
+   "secondi": 164,
+   "fonti": "wp-wretch"
+  },
+  {
+   "uscita": "kyuss-wretch-1991",
+   "n": 5,
+   "titolo": "Katzenjammer",
+   "secondi": 143,
+   "fonti": "wp-wretch"
+  },
+  {
+   "uscita": "kyuss-wretch-1991",
+   "n": 6,
+   "titolo": "Deadly Kiss",
+   "secondi": 305,
+   "fonti": "wp-wretch"
+  },
+  {
+   "uscita": "kyuss-wretch-1991",
+   "n": 7,
+   "titolo": "The Law",
+   "secondi": 473,
+   "fonti": "wp-wretch"
+  },
+  {
+   "uscita": "kyuss-wretch-1991",
+   "n": 8,
+   "titolo": "Isolation",
+   "secondi": 168,
+   "fonti": "wp-wretch"
+  },
+  {
+   "uscita": "kyuss-wretch-1991",
+   "n": 9,
+   "titolo": "I'm Not",
+   "secondi": 279,
+   "fonti": "wp-wretch"
+  },
+  {
+   "uscita": "kyuss-wretch-1991",
+   "n": 10,
+   "titolo": "Big Bikes",
+   "secondi": 301,
+   "fonti": "wp-wretch"
+  },
+  {
+   "uscita": "kyuss-wretch-1991",
+   "n": 11,
+   "titolo": "Stage III",
+   "secondi": 254,
+   "fonti": "wp-wretch"
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 1,
+   "titolo": "Thumb",
+   "secondi": 281,
+   "fonti": "wp-blues"
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 2,
+   "titolo": "Green Machine",
+   "secondi": 218,
+   "fonti": "wp-blues"
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 3,
+   "titolo": "Molten Universe",
+   "secondi": 169,
+   "fonti": "wp-blues",
+   "strumentale": true
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 4,
+   "titolo": "50 Million Year Trip (Downside Up)",
+   "secondi": 352,
+   "fonti": "wp-blues"
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 5,
+   "titolo": "Thong Song",
+   "secondi": 227,
+   "fonti": "wp-blues"
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 6,
+   "titolo": "Apothecaries' Weight",
+   "secondi": 321,
+   "fonti": "wp-blues",
+   "strumentale": true
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 7,
+   "titolo": "Caterpillar March",
+   "secondi": 116,
+   "fonti": "wp-blues",
+   "strumentale": true
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 8,
+   "titolo": "Freedom Run",
+   "secondi": 457,
+   "fonti": "wp-blues"
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 9,
+   "titolo": "800",
+   "secondi": 94,
+   "fonti": "wp-blues",
+   "strumentale": true
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 10,
+   "titolo": "Writhe",
+   "secondi": 222,
+   "fonti": "wp-blues"
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 11,
+   "titolo": "Capsized",
+   "secondi": 55,
+   "fonti": "wp-blues",
+   "strumentale": true
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 12,
+   "titolo": "Allen's Wrench",
+   "secondi": 164,
+   "fonti": "wp-blues"
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 13,
+   "titolo": "Mondo Generator",
+   "secondi": 375,
+   "fonti": "wp-blues"
+  },
+  {
+   "uscita": "kyuss-blues-for-the-red-sun-1992",
+   "n": 14,
+   "titolo": "Yeah",
+   "secondi": 4,
+   "fonti": "wp-blues"
+  },
+  {
+   "uscita": "kyuss-welcome-to-sky-valley-1994",
+   "n": 1,
+   "titolo": "Gardenia",
+   "secondi": 414,
+   "fonti": "wp-sky-valley-album",
+   "suite": 1
+  },
+  {
+   "uscita": "kyuss-welcome-to-sky-valley-1994",
+   "n": 2,
+   "titolo": "Asteroid",
+   "secondi": 289,
+   "fonti": "wp-sky-valley-album",
+   "suite": 1
+  },
+  {
+   "uscita": "kyuss-welcome-to-sky-valley-1994",
+   "n": 3,
+   "titolo": "Supa Scoopa and Mighty Scoop",
+   "secondi": 364,
+   "fonti": "wp-sky-valley-album",
+   "suite": 1
+  },
+  {
+   "uscita": "kyuss-welcome-to-sky-valley-1994",
+   "n": 4,
+   "titolo": "100°",
+   "secondi": 149,
+   "fonti": "wp-sky-valley-album",
+   "suite": 2
+  },
+  {
+   "uscita": "kyuss-welcome-to-sky-valley-1994",
+   "n": 5,
+   "titolo": "Space Cadet",
+   "secondi": 422,
+   "fonti": "wp-sky-valley-album",
+   "suite": 2
+  },
+  {
+   "uscita": "kyuss-welcome-to-sky-valley-1994",
+   "n": 6,
+   "titolo": "Demon Cleaner",
+   "secondi": 319,
+   "fonti": "wp-sky-valley-album",
+   "suite": 2
+  },
+  {
+   "uscita": "kyuss-welcome-to-sky-valley-1994",
+   "n": 7,
+   "titolo": "Odyssey",
+   "secondi": 259,
+   "fonti": "wp-sky-valley-album",
+   "suite": 3
+  },
+  {
+   "uscita": "kyuss-welcome-to-sky-valley-1994",
+   "n": 8,
+   "titolo": "Conan Troutman",
+   "secondi": 132,
+   "fonti": "wp-sky-valley-album",
+   "suite": 3
+  },
+  {
+   "uscita": "kyuss-welcome-to-sky-valley-1994",
+   "n": 9,
+   "titolo": "N.O.",
+   "secondi": 227,
+   "fonti": "wp-sky-valley-album",
+   "suite": 3
+  },
+  {
+   "uscita": "kyuss-welcome-to-sky-valley-1994",
+   "n": 10,
+   "titolo": "Whitewater",
+   "secondi": 480,
+   "fonti": "wp-sky-valley-album",
+   "suite": 3
+  },
+  {
+   "uscita": "kyuss-and-the-circus-leaves-town-1995",
+   "n": 1,
+   "titolo": "Hurricane",
+   "secondi": 161,
+   "fonti": "wp-circus"
+  },
+  {
+   "uscita": "kyuss-and-the-circus-leaves-town-1995",
+   "n": 2,
+   "titolo": "One Inch Man",
+   "secondi": 210,
+   "fonti": "wp-circus"
+  },
+  {
+   "uscita": "kyuss-and-the-circus-leaves-town-1995",
+   "n": 3,
+   "titolo": "Thee Ol' Boozeroony",
+   "secondi": 167,
+   "fonti": "wp-circus"
+  },
+  {
+   "uscita": "kyuss-and-the-circus-leaves-town-1995",
+   "n": 4,
+   "titolo": "Gloria Lewis",
+   "secondi": 242,
+   "fonti": "wp-circus"
+  },
+  {
+   "uscita": "kyuss-and-the-circus-leaves-town-1995",
+   "n": 5,
+   "titolo": "Phototropic",
+   "secondi": 313,
+   "fonti": "wp-circus"
+  },
+  {
+   "uscita": "kyuss-and-the-circus-leaves-town-1995",
+   "n": 6,
+   "titolo": "El Rodeo",
+   "secondi": 335,
+   "fonti": "wp-circus"
+  },
+  {
+   "uscita": "kyuss-and-the-circus-leaves-town-1995",
+   "n": 7,
+   "titolo": "Jumbo Blimp Jumbo",
+   "secondi": 279,
+   "fonti": "wp-circus"
+  },
+  {
+   "uscita": "kyuss-and-the-circus-leaves-town-1995",
+   "n": 8,
+   "titolo": "Tangy Zizzle",
+   "secondi": 159,
+   "fonti": "wp-circus"
+  },
+  {
+   "uscita": "kyuss-and-the-circus-leaves-town-1995",
+   "n": 9,
+   "titolo": "Size Queen",
+   "secondi": 226,
+   "fonti": "wp-circus"
+  },
+  {
+   "uscita": "kyuss-and-the-circus-leaves-town-1995",
+   "n": 10,
+   "titolo": "Catamaran",
+   "secondi": 179,
+   "fonti": "wp-circus"
+  },
+  {
+   "uscita": "kyuss-and-the-circus-leaves-town-1995",
+   "n": 11,
+   "titolo": "Spaceship Landing",
+   "secondi": 674,
+   "fonti": "wp-circus",
+   "nota": "La traccia dura 34:04: dopo la canzone ci sono silenzio e due brani nascosti."
+  }
+ ],
+ "foto": [
+  {
+   "id": "budapest-2011",
+   "file": "budapest-2011.jpg",
+   "didascalia": "I Kyuss Lives! a Budapest, marzo 2011",
+   "data": "2011-03-20",
+   "luogo": "Budapest, Petőfi",
+   "autore": "Bernhard Lindinger",
+   "licenza": "CC BY-SA 3.0 de",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Kyuss_Lives_Budapest_Pet%C3%B6fi_2011.jpg",
+   "larghezza": 960,
+   "altezza": 720,
+   "consultata": "2026-12-22"
+  },
+  {
+   "id": "belfort-garcia-2011",
+   "file": "belfort-garcia-2011.jpg",
+   "didascalia": "John Garcia con i Kyuss Lives! alle Eurockéennes di Belfort, luglio 2011",
+   "data": "2011-07-02",
+   "luogo": "Belfort, Eurockéennes",
+   "autore": "Rama",
+   "licenza": "CC BY-SA 2.0 fr",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+   "pagina": "https://commons.wikimedia.org/wiki/File:John_Garcia-Kyuss-IMG_5772.jpg",
+   "larghezza": 960,
+   "altezza": 960,
+   "consultata": "2026-12-22"
+  },
+  {
+   "id": "belfort-fevery-2011",
+   "file": "belfort-fevery-2011.jpg",
+   "didascalia": "Bruno Fevery, il chitarrista dei Kyuss Lives!, alle Eurockéennes di Belfort, luglio 2011",
+   "data": "2011-07-02",
+   "luogo": "Belfort, Eurockéennes",
+   "autore": "Rama",
+   "licenza": "CC BY-SA 2.0 fr",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bruno_Fevery-Kyuss-IMG_5773.jpg",
+   "larghezza": 500,
+   "altezza": 750,
+   "consultata": "2026-12-22"
+  }
+ ]
+}
