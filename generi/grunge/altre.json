@@ -230,5 +230,200 @@
     "fonte": "https://www.npr.org/2022/02/22/1082416402/mark-lanegan-screaming-trees-death"
    }
   ]
+ },
+ "pioggia_seattle": {
+  "nota": "Seattle-Tacoma, normali NOAA 1991–2020: giorni con almeno 0,25 mm di pioggia e millimetri per mese.",
+  "mesi": [
+   {
+    "mese": "gen",
+    "giorni": 18.7,
+    "mm": 147
+   },
+   {
+    "mese": "feb",
+    "giorni": 15.9,
+    "mm": 96
+   },
+   {
+    "mese": "mar",
+    "giorni": 17.1,
+    "mm": 106
+   },
+   {
+    "mese": "apr",
+    "giorni": 15,
+    "mm": 81
+   },
+   {
+    "mese": "mag",
+    "giorni": 11.3,
+    "mm": 48
+   },
+   {
+    "mese": "giu",
+    "giorni": 9.2,
+    "mm": 37
+   },
+   {
+    "mese": "lug",
+    "giorni": 4.7,
+    "mm": 15
+   },
+   {
+    "mese": "ago",
+    "giorni": 4.9,
+    "mm": 25
+   },
+   {
+    "mese": "set",
+    "giorni": 8.3,
+    "mm": 41
+   },
+   {
+    "mese": "ott",
+    "giorni": 14.3,
+    "mm": 99
+   },
+   {
+    "mese": "nov",
+    "giorni": 18.4,
+    "mm": 160
+   },
+   {
+    "mese": "dic",
+    "giorni": 18.4,
+    "mm": 145
+   }
+  ],
+  "fonti": [
+   "https://en.wikipedia.org/wiki/Climate_of_Seattle"
+  ]
+ },
+ "lollapalooza_main_stage": {
+  "nota": "Gruppi del palco principale del tour, 1991–1997 (nel 1996 senza gli ospiti di singole date). Nel 1994 i Nirvana, annunciati, si ritirano il 4 aprile.",
+  "anni": {
+   "1991": [
+    "Jane’s Addiction",
+    "Siouxsie and the Banshees",
+    "Living Colour",
+    "Nine Inch Nails",
+    "Ice-T & Body Count",
+    "Butthole Surfers",
+    "Rollins Band",
+    "Violent Femmes",
+    "Fishbone"
+   ],
+   "1992": [
+    "Red Hot Chili Peppers",
+    "Ministry",
+    "Ice Cube",
+    "Soundgarden",
+    "The Jesus and Mary Chain",
+    "Pearl Jam",
+    "Lush"
+   ],
+   "1993": [
+    "Alice in Chains",
+    "Primus",
+    "Dinosaur Jr.",
+    "Fishbone",
+    "Arrested Development",
+    "Front 242",
+    "Babes in Toyland",
+    "Tool",
+    "Rage Against the Machine"
+   ],
+   "1994": [
+    "Smashing Pumpkins",
+    "Beastie Boys",
+    "George Clinton & the P-Funk All Stars",
+    "The Breeders",
+    "A Tribe Called Quest",
+    "Nick Cave and the Bad Seeds",
+    "L7",
+    "Boredoms",
+    "Green Day"
+   ],
+   "1995": [
+    "Sonic Youth",
+    "Hole",
+    "Cypress Hill",
+    "Pavement",
+    "Sinéad O’Connor",
+    "Elastica",
+    "Superchunk",
+    "Moby",
+    "Beck",
+    "The Jesus Lizard",
+    "The Mighty Mighty Bosstones"
+   ],
+   "1996": [
+    "Metallica",
+    "Soundgarden",
+    "Ramones",
+    "Rancid",
+    "Shaolin monks",
+    "Screaming Trees",
+    "Psychotica"
+   ],
+   "1997": [
+    "Orbital",
+    "Devo",
+    "The Prodigy",
+    "The Orb",
+    "Tool",
+    "Snoop Dogg",
+    "Tricky",
+    "Korn",
+    "James",
+    "Julian e Damian Marley",
+    "Failure"
+   ]
+  },
+  "stato_di_washington": [
+   "Soundgarden",
+   "Pearl Jam",
+   "Alice in Chains",
+   "Screaming Trees"
+  ],
+  "fonti": [
+   "wp-lollapalooza",
+   "Rolling Stone, 30 aprile 1992",
+   "Far Out su Lush nel 1992"
+  ]
+ },
+ "costi_registrazione": {
+  "nota": "Costo di registrazione in dollari dell’epoca.",
+  "bleach": 606.17,
+  "nevermind": 65000,
+  "fonti": [
+   "wp-nirvana-discography",
+   "wp-nevermind"
+  ]
+ },
+ "vs_primi_cinque_giorni": {
+  "nota": "Copie di Vs. vendute nei primi cinque giorni, ottobre 1993: record dell’epoca.",
+  "copie": 950000,
+  "fonti": [
+   "Loudwire (articolo da collegare)"
+  ],
+  "verifica": "URL dell’articolo Loudwire da collegare"
+ },
+ "citta_nirvana": {
+  "nota": "Coordinate delle città della strada dei Nirvana (OpenStreetMap).",
+  "citta": {
+   "Aberdeen": [
+    46.9754,
+    -123.8157
+   ],
+   "Olympia": [
+    47.0379,
+    -122.9007
+   ],
+   "Seattle": [
+    47.6062,
+    -122.3321
+   ]
+  }
  }
 }

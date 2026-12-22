@@ -1,23 +1,28 @@
 id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
-sedgwick,1520 Sedgwick Avenue,casa / festa,,,,,,mancanti,,,herc,Palazzo di 102 appartamenti completato nel 1967.,,,verificato,wp-1520-sedgwick-avenue,"{""quartiere"": ""Morris Heights, Bronx""}"
-bronxriver,Bronx River Houses,case popolari / Zulu Nation,,,,,,mancanti,,,bambaataa,,,,verificato,wp-afrika-bambaataa,"{""quartiere"": ""Bronx""}"
-fever,Disco Fever,locale,"1218 Jerome Avenue, vicino alla 167ª strada",,1976–1986,,,mancanti,,,gmff,Primo concerto pagato dei Run-DMC.,,,verificato,wp-disco-fever,"{""quartiere"": ""South Bronx""}"
+sedgwick,1520 Sedgwick Avenue,casa / festa,,,,40.847,-73.924,approssimate,,,herc,Palazzo di 102 appartamenti completato nel 1967.,,,verificato,wp-1520-sedgwick-avenue,"{""quartiere"": ""Morris Heights, Bronx""}"
+bronxriver,Bronx River Houses,case popolari / Zulu Nation,,,,40.83382,-73.87667,da_fonte,wp-bronx-river-houses,,bambaataa,,,,verificato,wp-afrika-bambaataa,"{""quartiere"": ""Bronx""}"
+fever,Disco Fever,locale,"1218 Jerome Avenue, vicino alla 167ª strada",,1976–1986,40.8345,-73.921,approssimate,,,gmff,Primo concerto pagato dei Run-DMC.,,,verificato,wp-disco-fever,"{""quartiere"": ""South Bronx""}"
 hevalo,"Hevalo, Twilight Zone, Executive Playhouse",locali,,,,,,mancanti,,,herc,Indirizzi non indicati.,,,verificato,wp-dj-kool-herc,"{""quartiere"": ""Bronx""}"
 franklin,Franklin Armory Men's Shelter,dormitorio,166ª strada,,,,,mancanti,,,bdp,,,,verificato,wp-scott-la-rock,"{""quartiere"": ""Bronx""}"
 highbridge,"Highbridge Homes, University Avenue",luogo della sparatoria,,,,,,mancanti,,,bdp,,,,verificato,wp-scott-la-rock,"{""quartiere"": ""South Bronx""}"
-hollis,Hollis,quartiere,,,,,,mancanti,,,rundmc,,,,verificato,wp-run-dmc,"{""quartiere"": ""Queens""}"
+hollis,Hollis,quartiere,,,,40.71,-73.76,da_fonte,wp-hollis-queens,,rundmc,,,,verificato,wp-run-dmc,"{""quartiere"": ""Queens""}"
 merrick,"Studio di Jam Master Jay, Merrick Boulevard",studio,,,,,,mancanti,,,rundmc,,,,verificato,wp-jam-master-jay,"{""quartiere"": ""Jamaica, Queens""}"
-stalbans,St. Albans,quartiere,,,,,,mancanti,,,llcoolj,,,,verificato,wp-ll-cool-j,"{""quartiere"": ""Queens""}"
-weinstein,"Weinstein Hall, New York University",etichetta (Def Jam),,,,,,mancanti,,,,,,,verificato,wp-def-jam-recordings,"{""quartiere"": ""Manhattan""}"
+stalbans,St. Albans,quartiere,,,,40.689,-73.764,approssimate,,,llcoolj,,,,verificato,wp-ll-cool-j,"{""quartiere"": ""Queens""}"
+weinstein,"Weinstein Hall, New York University",etichetta (Def Jam),,,,40.7305,-73.994,approssimate,,,,,,,verificato,wp-def-jam-recordings,"{""quartiere"": ""Manhattan""}"
 chungking,Chung King,studio,,,,,,mancanti,,,,"Raising Hell, Licensed to Ill, It Takes a Nation.",,,verificato,wp-licensed-to-ill,"{""quartiere"": ""Manhattan""}"
 greenest,Greene St. Recording,studio,,,,,,mancanti,,,pe,,,,verificato,wp-it-takes-a-nation-of-millions-to-hold-us-back,"{""quartiere"": ""Manhattan""}"
 powerplay,Power Play Studios,studio,,,,,,mancanti,,,ericb,,,,verificato,wp-paid-in-full-album,"{""quartiere"": ""Queens o Manhattan (la fonte si contraddice)""}"
-roosevelt,Roosevelt,città,,,,,,mancanti,,,pe,,,,verificato,wp-s1w-group,"{""quartiere"": ""Long Island""}"
+roosevelt,Roosevelt,città,,,,40.67917,-73.58556,da_fonte,wp-roosevelt-new-york,,pe,,,,verificato,wp-s1w-group,"{""quartiere"": ""Long Island""}"
 spectrum,Spectrum City,studio,,,,,,mancanti,,,pe,,,,verificato,wp-it-takes-a-nation-of-millions-to-hold-us-back,"{""quartiere"": ""Hempstead, Long Island""}"
 adelphi,Adelphi University,università,,,,,,mancanti,,,pe,,,,verificato,wp-chuck-d,"{""quartiere"": ""Long Island""}"
 wyandanch,Wyandanch,città,,,,,,mancanti,,,ericb,,,,verificato,wp-rakim,"{""quartiere"": ""Long Island""}"
 intergalactic,Intergalactic Studio,studio,,,,,,mancanti,,,bambaataa,,,,verificato,wp-planet-rock-song,"{""quartiere"": ""New York""}"
-englewood,Sugar Hill Records,etichetta,,,,,,mancanti,,,sugarhill,,,,verificato,wp-sugar-hill-records-hip-hop-label,"{""quartiere"": ""Englewood, New Jersey""}"
-msg,Madison Square Garden,arena,,,,,,mancanti,,,gmff,,,,verificato,wp-grandmaster-flash-and-the-furious-five,"{""quartiere"": ""Manhattan""}"
+englewood,Sugar Hill Records,etichetta,,,,40.893,-73.973,approssimate,,,sugarhill,,,,verificato,wp-sugar-hill-records-hip-hop-label,"{""quartiere"": ""Englewood, New Jersey""}"
+msg,Madison Square Garden,arena,,,,40.7505,-73.9934,approssimate,,,gmff,,,,verificato,wp-grandmaster-flash-and-the-furious-five,"{""quartiere"": ""Manhattan""}"
 apollo,Apollo Theater,teatro,,,,,,mancanti,,,ericb,"Concerto della riunione, 7/7/2017.",,,verificato,wp-eric-barrier,"{""quartiere"": ""Harlem, Manhattan""}"
 playhouse57,57th Street Playhouse,cinema,,,,,,mancanti,,,,"Prima di Wild Style, 18/3/1983.",,,verificato,wp-wild-style,"{""quartiere"": ""Manhattan""}"
+stjames,226 St. James Place,casa,"226 St. James Place, Clinton Hill",New York,,40.6847,-73.9655,approssimate,,,big,"Qui cresce The Notorious B.I.G., al confine con Bedford–Stuyvesant.",,,verificato,wp-clinton-hill-brooklyn,
+queensbridge,Queensbridge Houses,case popolari,Long Island City,New York,,40.755,-73.945,da_fonte,wp-queensbridge-houses,,nas,"3.142 appartamenti. Marley Marl, MC Shan, Roxanne Shanté, poi Nas e Mobb Deep.",,,verificato,wp-queensbridge-houses,
+marcy,Marcy Houses,case popolari,Bedford–Stuyvesant,New York,,40.697,-73.951,da_fonte,wp-marcy-houses,,jayz,Qui cresce Jay-Z.,,,verificato,wp-marcy-houses,
+stapleton,Stapleton Houses,case popolari,"Stapleton, Staten Island",New York,,40.6224,-74.0815,da_fonte,wp-stapleton-houses,,wutang,Qui hanno abitato Ghostface Killah e RZA.,,,verificato,wp-stapleton-houses,
+quad,Quad Studios,studio,Manhattan,New York,,40.7598,-73.984,approssimate,,,,Ready to Die è registrato in parte qui; il 30/11/1994 nell'ingresso viene ferito 2Pac.,,,verificato,wp-east-coast-west-coast-hip-hop-rivalry,
