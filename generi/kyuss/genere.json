@@ -1,0 +1,21 @@
+{
+ "id": "kyuss",
+ "tipo": "focus",
+ "titolo_di_lavoro": "Green Machine",
+ "perimetro": "I Kyuss, dai Katzenjammer (1987) all’ultimo concerto (1995), e la causa sul nome (2012)",
+ "raccolti_il": "2026-12-22",
+ "riusa": [
+  {
+   "genere": "stoner",
+   "gruppo": "kyuss"
+  }
+ ],
+ "nota": "Qui ci sono solo i dati che la scena stoner non ha: gli eventi della band, la lista dei dischi, una lista di canzoni e le durate dei brani (altre.json, brani). Il resto si riprende da stoner con \"riusa\".",
+ "scena": {
+  "id": "stoner",
+  "pagina": "stoner/",
+  "titolo": "Un solo generatore",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/stoner/kyuss/."
+ },
+ "foto": "Le foto stanno in foto/kyuss/ (copie ridotte da Wikimedia Commons, solo licenze libere) e sono dei Kyuss Lives! (2011): del gruppo originale non ce ne sono di libere. Autore, licenza e pagina in altre.json (foto). Vanno sempre mostrate con il credito."
+}
