@@ -24,12 +24,13 @@ ska-reggae,hip-hop,influenza,"Cindy Campbell, sorella di Kool Herc: le feste con
 hip-hop,west-coast,influenza,"Schoolly D, di Filadelfia, ispira Ice-T, Eazy-E e gli N.W.A.",,,verificato,wp-gangsta-rap
 funk,west-coast,influenza,Il G-funk campiona i Parliament e i Funkadelic.,,,verificato,wp-gangsta-rap
 punk,hardcore-punk,influenza,"Nasce dentro il punk a fine anni 70, più veloce e più duro.",,,verificato,wp-hardcore-punk
-heavy-metal,thrash,influenza,La doppia cassa e le chitarre complesse arrivano dalla new wave dell’heavy metal britannico.,,,verificato,wp-thrash-metal
+nwobhm,thrash,influenza,La doppia cassa e le chitarre complesse arrivano dalla new wave dell’heavy metal britannico.,,,verificato,wp-thrash-metal
+heavy-metal,thrash,influenza,Il thrash è un sottogenere dell’heavy metal.,,,verificato,wp-heavy-metal-music
 hardcore-punk,thrash,influenza,"Velocità e aggressività: Discharge, GBH e Black Flag tra i riferimenti.",,,verificato,wp-thrash-metal
 hardcore-punk,nyhc,influenza,È la scena di New York dell’hardcore: usa quel nome per staccarsi dal punk.,,,verificato,wp-new-york-hardcore
 punk,nyhc,influenza,Viene dopo la scena punk cresciuta attorno al CBGB dal 1974.,,,verificato,wp-new-york-hardcore
 thrash,nyhc,influenza,A metà anni 80 Cro-Mags e Leeway assorbono il thrash appena nato.,,,verificato,wp-new-york-hardcore
-thrash,death-metal,influenza,Il death metal parte dalla struttura del thrash.,,,verificato,wp-death-metal
+thrash,florida,influenza,Il death metal parte dalla struttura del thrash.,,,verificato,wp-death-metal
 hardcore-punk,grunge,influenza,Il grunge fonde l’hardcore americano e l’heavy metal: «My War» dei Black Flag colpisce Seattle.,,,verificato,wp-grunge
 heavy-metal,grunge,influenza,Per il critico Clinton Heylin i Black Sabbath sono l’influenza pre-punk più diffusa nel Nord-Ovest.,,,verificato,wp-grunge
 thrash,grunge,influenza,Per la studiosa Catherine Strong è l’influenza metal più forte sul grunge.,,,verificato,wp-grunge
@@ -41,9 +42,9 @@ hardcore-punk,sludge,influenza,"L’altra metà della miscela: «Black Flag inco
 thrash,sludge,reazione,In Louisiana si suona lento perché tutto il resto era veloce e thrash.,,,verificato,wp-sludge-metal
 thrash,black-metal,influenza,È la prima delle origini indicate per il genere.,,,verificato,wp-black-metal
 hardcore-punk,black-metal,influenza,"Tom G. Warrior cita i Discharge, gruppo punk inglese.",,,verificato,wp-black-metal
-death-metal,black-metal,influenza,È indicato tra le origini del genere.,,,verificato,wp-black-metal
-death-metal,goteborg,influenza,È la base su cui si innesta la melodia.,,,verificato,wp-melodic-death-metal
-heavy-metal,goteborg,influenza,I riff devono molto a Iron Maiden e Judas Priest.,,,verificato,wp-melodic-death-metal
+florida,black-metal,influenza,È indicato tra le origini del genere.,,,verificato,wp-black-metal
+florida,goteborg,influenza,È la base su cui si innesta la melodia.,,,verificato,wp-melodic-death-metal
+nwobhm,goteborg,influenza,I riff devono molto a gruppi come gli Iron Maiden.,,,verificato,wp-melodic-death-metal
 black-metal,goteborg,influenza,Molti gruppi del genere si ispirano al black metal.,,,verificato,wp-melodic-death-metal
 merseybeat,britpop,influenza,Il britpop riprende il pop britannico degli anni 60; gli Oasis si rifanno ai Beatles.,,,verificato,wp-britpop
 punk,britpop,influenza,"Tra i riferimenti c’è il punk degli anni 70, con il glam.",,,verificato,wp-britpop
@@ -54,3 +55,9 @@ grunge,nu-metal,influenza,È tra gli elementi che il nu metal mescola.,,,verific
 thrash,nu-metal,influenza,"Il nu metal combina elementi di thrash, grunge, rap e funk.",,,verificato,wp-nu-metal
 funk,nu-metal,influenza,Costruisce sul funk metal di gruppi come i Faith No More.,,,verificato,wp-nu-metal
 nyhc,nu-metal,influenza,"I Korn citano tra le influenze i Biohazard, di New York.",,,verificato,wp-new-york-hardcore
+heavy-metal,nwobhm,influenza,"È il ritorno dell’heavy metal dei primi anni, suonato più veloce.",,,verificato,wp-nwobhm
+punk,nwobhm,influenza,Dal punk arrivano l’intensità e l’aggressività.,,,verificato,wp-nwobhm
+nwobhm,black-metal,influenza,"Musica, testi, copertine e atteggiamento di gruppi come i Venom accendono il black metal.",,,verificato,wp-nwobhm
+punk,alternative-chicago,influenza,«Alternative» indica all’inizio chi segue lo stile o l’indipendenza del punk di fine anni 70.,,,verificato,wp-alternative-rock
+heavy-metal,alternative-chicago,influenza,Billy Corgan degli Smashing Pumpkins cita i Black Sabbath di «Master of Reality» e i Judas Priest.,,,verificato,wp-smashing-pumpkins
+psichedelia-sf,alternative-chicago,influenza,"I primi Smashing Pumpkins fondono chitarre heavy metal, psichedelia e dream pop.",,,verificato,wp-smashing-pumpkins
