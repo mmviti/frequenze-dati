@@ -1,0 +1,644 @@
+{
+ "brani": [
+  {
+   "uscita": "smashing-pumpkins-gish-1991",
+   "n": 1,
+   "titolo": "I Am One",
+   "secondi": 247,
+   "fonti": "wp-gish"
+  },
+  {
+   "uscita": "smashing-pumpkins-gish-1991",
+   "n": 2,
+   "titolo": "Siva",
+   "secondi": 260,
+   "fonti": "wp-gish"
+  },
+  {
+   "uscita": "smashing-pumpkins-gish-1991",
+   "n": 3,
+   "titolo": "Rhinoceros",
+   "secondi": 392,
+   "fonti": "wp-gish"
+  },
+  {
+   "uscita": "smashing-pumpkins-gish-1991",
+   "n": 4,
+   "titolo": "Bury Me",
+   "secondi": 288,
+   "fonti": "wp-gish"
+  },
+  {
+   "uscita": "smashing-pumpkins-gish-1991",
+   "n": 5,
+   "titolo": "Crush",
+   "secondi": 214,
+   "fonti": "wp-gish"
+  },
+  {
+   "uscita": "smashing-pumpkins-gish-1991",
+   "n": 6,
+   "titolo": "Suffer",
+   "secondi": 310,
+   "fonti": "wp-gish"
+  },
+  {
+   "uscita": "smashing-pumpkins-gish-1991",
+   "n": 7,
+   "titolo": "Snail",
+   "secondi": 310,
+   "fonti": "wp-gish"
+  },
+  {
+   "uscita": "smashing-pumpkins-gish-1991",
+   "n": 8,
+   "titolo": "Tristessa",
+   "secondi": 213,
+   "fonti": "wp-gish"
+  },
+  {
+   "uscita": "smashing-pumpkins-gish-1991",
+   "n": 9,
+   "titolo": "Window Paine",
+   "secondi": 351,
+   "fonti": "wp-gish"
+  },
+  {
+   "uscita": "smashing-pumpkins-gish-1991",
+   "n": 10,
+   "titolo": "Daydream",
+   "secondi": 188,
+   "fonti": "wp-gish",
+   "nota": "La canzone finisce a 1:57; dopo dieci secondi parte un brano nascosto, I’m Going Crazy."
+  },
+  {
+   "uscita": "smashing-pumpkins-siamese-dream-1993",
+   "n": 1,
+   "titolo": "Cherub Rock",
+   "secondi": 298,
+   "fonti": "wp-siamese"
+  },
+  {
+   "uscita": "smashing-pumpkins-siamese-dream-1993",
+   "n": 2,
+   "titolo": "Quiet",
+   "secondi": 221,
+   "fonti": "wp-siamese"
+  },
+  {
+   "uscita": "smashing-pumpkins-siamese-dream-1993",
+   "n": 3,
+   "titolo": "Today",
+   "secondi": 199,
+   "fonti": "wp-siamese"
+  },
+  {
+   "uscita": "smashing-pumpkins-siamese-dream-1993",
+   "n": 4,
+   "titolo": "Hummer",
+   "secondi": 417,
+   "fonti": "wp-siamese"
+  },
+  {
+   "uscita": "smashing-pumpkins-siamese-dream-1993",
+   "n": 5,
+   "titolo": "Rocket",
+   "secondi": 246,
+   "fonti": "wp-siamese"
+  },
+  {
+   "uscita": "smashing-pumpkins-siamese-dream-1993",
+   "n": 6,
+   "titolo": "Disarm",
+   "secondi": 197,
+   "fonti": "wp-siamese"
+  },
+  {
+   "uscita": "smashing-pumpkins-siamese-dream-1993",
+   "n": 7,
+   "titolo": "Soma",
+   "secondi": 399,
+   "fonti": "wp-siamese",
+   "nota": "Secondo Corgan ha fino a quaranta parti di chitarra sovrapposte."
+  },
+  {
+   "uscita": "smashing-pumpkins-siamese-dream-1993",
+   "n": 8,
+   "titolo": "Geek U.S.A.",
+   "secondi": 313,
+   "fonti": "wp-siamese"
+  },
+  {
+   "uscita": "smashing-pumpkins-siamese-dream-1993",
+   "n": 9,
+   "titolo": "Mayonaise",
+   "secondi": 349,
+   "fonti": "wp-siamese"
+  },
+  {
+   "uscita": "smashing-pumpkins-siamese-dream-1993",
+   "n": 10,
+   "titolo": "Spaceboy",
+   "secondi": 268,
+   "fonti": "wp-siamese"
+  },
+  {
+   "uscita": "smashing-pumpkins-siamese-dream-1993",
+   "n": 11,
+   "titolo": "Silverfuck",
+   "secondi": 523,
+   "fonti": "wp-siamese"
+  },
+  {
+   "uscita": "smashing-pumpkins-siamese-dream-1993",
+   "n": 12,
+   "titolo": "Sweet Sweet",
+   "secondi": 98,
+   "fonti": "wp-siamese"
+  },
+  {
+   "uscita": "smashing-pumpkins-siamese-dream-1993",
+   "n": 13,
+   "titolo": "Luna",
+   "secondi": 200,
+   "fonti": "wp-siamese"
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 1,
+   "titolo": "Mellon Collie and the Infinite Sadness",
+   "secondi": 172,
+   "fonti": "wp-mellon",
+   "suite": 1,
+   "strumentale": true
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 2,
+   "titolo": "Tonight, Tonight",
+   "secondi": 254,
+   "fonti": "wp-mellon",
+   "suite": 1,
+   "nota": "Con una trentina di archi della Chicago Symphony Orchestra."
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 3,
+   "titolo": "Jellybelly",
+   "secondi": 181,
+   "fonti": "wp-mellon",
+   "suite": 1
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 4,
+   "titolo": "Zero",
+   "secondi": 160,
+   "fonti": "wp-mellon",
+   "suite": 1
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 5,
+   "titolo": "Here Is No Why",
+   "secondi": 225,
+   "fonti": "wp-mellon",
+   "suite": 1
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 6,
+   "titolo": "Bullet with Butterfly Wings",
+   "secondi": 258,
+   "fonti": "wp-mellon",
+   "suite": 1
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 7,
+   "titolo": "To Forgive",
+   "secondi": 257,
+   "fonti": "wp-mellon",
+   "suite": 1
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 8,
+   "titolo": "Fuck You (An Ode to No One)",
+   "secondi": 291,
+   "fonti": "wp-mellon",
+   "suite": 1
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 9,
+   "titolo": "Love",
+   "secondi": 262,
+   "fonti": "wp-mellon",
+   "suite": 1
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 10,
+   "titolo": "Cupid de Locke",
+   "secondi": 170,
+   "fonti": "wp-mellon",
+   "suite": 1
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 11,
+   "titolo": "Galapogos",
+   "secondi": 286,
+   "fonti": "wp-mellon",
+   "suite": 1
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 12,
+   "titolo": "Muzzle",
+   "secondi": 224,
+   "fonti": "wp-mellon",
+   "suite": 1
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 13,
+   "titolo": "Porcelina of the Vast Oceans",
+   "secondi": 561,
+   "fonti": "wp-mellon",
+   "suite": 1
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 14,
+   "titolo": "Take Me Down",
+   "secondi": 172,
+   "fonti": "wp-mellon",
+   "suite": 1,
+   "nota": "È di James Iha."
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 15,
+   "titolo": "Where Boys Fear to Tread",
+   "secondi": 262,
+   "fonti": "wp-mellon",
+   "suite": 2
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 16,
+   "titolo": "Bodies",
+   "secondi": 252,
+   "fonti": "wp-mellon",
+   "suite": 2
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 17,
+   "titolo": "Thirty-Three",
+   "secondi": 250,
+   "fonti": "wp-mellon",
+   "suite": 2
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 18,
+   "titolo": "In the Arms of Sleep",
+   "secondi": 252,
+   "fonti": "wp-mellon",
+   "suite": 2
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 19,
+   "titolo": "1979",
+   "secondi": 266,
+   "fonti": "wp-mellon",
+   "suite": 2
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 20,
+   "titolo": "Tales of a Scorched Earth",
+   "secondi": 225,
+   "fonti": "wp-mellon",
+   "suite": 2
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 21,
+   "titolo": "Thru the Eyes of Ruby",
+   "secondi": 458,
+   "fonti": "wp-mellon",
+   "suite": 2
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 22,
+   "titolo": "Stumbleine",
+   "secondi": 174,
+   "fonti": "wp-mellon",
+   "suite": 2
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 23,
+   "titolo": "X.Y.U.",
+   "secondi": 427,
+   "fonti": "wp-mellon",
+   "suite": 2
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 24,
+   "titolo": "We Only Come Out at Night",
+   "secondi": 245,
+   "fonti": "wp-mellon",
+   "suite": 2
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 25,
+   "titolo": "Beautiful",
+   "secondi": 258,
+   "fonti": "wp-mellon",
+   "suite": 2
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 26,
+   "titolo": "Lily (My One and Only)",
+   "secondi": 211,
+   "fonti": "wp-mellon",
+   "suite": 2
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 27,
+   "titolo": "By Starlight",
+   "secondi": 288,
+   "fonti": "wp-mellon",
+   "suite": 2
+  },
+  {
+   "uscita": "smashing-pumpkins-mellon-collie-and-the-infinite-sadness-1995",
+   "n": 28,
+   "titolo": "Farewell and Goodnight",
+   "secondi": 262,
+   "fonti": "wp-mellon",
+   "suite": 2,
+   "nota": "È di Iha e Corgan; per l’archivio BMI del solo Iha."
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 1,
+   "titolo": "To Sheila",
+   "secondi": 285,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 2,
+   "titolo": "Ava Adore",
+   "secondi": 260,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 3,
+   "titolo": "Perfect",
+   "secondi": 202,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 4,
+   "titolo": "Daphne Descends",
+   "secondi": 278,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 5,
+   "titolo": "Once Upon a Time",
+   "secondi": 246,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 6,
+   "titolo": "Tear",
+   "secondi": 352,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 7,
+   "titolo": "Crestfallen",
+   "secondi": 249,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 8,
+   "titolo": "Appels + Oranjes",
+   "secondi": 214,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 9,
+   "titolo": "Pug",
+   "secondi": 286,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 10,
+   "titolo": "The Tale of Dusty and Pistol Pete",
+   "secondi": 273,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 11,
+   "titolo": "Annie-Dog",
+   "secondi": 216,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 12,
+   "titolo": "Shame",
+   "secondi": 397,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 13,
+   "titolo": "Behold! The Night Mare",
+   "secondi": 312,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 14,
+   "titolo": "For Martha",
+   "secondi": 497,
+   "fonti": "wp-adore",
+   "nota": "Corgan la dedica alla madre. Alla batteria c’è Matt Cameron."
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 15,
+   "titolo": "Blank Page",
+   "secondi": 291,
+   "fonti": "wp-adore"
+  },
+  {
+   "uscita": "smashing-pumpkins-adore-1998",
+   "n": 16,
+   "titolo": "17",
+   "secondi": 17,
+   "fonti": "wp-adore",
+   "nota": "Manca nelle edizioni in vinile."
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 1,
+   "titolo": "The Everlasting Gaze",
+   "secondi": 240,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 2,
+   "titolo": "Raindrops + Sunshowers",
+   "secondi": 279,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 3,
+   "titolo": "Stand Inside Your Love",
+   "secondi": 254,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 4,
+   "titolo": "I of the Mourning",
+   "secondi": 277,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 5,
+   "titolo": "The Sacred and Profane",
+   "secondi": 262,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 6,
+   "titolo": "Try, Try, Try",
+   "secondi": 309,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 7,
+   "titolo": "Heavy Metal Machine",
+   "secondi": 352,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 8,
+   "titolo": "This Time",
+   "secondi": 283,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 9,
+   "titolo": "The Imploding Voice",
+   "secondi": 264,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 10,
+   "titolo": "Glass and the Ghost Children",
+   "secondi": 596,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 11,
+   "titolo": "Wound",
+   "secondi": 238,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 12,
+   "titolo": "The Crying Tree of Mercury",
+   "secondi": 223,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 13,
+   "titolo": "With Every Light",
+   "secondi": 236,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 14,
+   "titolo": "Blue Skies Bring Tears",
+   "secondi": 345,
+   "fonti": "wp-machina"
+  },
+  {
+   "uscita": "smashing-pumpkins-machina-the-machines-of-god-2000",
+   "n": 15,
+   "titolo": "Age of Innocence",
+   "secondi": 235,
+   "fonti": "wp-machina"
+  }
+ ],
+ "foto": [
+  {
+   "id": "hollywood-theater-1991",
+   "file": "hollywood-theater-1991.jpg",
+   "didascalia": "Billy Corgan saluta il pubblico all’Hollywood Theater, dicembre 1991",
+   "data": "1991-12-12",
+   "luogo": "Hollywood Theater",
+   "autore": "Barb Vest",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:The_Smashing_Pumpkins_1991-12-12_%281%29.jpg",
+   "larghezza": 960,
+   "altezza": 677,
+   "consultata": "2026-12-23"
+  },
+  {
+   "id": "corgan-1992",
+   "file": "corgan-1992.jpg",
+   "didascalia": "Billy Corgan sul bordo di un palco, febbraio 1992",
+   "data": "1992-02",
+   "luogo": "",
+   "autore": "Graham Racher",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Billy_Corgan_in_1992.jpg",
+   "larghezza": 960,
+   "altezza": 1387,
+   "consultata": "2026-12-23"
+  }
+ ]
+}
