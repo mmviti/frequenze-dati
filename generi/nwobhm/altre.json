@@ -1,0 +1,124 @@
+{
+ "cover_metallica": [
+  {
+   "canzone": "Am I Evil?",
+   "gruppo": "diamond-head",
+   "anno": 1980,
+   "cover": 1984,
+   "dove": "Creeping Death, lato B",
+   "fonti": [
+    "wp-garage",
+    "wp-diamond-head"
+   ]
+  },
+  {
+   "canzone": "Blitzkrieg",
+   "gruppo": "blitzkrieg",
+   "anno": 1981,
+   "cover": 1984,
+   "dove": "Creeping Death, lato B",
+   "fonti": [
+    "wp-garage"
+   ]
+  },
+  {
+   "canzone": "Helpless",
+   "gruppo": "diamond-head",
+   "anno": 1980,
+   "cover": 1987,
+   "dove": "The $5.98 E.P.",
+   "fonti": [
+    "wp-garage",
+    "wp-diamond-head"
+   ]
+  },
+  {
+   "canzone": "The Small Hours",
+   "gruppo": "holocaust",
+   "anno": 1983,
+   "cover": 1987,
+   "dove": "The $5.98 E.P.",
+   "fonti": [
+    "wp-garage",
+    "wp-holocaust"
+   ]
+  },
+  {
+   "canzone": "The Prince",
+   "gruppo": "diamond-head",
+   "anno": 1980,
+   "cover": 1989,
+   "dove": "One, lato B",
+   "fonti": [
+    "wp-one"
+   ]
+  },
+  {
+   "canzone": "Killing Time",
+   "gruppo": "sweet-savage",
+   "anno": 1981,
+   "cover": 1991,
+   "dove": "The Unforgiven, lato B",
+   "fonti": [
+    "wp-garage"
+   ]
+  },
+  {
+   "canzone": "Overkill",
+   "gruppo": "motorhead",
+   "anno": 1979,
+   "cover": 1996,
+   "dove": "Hero of the Day, lato B",
+   "fonti": [
+    "wp-garage"
+   ]
+  },
+  {
+   "canzone": "Damage Case",
+   "gruppo": "motorhead",
+   "anno": 1979,
+   "cover": 1996,
+   "dove": "Hero of the Day, lato B",
+   "fonti": [
+    "wp-garage"
+   ]
+  },
+  {
+   "canzone": "Stone Dead Forever",
+   "gruppo": "motorhead",
+   "anno": 1979,
+   "cover": 1996,
+   "dove": "Hero of the Day, lato B",
+   "fonti": [
+    "wp-garage"
+   ]
+  },
+  {
+   "canzone": "Too Late Too Late",
+   "gruppo": "motorhead",
+   "anno": 1979,
+   "cover": 1996,
+   "dove": "Hero of the Day, lato B",
+   "fonti": [
+    "wp-garage"
+   ]
+  },
+  {
+   "canzone": "It’s Electric",
+   "gruppo": "diamond-head",
+   "anno": 1980,
+   "cover": 1998,
+   "dove": "Garage Inc.",
+   "fonti": [
+    "wp-garage"
+   ]
+  }
+ ],
+ "numeri": {
+  "gruppi_con_dischi": 500,
+  "nota": "Più di 500 gruppi con almeno una registrazione fra il 1975 e il 1985, secondo l’enciclopedia di Malc Macmillan.",
+  "fonti": [
+   "wp-nwobhm"
+  ]
+ }
+}
