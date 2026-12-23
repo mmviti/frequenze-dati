@@ -202,5 +202,29 @@
     "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}
    }
   }
+ },
+ "trasversali": {
+  "radici": {
+   "descrizione": "influenze/radici.csv: i generi che stanno nel grafo delle influenze ma non hanno ancora una cartella in generi/. Quando la storia va online la card dell'atlante prende il posto della radice con lo stesso id.",
+   "chiave": "id",
+   "campi": {
+    "id": {"tipo": "id", "obbligatorio": true},
+    "nome": {"tipo": "testo", "obbligatorio": true},
+    "quando": {"tipo": "testo", "obbligatorio": true, "descrizione": "Il periodo da mostrare: fine anni 60."},
+    "anno": {"tipo": "anno", "obbligatorio": true, "descrizione": "Solo per la posizione sull'asse del tempo, indicativo; prima del 1950 va nella prima colonna."},
+    "nota": {}
+   }
+  },
+  "influenze": {
+   "descrizione": "influenze/influenze.csv: una riga per filo, da chi influenza a chi riceve. Mai senza fonte.",
+   "campi": {
+    "da": {"tipo": "id", "obbligatorio": true, "descrizione": "Un genere di generi/, una radice, o merseybeat (la storia sta in quattrogiri)."},
+    "a": {"tipo": "id", "obbligatorio": true},
+    "tipo": {"tipo": "elenco", "valori": ["influenza", "reazione"], "obbligatorio": true, "descrizione": "reazione = il genere nasce contro l'altro."},
+    "nota": {"tipo": "testo", "obbligatorio": true, "descrizione": "Il perché del filo, in una riga: si legge nella pagina."},
+    "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}
+   }
+  },
+  "fonti": {"descrizione": "influenze/fonti.csv: stessi campi della tabella fonti dei generi."}
  }
 }

@@ -154,4 +154,11 @@ if __name__ == '__main__':
         print(f'{g}: {"OK" if not e else str(len(e)) + " errori"} · {riassunto(T)}')
         for x in e[:50]:
             print('  ', x)
+    if not sys.argv[1:]:  # le tabelle trasversali, solo nel controllo completo
+        from influenze import controlla_influenze
+        e, T = controlla_influenze()
+        tot += len(e)
+        print(f'influenze: {"OK" if not e else str(len(e)) + " errori"} · ' + ', '.join(f'{len(v)} {k}' for k, v in T.items()))
+        for x in e[:50]:
+            print('  ', x)
     sys.exit(1 if tot else 0)
