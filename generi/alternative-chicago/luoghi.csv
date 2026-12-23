@@ -1,0 +1,8 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+metro,Metro,club,3730 N Clark St,Chicago,dal 1982,41.94972,-87.65889,da_fonte,wp-metro,,,,"1982 nel testo della voce, 1979 nella scheda.",,discordanza,wp-metro,
+wax-trax,Wax Trax!,negozio di dischi ed etichetta,2449 N Lincoln Ave,Chicago,1978–1993,41.9264,-87.65,approssimate,,,,Coordinate calcolate dal numero civico sulla griglia stradale di Chicago.,,,verificato,landmark-wax-trax,
+lounge-ax,Lounge Ax,club,N Lincoln Ave,Chicago,1987–2000,41.9257,-87.6492,approssimate,,,,Di fronte al Biograph Theater: posizione stimata sulla mappa.,,,verificato,wp-lounge-ax,
+idful,Idful Music,studio,Wicker Park,Chicago,1989–1997,41.9075,-87.6768,approssimate,,,,"In un ex supermercato, al centro di Wicker Park: posizione stimata.",,,verificato,mix-supernova;tapeop-wood;spin-guyville,
+double-door,Double Door,club,1572 N Milwaukee Ave,Chicago,1994–2017,41.91,-87.677028,da_fonte,wp-double-door,,,,,,verificato,wp-double-door,
+empty-bottle,Empty Bottle,club,1035 N Western Ave,Chicago,dal 1992,41.9004,-87.6866,da_fonte,wp-empty-bottle,,,"Dal 1993 nella sede attuale, a due isolati dalla prima.",,,verificato,wp-empty-bottle,
+electrical-audio,Electrical Audio,studio,2621 W Belmont Ave,Chicago,dal 1997,41.94,-87.6915,approssimate,,,,Coordinate calcolate dal numero civico sulla griglia stradale di Chicago.,,,verificato,electrical-storia,

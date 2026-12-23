@@ -1,0 +1,24 @@
+{
+ "id": "smashing-pumpkins",
+ "tipo": "focus",
+ "titolo_di_lavoro": "Tonight, Tonight",
+ "perimetro": "Gli Smashing Pumpkins, dal primo concerto (1988) al tour dei trent’anni di Mellon Collie (2026)",
+ "raccolti_il": "2026-12-23",
+ "riusa": [
+  {
+   "genere": "alternative-chicago",
+   "gruppo": "smashing-pumpkins",
+   "salta": [
+    "canone"
+   ]
+  }
+ ],
+ "nota": "Qui ci sono solo i dati che la scena non ha: gli eventi della band, le liste di dischi e canzoni e le durate dei brani di cinque album (altre.json, brani). Il resto si riprende da alternative-chicago con \"riusa\".",
+ "scena": {
+  "id": "altchicago",
+  "pagina": "alternative-chicago/",
+  "titolo": "La prossima Seattle",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/alternative-chicago/smashing-pumpkins/."
+ },
+ "foto": "Le foto stanno in foto/smashing-pumpkins/ (copie ridotte da Wikimedia Commons, solo licenze libere); autore, licenza e pagina in altre.json (foto). Vanno sempre mostrate con il credito."
+}

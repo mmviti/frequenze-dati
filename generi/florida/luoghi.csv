@@ -1,0 +1,9 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+altamonte,Altamonte Springs,città,,"Altamonte Springs, Florida",,28.66056,-81.37917,da_fonte,wp-altamonte,,,"22.028 abitanti nel 1980, 34.879 nel 1990.",,,verificato,wp-altamonte;wp-schuldiner,
+tampa,Tampa,città,,"Tampa, Florida",,27.9475,-82.45861,da_fonte,wp-tampa,,,"271.523 abitanti nel 1980, 280.015 nel 1990.",,,verificato,wp-tampa,
+morrisound,Morrisound,studio,12111 North 56th Street,"Temple Terrace, Florida",,28.0577,-82.39348,da_fonte,hmdb-morrisound,1981,,"Aperto nel 1981, prima in una sede più piccola. La targa storica è del 2025.","Venduto nel 2014 per la contea, nel 2015 per Wikipedia.",,discordanza,hillsborough-marker;hmdb-morrisound;wp-morrisound,
+brandon,Brandon,abitato,,"Brandon, Florida",,27.92222,-82.27917,da_fonte,wp-brandon,,,57.985 abitanti nel 1990.,,,verificato,wp-brandon;wp-nasty-savage,
+tarpon,Tarpon Springs,città,,"Tarpon Springs, Florida",,28.14306,-82.76111,da_fonte,wp-tarpon,,,13.251 abitanti nel 1980.,,,verificato,wp-tarpon;wp-florida-dm,
+sarasota,Sarasota,città,,"Sarasota, Florida",,27.35833,-82.54361,da_fonte,wp-sarasota,,,50.961 abitanti nel 1990.,,,verificato,wp-sarasota;wp-atheist,
+lauderdale,Fort Lauderdale,città,,"Fort Lauderdale, Florida",,26.14111,-80.14444,da_fonte,wp-lauderdale,,,149.377 abitanti nel 1990.,,,verificato,wp-lauderdale;wp-malevolent,
+miami,Miami,città,,"Miami, Florida",,25.77417,-80.19361,da_fonte,wp-miami,,,,,,verificato,wp-miami;wp-cynic,
