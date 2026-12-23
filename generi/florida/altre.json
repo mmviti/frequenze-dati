@@ -1,0 +1,562 @@
+{
+ "crediti_burns": {
+  "nota": "I dischi con il nome di Scott Burns nei crediti (produzione, registrazione o missaggio), dalla tabella della sua voce.",
+  "fonti": [
+   "wp-scott-burns"
+  ],
+  "righe": [
+   {
+    "anno": 1987,
+    "artista": "Whiplash",
+    "titolo": "Ticket to Mayhem",
+    "gruppo": null
+   },
+   {
+    "anno": 1988,
+    "artista": "Death",
+    "titolo": "Leprosy",
+    "gruppo": "death"
+   },
+   {
+    "anno": 1989,
+    "artista": "Amon",
+    "titolo": "Sacrificial",
+    "gruppo": "deicide"
+   },
+   {
+    "anno": 1989,
+    "artista": "The Guff",
+    "titolo": "The Art of Deception",
+    "gruppo": null
+   },
+   {
+    "anno": 1989,
+    "artista": "Sepultura",
+    "titolo": "Beneath the Remains",
+    "gruppo": null
+   },
+   {
+    "anno": 1989,
+    "artista": "Obituary",
+    "titolo": "Slowly We Rot",
+    "gruppo": "obituary"
+   },
+   {
+    "anno": 1989,
+    "artista": "Atheist",
+    "titolo": "Piece of Time",
+    "gruppo": "atheist"
+   },
+   {
+    "anno": 1989,
+    "artista": "Terrorizer",
+    "titolo": "World Downfall",
+    "gruppo": null
+   },
+   {
+    "anno": 1989,
+    "artista": "Awake!",
+    "titolo": "Beliefs",
+    "gruppo": null
+   },
+   {
+    "anno": 1990,
+    "artista": "Assück",
+    "titolo": "Necrosalvation",
+    "gruppo": null
+   },
+   {
+    "anno": 1990,
+    "artista": "Cynic",
+    "titolo": "Demo 1990",
+    "gruppo": "cynic"
+   },
+   {
+    "anno": 1990,
+    "artista": "Death",
+    "titolo": "Spiritual Healing",
+    "gruppo": "death"
+   },
+   {
+    "anno": 1990,
+    "artista": "Cancer",
+    "titolo": "To the Gory End",
+    "gruppo": null
+   },
+   {
+    "anno": 1990,
+    "artista": "Deicide",
+    "titolo": "Deicide",
+    "gruppo": "deicide"
+   },
+   {
+    "anno": 1990,
+    "artista": "Napalm Death",
+    "titolo": "Harmony Corruption",
+    "gruppo": null
+   },
+   {
+    "anno": 1990,
+    "artista": "Napalm Death",
+    "titolo": "Suffer the Children",
+    "gruppo": null
+   },
+   {
+    "anno": 1990,
+    "artista": "Cannibal Corpse",
+    "titolo": "Eaten Back to Life",
+    "gruppo": "cannibal-corpse"
+   },
+   {
+    "anno": 1990,
+    "artista": "Demolition Hammer",
+    "titolo": "Tortured Existence",
+    "gruppo": null
+   },
+   {
+    "anno": 1990,
+    "artista": "Obituary",
+    "titolo": "Cause of Death",
+    "gruppo": "obituary"
+   },
+   {
+    "anno": 1990,
+    "artista": "Master",
+    "titolo": "Master",
+    "gruppo": null
+   },
+   {
+    "anno": 1990,
+    "artista": "Atrocity",
+    "titolo": "Hallucinations",
+    "gruppo": null
+   },
+   {
+    "anno": 1990,
+    "artista": "Exhorder",
+    "titolo": "Slaughter in the Vatican",
+    "gruppo": null
+   },
+   {
+    "anno": 1990,
+    "artista": "Artisti vari",
+    "titolo": "At Death’s Door",
+    "gruppo": null
+   },
+   {
+    "anno": 1990,
+    "artista": "Hellwitch",
+    "titolo": "Syzygial Miscreancy",
+    "gruppo": null
+   },
+   {
+    "anno": 1990,
+    "artista": "Overthrow",
+    "titolo": "Within Suffering",
+    "gruppo": null
+   },
+   {
+    "anno": 1991,
+    "artista": "Cynic",
+    "titolo": "Demo 1991",
+    "gruppo": "cynic"
+   },
+   {
+    "anno": 1991,
+    "artista": "Acheron",
+    "titolo": "Rites of the Black Mass (demo)",
+    "gruppo": null
+   },
+   {
+    "anno": 1991,
+    "artista": "The Guff",
+    "titolo": "Refuse to Crawl",
+    "gruppo": null
+   },
+   {
+    "anno": 1991,
+    "artista": "Skeletal Earth",
+    "titolo": "Eulogy for a Dying Fetus",
+    "gruppo": null
+   },
+   {
+    "anno": 1991,
+    "artista": "Sepultura",
+    "titolo": "Arise",
+    "gruppo": null
+   },
+   {
+    "anno": 1991,
+    "artista": "Slap of Reality",
+    "titolo": "Fletch",
+    "gruppo": null
+   },
+   {
+    "anno": 1991,
+    "artista": "Malevolent Creation",
+    "titolo": "The Ten Commandments",
+    "gruppo": "malevolent-creation"
+   },
+   {
+    "anno": 1991,
+    "artista": "Devastation",
+    "titolo": "Idolatry",
+    "gruppo": null
+   },
+   {
+    "anno": 1991,
+    "artista": "Cancer",
+    "titolo": "Death Shall Rise",
+    "gruppo": null
+   },
+   {
+    "anno": 1991,
+    "artista": "Cannibal Corpse",
+    "titolo": "Butchered at Birth",
+    "gruppo": "cannibal-corpse"
+   },
+   {
+    "anno": 1991,
+    "artista": "Loudblast",
+    "titolo": "Disincarnate",
+    "gruppo": null
+   },
+   {
+    "anno": 1991,
+    "artista": "Massacre",
+    "titolo": "From Beyond",
+    "gruppo": "massacre"
+   },
+   {
+    "anno": 1991,
+    "artista": "Atheist",
+    "titolo": "Unquestionable Presence",
+    "gruppo": "atheist"
+   },
+   {
+    "anno": 1991,
+    "artista": "Pestilence",
+    "titolo": "Testimony of the Ancients",
+    "gruppo": null
+   },
+   {
+    "anno": 1991,
+    "artista": "Gorguts",
+    "titolo": "Considered Dead",
+    "gruppo": null
+   },
+   {
+    "anno": 1991,
+    "artista": "Death",
+    "titolo": "Human",
+    "gruppo": "death"
+   },
+   {
+    "anno": 1991,
+    "artista": "Suffocation",
+    "titolo": "Effigy of the Forgotten",
+    "gruppo": null
+   },
+   {
+    "anno": 1991,
+    "artista": "Assück",
+    "titolo": "Anticapital",
+    "gruppo": null
+   },
+   {
+    "anno": 1991,
+    "artista": "Master",
+    "titolo": "On the Seventh Day God Created... Master",
+    "gruppo": null
+   },
+   {
+    "anno": 1992,
+    "artista": "Assück",
+    "titolo": "Blindspot",
+    "gruppo": null
+   },
+   {
+    "anno": 1992,
+    "artista": "Assück",
+    "titolo": "State to State",
+    "gruppo": null
+   },
+   {
+    "anno": 1992,
+    "artista": "Disincarnate",
+    "titolo": "Soul Erosion",
+    "gruppo": null
+   },
+   {
+    "anno": 1992,
+    "artista": "Hideous Corpse",
+    "titolo": "Demented",
+    "gruppo": null
+   },
+   {
+    "anno": 1992,
+    "artista": "Sepultura",
+    "titolo": "Third World Posse",
+    "gruppo": null
+   },
+   {
+    "anno": 1992,
+    "artista": "Speckmann Project",
+    "titolo": "Speckmann Project",
+    "gruppo": null
+   },
+   {
+    "anno": 1992,
+    "artista": "The Guff",
+    "titolo": "Jackass Live",
+    "gruppo": null
+   },
+   {
+    "anno": 1992,
+    "artista": "No Return",
+    "titolo": "Contamination Rises",
+    "gruppo": null
+   },
+   {
+    "anno": 1992,
+    "artista": "Acheron",
+    "titolo": "Rites of the Black Mass",
+    "gruppo": null
+   },
+   {
+    "anno": 1992,
+    "artista": "Obituary",
+    "titolo": "The End Complete",
+    "gruppo": "obituary"
+   },
+   {
+    "anno": 1992,
+    "artista": "Deicide",
+    "titolo": "Legion",
+    "gruppo": "deicide"
+   },
+   {
+    "anno": 1992,
+    "artista": "Malevolent Creation",
+    "titolo": "Retribution",
+    "gruppo": "malevolent-creation"
+   },
+   {
+    "anno": 1992,
+    "artista": "Solstice",
+    "titolo": "Solstice",
+    "gruppo": null
+   },
+   {
+    "anno": 1992,
+    "artista": "Cannibal Corpse",
+    "titolo": "Tomb of the Mutilated",
+    "gruppo": "cannibal-corpse"
+   },
+   {
+    "anno": 1993,
+    "artista": "Raped Ape",
+    "titolo": "Terminal Reality",
+    "gruppo": null
+   },
+   {
+    "anno": 1993,
+    "artista": "Skeletal Earth",
+    "titolo": "Dreighphuck",
+    "gruppo": null
+   },
+   {
+    "anno": 1993,
+    "artista": "Artisti vari",
+    "titolo": "At Death’s Door II",
+    "gruppo": null
+   },
+   {
+    "anno": 1993,
+    "artista": "Resurrection",
+    "titolo": "Embalmed Existence",
+    "gruppo": null
+   },
+   {
+    "anno": 1993,
+    "artista": "Death",
+    "titolo": "Individual Thought Patterns",
+    "gruppo": "death"
+   },
+   {
+    "anno": 1993,
+    "artista": "Cynic",
+    "titolo": "Focus",
+    "gruppo": "cynic"
+   },
+   {
+    "anno": 1993,
+    "artista": "Transmetal",
+    "titolo": "El Infierno de Dante",
+    "gruppo": null
+   },
+   {
+    "anno": 1993,
+    "artista": "Loudblast",
+    "titolo": "Sublime Dementia",
+    "gruppo": null
+   },
+   {
+    "anno": 1993,
+    "artista": "Loudblast",
+    "titolo": "Cross the Threshold",
+    "gruppo": null
+   },
+   {
+    "anno": 1993,
+    "artista": "Hellwitch",
+    "titolo": "Terraasymmetry",
+    "gruppo": null
+   },
+   {
+    "anno": 1994,
+    "artista": "Skeletal Earth",
+    "titolo": "Dē.ĕv’ṓ.lū’shŭn",
+    "gruppo": null
+   },
+   {
+    "anno": 1994,
+    "artista": "Cannibal Corpse",
+    "titolo": "The Bleeding",
+    "gruppo": "cannibal-corpse"
+   },
+   {
+    "anno": 1994,
+    "artista": "Psychotic Waltz",
+    "titolo": "Mosquito",
+    "gruppo": null
+   },
+   {
+    "anno": 1994,
+    "artista": "Obituary",
+    "titolo": "World Demise",
+    "gruppo": "obituary"
+   },
+   {
+    "anno": 1994,
+    "artista": "KMFDM",
+    "titolo": "Glory",
+    "gruppo": null
+   },
+   {
+    "anno": 1995,
+    "artista": "Jason Rawhead",
+    "titolo": "Dehumanized",
+    "gruppo": null
+   },
+   {
+    "anno": 1995,
+    "artista": "Deicide",
+    "titolo": "Once upon the Cross",
+    "gruppo": "deicide"
+   },
+   {
+    "anno": 1995,
+    "artista": "Suffocation",
+    "titolo": "Pierced from Within",
+    "gruppo": null
+   },
+   {
+    "anno": 1995,
+    "artista": "Six Feet Under",
+    "titolo": "Haunted",
+    "gruppo": "six-feet-under"
+   },
+   {
+    "anno": 1995,
+    "artista": "Internal Bleeding",
+    "titolo": "Voracious Contempt",
+    "gruppo": null
+   },
+   {
+    "anno": 1996,
+    "artista": "Sean Malone",
+    "titolo": "Cortlandt",
+    "gruppo": null
+   },
+   {
+    "anno": 1996,
+    "artista": "Transmetal",
+    "titolo": "México bárbaro",
+    "gruppo": null
+   },
+   {
+    "anno": 1996,
+    "artista": "Transmetal",
+    "titolo": "El llamado de la hembra",
+    "gruppo": null
+   },
+   {
+    "anno": 1996,
+    "artista": "Cannibal Corpse",
+    "titolo": "Vile",
+    "gruppo": "cannibal-corpse"
+   },
+   {
+    "anno": 1996,
+    "artista": "Psychotic Waltz",
+    "titolo": "Bleeding",
+    "gruppo": null
+   },
+   {
+    "anno": 1996,
+    "artista": "Monstrosity",
+    "titolo": "Millennium",
+    "gruppo": null
+   },
+   {
+    "anno": 1997,
+    "artista": "Assück",
+    "titolo": "Misery Index",
+    "gruppo": null
+   },
+   {
+    "anno": 1997,
+    "artista": "Malevolent Creation",
+    "titolo": "In Cold Blood",
+    "gruppo": "malevolent-creation"
+   },
+   {
+    "anno": 1997,
+    "artista": "Sadus",
+    "titolo": "Elements of Anger",
+    "gruppo": null
+   },
+   {
+    "anno": 1997,
+    "artista": "Deicide",
+    "titolo": "Serpents of the Light",
+    "gruppo": "deicide"
+   },
+   {
+    "anno": 1998,
+    "artista": "Suffocation",
+    "titolo": "Despise the Sun",
+    "gruppo": null
+   },
+   {
+    "anno": 1998,
+    "artista": "KMFDM",
+    "titolo": "Agogo",
+    "gruppo": null
+   },
+   {
+    "anno": 2003,
+    "artista": "Gordian Knot",
+    "titolo": "Emergent",
+    "gruppo": null
+   },
+   {
+    "anno": 2005,
+    "artista": "Obituary",
+    "titolo": "Frozen in Time",
+    "gruppo": "obituary"
+   }
+  ]
+ }
+}
