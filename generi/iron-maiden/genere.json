@@ -1,0 +1,24 @@
+{
+ "id": "iron-maiden",
+ "tipo": "focus",
+ "titolo_di_lavoro": "Running Free",
+ "perimetro": "Gli Iron Maiden, da Leyton (1975) alla pausa dai tour (2026)",
+ "raccolti_il": "2026-12-23",
+ "riusa": [
+  {
+   "genere": "nwobhm",
+   "gruppo": "iron-maiden",
+   "salta": [
+    "canone"
+   ]
+  }
+ ],
+ "nota": "Qui ci sono solo i dati che la scena non ha: gli album, i dischi dal vivo e i singoli dal 1985 in poi, gli eventi della band, le liste di dischi e canzoni e le durate dei brani di sei album (altre.json, brani). Il resto si riprende da nwobhm con \"riusa\".",
+ "scena": {
+  "id": "nwobhm",
+  "pagina": "nwobhm/",
+  "titolo": "Chitarre di cartone",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/nwobhm/iron-maiden/."
+ },
+ "foto": "Le foto stanno in foto/iron-maiden/ (copie ridotte da Wikimedia Commons, solo licenze libere); autore, licenza e pagina in altre.json (foto). Vanno sempre mostrate con il credito."
+}

@@ -1,0 +1,435 @@
+{
+ "brani": [
+  {
+   "uscita": "iron-maiden-iron-maiden-1980",
+   "n": 1,
+   "titolo": "Prowler",
+   "secondi": 236,
+   "fonti": "wp-iron-maiden-album"
+  },
+  {
+   "uscita": "iron-maiden-iron-maiden-1980",
+   "n": 2,
+   "titolo": "Remember Tomorrow",
+   "secondi": 330,
+   "fonti": "wp-iron-maiden-album"
+  },
+  {
+   "uscita": "iron-maiden-iron-maiden-1980",
+   "n": 3,
+   "titolo": "Running Free",
+   "secondi": 202,
+   "fonti": "wp-iron-maiden-album",
+   "nota": "Il primo singolo, uscito due mesi prima dell’album."
+  },
+  {
+   "uscita": "iron-maiden-iron-maiden-1980",
+   "n": 4,
+   "titolo": "Phantom of the Opera",
+   "secondi": 422,
+   "fonti": "wp-iron-maiden-album"
+  },
+  {
+   "uscita": "iron-maiden-iron-maiden-1980",
+   "n": 5,
+   "titolo": "Transylvania",
+   "secondi": 249,
+   "fonti": "wp-iron-maiden-album",
+   "strumentale": true
+  },
+  {
+   "uscita": "iron-maiden-iron-maiden-1980",
+   "n": 6,
+   "titolo": "Strange World",
+   "secondi": 343,
+   "fonti": "wp-iron-maiden-album"
+  },
+  {
+   "uscita": "iron-maiden-iron-maiden-1980",
+   "n": 7,
+   "titolo": "Charlotte the Harlot",
+   "secondi": 254,
+   "fonti": "wp-iron-maiden-album"
+  },
+  {
+   "uscita": "iron-maiden-iron-maiden-1980",
+   "n": 8,
+   "titolo": "Iron Maiden",
+   "secondi": 223,
+   "fonti": "wp-iron-maiden-album"
+  },
+  {
+   "uscita": "iron-maiden-the-number-of-the-beast-1982",
+   "n": 1,
+   "titolo": "Invaders",
+   "secondi": 200,
+   "fonti": "wp-number"
+  },
+  {
+   "uscita": "iron-maiden-the-number-of-the-beast-1982",
+   "n": 2,
+   "titolo": "Children of the Damned",
+   "secondi": 274,
+   "fonti": "wp-number"
+  },
+  {
+   "uscita": "iron-maiden-the-number-of-the-beast-1982",
+   "n": 3,
+   "titolo": "The Prisoner",
+   "secondi": 363,
+   "fonti": "wp-number"
+  },
+  {
+   "uscita": "iron-maiden-the-number-of-the-beast-1982",
+   "n": 4,
+   "titolo": "22 Acacia Avenue",
+   "secondi": 394,
+   "fonti": "wp-number"
+  },
+  {
+   "uscita": "iron-maiden-the-number-of-the-beast-1982",
+   "n": 5,
+   "titolo": "The Number of the Beast",
+   "secondi": 265,
+   "fonti": "wp-number"
+  },
+  {
+   "uscita": "iron-maiden-the-number-of-the-beast-1982",
+   "n": 6,
+   "titolo": "Run to the Hills",
+   "secondi": 230,
+   "fonti": "wp-number"
+  },
+  {
+   "uscita": "iron-maiden-the-number-of-the-beast-1982",
+   "n": 7,
+   "titolo": "Gangland",
+   "secondi": 226,
+   "fonti": "wp-number"
+  },
+  {
+   "uscita": "iron-maiden-the-number-of-the-beast-1982",
+   "n": 8,
+   "titolo": "Hallowed Be Thy Name",
+   "secondi": 428,
+   "fonti": "wp-number"
+  },
+  {
+   "uscita": "iron-maiden-powerslave-1984",
+   "n": 1,
+   "titolo": "Aces High",
+   "secondi": 271,
+   "fonti": "wp-powerslave"
+  },
+  {
+   "uscita": "iron-maiden-powerslave-1984",
+   "n": 2,
+   "titolo": "2 Minutes to Midnight",
+   "secondi": 364,
+   "fonti": "wp-powerslave"
+  },
+  {
+   "uscita": "iron-maiden-powerslave-1984",
+   "n": 3,
+   "titolo": "Losfer Words (Big ’Orra)",
+   "secondi": 255,
+   "fonti": "wp-powerslave",
+   "strumentale": true
+  },
+  {
+   "uscita": "iron-maiden-powerslave-1984",
+   "n": 4,
+   "titolo": "Flash of the Blade",
+   "secondi": 245,
+   "fonti": "wp-powerslave"
+  },
+  {
+   "uscita": "iron-maiden-powerslave-1984",
+   "n": 5,
+   "titolo": "The Duellists",
+   "secondi": 378,
+   "fonti": "wp-powerslave"
+  },
+  {
+   "uscita": "iron-maiden-powerslave-1984",
+   "n": 6,
+   "titolo": "Back in the Village",
+   "secondi": 302,
+   "fonti": "wp-powerslave"
+  },
+  {
+   "uscita": "iron-maiden-powerslave-1984",
+   "n": 7,
+   "titolo": "Powerslave",
+   "secondi": 432,
+   "fonti": "wp-powerslave"
+  },
+  {
+   "uscita": "iron-maiden-powerslave-1984",
+   "n": 8,
+   "titolo": "Rime of the Ancient Mariner",
+   "secondi": 825,
+   "fonti": "wp-powerslave",
+   "nota": "Dal poema di Samuel Taylor Coleridge. Per trentun anni è la loro canzone più lunga."
+  },
+  {
+   "uscita": "iron-maiden-seventh-son-of-a-seventh-son-1988",
+   "n": 1,
+   "titolo": "Moonchild",
+   "secondi": 338,
+   "fonti": "wp-seventh-son"
+  },
+  {
+   "uscita": "iron-maiden-seventh-son-of-a-seventh-son-1988",
+   "n": 2,
+   "titolo": "Infinite Dreams",
+   "secondi": 368,
+   "fonti": "wp-seventh-son"
+  },
+  {
+   "uscita": "iron-maiden-seventh-son-of-a-seventh-son-1988",
+   "n": 3,
+   "titolo": "Can I Play with Madness",
+   "secondi": 210,
+   "fonti": "wp-seventh-son"
+  },
+  {
+   "uscita": "iron-maiden-seventh-son-of-a-seventh-son-1988",
+   "n": 4,
+   "titolo": "The Evil That Men Do",
+   "secondi": 273,
+   "fonti": "wp-seventh-son"
+  },
+  {
+   "uscita": "iron-maiden-seventh-son-of-a-seventh-son-1988",
+   "n": 5,
+   "titolo": "Seventh Son of a Seventh Son",
+   "secondi": 592,
+   "fonti": "wp-seventh-son"
+  },
+  {
+   "uscita": "iron-maiden-seventh-son-of-a-seventh-son-1988",
+   "n": 6,
+   "titolo": "The Prophecy",
+   "secondi": 304,
+   "fonti": "wp-seventh-son"
+  },
+  {
+   "uscita": "iron-maiden-seventh-son-of-a-seventh-son-1988",
+   "n": 7,
+   "titolo": "The Clairvoyant",
+   "secondi": 266,
+   "fonti": "wp-seventh-son"
+  },
+  {
+   "uscita": "iron-maiden-seventh-son-of-a-seventh-son-1988",
+   "n": 8,
+   "titolo": "Only the Good Die Young",
+   "secondi": 280,
+   "fonti": "wp-seventh-son"
+  },
+  {
+   "uscita": "iron-maiden-brave-new-world-2000",
+   "n": 1,
+   "titolo": "The Wicker Man",
+   "secondi": 275,
+   "fonti": "wp-brave"
+  },
+  {
+   "uscita": "iron-maiden-brave-new-world-2000",
+   "n": 2,
+   "titolo": "Ghost of the Navigator",
+   "secondi": 410,
+   "fonti": "wp-brave"
+  },
+  {
+   "uscita": "iron-maiden-brave-new-world-2000",
+   "n": 3,
+   "titolo": "Brave New World",
+   "secondi": 378,
+   "fonti": "wp-brave"
+  },
+  {
+   "uscita": "iron-maiden-brave-new-world-2000",
+   "n": 4,
+   "titolo": "Blood Brothers",
+   "secondi": 434,
+   "fonti": "wp-brave"
+  },
+  {
+   "uscita": "iron-maiden-brave-new-world-2000",
+   "n": 5,
+   "titolo": "The Mercenary",
+   "secondi": 282,
+   "fonti": "wp-brave"
+  },
+  {
+   "uscita": "iron-maiden-brave-new-world-2000",
+   "n": 6,
+   "titolo": "Dream of Mirrors",
+   "secondi": 561,
+   "fonti": "wp-brave"
+  },
+  {
+   "uscita": "iron-maiden-brave-new-world-2000",
+   "n": 7,
+   "titolo": "The Fallen Angel",
+   "secondi": 240,
+   "fonti": "wp-brave"
+  },
+  {
+   "uscita": "iron-maiden-brave-new-world-2000",
+   "n": 8,
+   "titolo": "The Nomad",
+   "secondi": 546,
+   "fonti": "wp-brave"
+  },
+  {
+   "uscita": "iron-maiden-brave-new-world-2000",
+   "n": 9,
+   "titolo": "Out of the Silent Planet",
+   "secondi": 385,
+   "fonti": "wp-brave"
+  },
+  {
+   "uscita": "iron-maiden-brave-new-world-2000",
+   "n": 10,
+   "titolo": "The Thin Line Between Love & Hate",
+   "secondi": 506,
+   "fonti": "wp-brave"
+  },
+  {
+   "uscita": "iron-maiden-the-book-of-souls-2015",
+   "n": 1,
+   "titolo": "If Eternity Should Fail",
+   "secondi": 508,
+   "fonti": "wp-book-of-souls",
+   "suite": 1
+  },
+  {
+   "uscita": "iron-maiden-the-book-of-souls-2015",
+   "n": 2,
+   "titolo": "Speed of Light",
+   "secondi": 301,
+   "fonti": "wp-book-of-souls",
+   "suite": 1
+  },
+  {
+   "uscita": "iron-maiden-the-book-of-souls-2015",
+   "n": 3,
+   "titolo": "The Great Unknown",
+   "secondi": 397,
+   "fonti": "wp-book-of-souls",
+   "suite": 1
+  },
+  {
+   "uscita": "iron-maiden-the-book-of-souls-2015",
+   "n": 4,
+   "titolo": "The Red and the Black",
+   "secondi": 813,
+   "fonti": "wp-book-of-souls",
+   "suite": 1
+  },
+  {
+   "uscita": "iron-maiden-the-book-of-souls-2015",
+   "n": 5,
+   "titolo": "When the River Runs Deep",
+   "secondi": 352,
+   "fonti": "wp-book-of-souls",
+   "suite": 1
+  },
+  {
+   "uscita": "iron-maiden-the-book-of-souls-2015",
+   "n": 6,
+   "titolo": "The Book of Souls",
+   "secondi": 627,
+   "fonti": "wp-book-of-souls",
+   "suite": 1
+  },
+  {
+   "uscita": "iron-maiden-the-book-of-souls-2015",
+   "n": 7,
+   "titolo": "Death or Glory",
+   "secondi": 313,
+   "fonti": "wp-book-of-souls",
+   "suite": 2
+  },
+  {
+   "uscita": "iron-maiden-the-book-of-souls-2015",
+   "n": 8,
+   "titolo": "Shadows of the Valley",
+   "secondi": 452,
+   "fonti": "wp-book-of-souls",
+   "suite": 2
+  },
+  {
+   "uscita": "iron-maiden-the-book-of-souls-2015",
+   "n": 9,
+   "titolo": "Tears of a Clown",
+   "secondi": 299,
+   "fonti": "wp-book-of-souls",
+   "suite": 2
+  },
+  {
+   "uscita": "iron-maiden-the-book-of-souls-2015",
+   "n": 10,
+   "titolo": "The Man of Sorrows",
+   "secondi": 388,
+   "fonti": "wp-book-of-souls",
+   "suite": 2
+  },
+  {
+   "uscita": "iron-maiden-the-book-of-souls-2015",
+   "n": 11,
+   "titolo": "Empire of the Clouds",
+   "secondi": 1081,
+   "fonti": "wp-book-of-souls",
+   "suite": 2,
+   "nota": "Il disastro del dirigibile R101, nel 1930. L’ha scritta Dickinson, che suona il pianoforte. È la più lunga di tutte."
+  }
+ ],
+ "foto": [
+  {
+   "id": "manchester-dianno-1980",
+   "file": "manchester-dianno-1980.jpg",
+   "didascalia": "Paul Di’Anno al microfono e Steve Harris al basso, Manchester Apollo, 1980",
+   "data": "1980",
+   "luogo": "Manchester Apollo",
+   "autore": "Harry Potts",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:IRON_MAIDEN_-_Manchester_Apollo_-_1980.jpg",
+   "larghezza": 944,
+   "altezza": 1280,
+   "consultata": "2026-12-23"
+  },
+  {
+   "id": "manchester-harris-1980",
+   "file": "manchester-harris-1980.jpg",
+   "didascalia": "Steve Harris, basso e fondatore, Manchester Apollo, 1980",
+   "data": "1980",
+   "luogo": "Manchester Apollo",
+   "autore": "Harry Potts",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Iron_Maiden%2C_Steve_Harris_-_Manchester_Apollo_-_1980.jpg",
+   "larghezza": 1280,
+   "altezza": 780,
+   "consultata": "2026-12-23"
+  },
+  {
+   "id": "manchester-trio-1980",
+   "file": "manchester-trio-1980.jpg",
+   "didascalia": "Da sinistra Dave Murray, Steve Harris e Adrian Smith, Manchester Apollo, 30 novembre 1980",
+   "data": "1980-11-30",
+   "luogo": "Manchester Apollo",
+   "autore": "Harry Potts",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:IRON_MAIDEN_-_Steve_Harris_Adrian_Smith_%26_Dave_Murray_-_Manchester_Apollo_-_1980.jpg",
+   "larghezza": 1280,
+   "altezza": 919,
+   "consultata": "2026-12-23"
+  }
+ ]
+}
