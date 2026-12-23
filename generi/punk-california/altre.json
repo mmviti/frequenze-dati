@@ -1,0 +1,93 @@
+{
+ "durate": [
+  {
+   "artista": "Black Flag",
+   "gruppo": "black-flag",
+   "titolo": "Nervous Breakdown",
+   "anno": 1979,
+   "canzoni": 4,
+   "secondi": 313,
+   "fonti": [
+    "wp-nervous-breakdown"
+   ]
+  },
+  {
+   "artista": "Circle Jerks",
+   "gruppo": "circle-jerks",
+   "titolo": "Group Sex",
+   "anno": 1980,
+   "canzoni": 14,
+   "secondi": 925,
+   "fonti": [
+    "wp-group-sex"
+   ]
+  },
+  {
+   "artista": "Black Flag",
+   "gruppo": "black-flag",
+   "titolo": "Damaged",
+   "anno": 1981,
+   "canzoni": 15,
+   "secondi": 2098,
+   "fonti": [
+    "wp-damaged"
+   ]
+  },
+  {
+   "artista": "Bad Religion",
+   "gruppo": "bad-religion",
+   "titolo": "How Could Hell Be Any Worse?",
+   "anno": 1982,
+   "canzoni": 14,
+   "secondi": 1780,
+   "fonti": [
+    "wp-how-could-hell"
+   ]
+  },
+  {
+   "artista": "Descendents",
+   "gruppo": "descendents",
+   "titolo": "Milo Goes to College",
+   "anno": 1982,
+   "canzoni": 15,
+   "secondi": 1330,
+   "fonti": [
+    "wp-milo"
+   ]
+  },
+  {
+   "artista": "Bad Religion",
+   "gruppo": "bad-religion",
+   "titolo": "Suffer",
+   "anno": 1988,
+   "canzoni": 15,
+   "secondi": 1567,
+   "fonti": [
+    "wp-suffer"
+   ]
+  },
+  {
+   "artista": "The Offspring",
+   "gruppo": "the-offspring",
+   "titolo": "Smash",
+   "anno": 1994,
+   "canzoni": 14,
+   "secondi": 2331,
+   "fonti": [
+    "wp-smash"
+   ]
+  },
+  {
+   "artista": "Blink-182",
+   "gruppo": "blink-182",
+   "titolo": "Enema of the State",
+   "anno": 1999,
+   "canzoni": 12,
+   "secondi": 2117,
+   "fonti": [
+    "wp-enema"
+   ]
+  }
+ ],
+ "nota_durate": "Per Smash i minuti finali di silenzio e la traccia nascosta non sono contati."
+}
