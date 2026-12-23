@@ -387,5 +387,49 @@
    "suite": 2,
    "nota": "Il disastro del dirigibile R101, nel 1930. L’ha scritta Dickinson, che suona il pianoforte. È la più lunga di tutte."
   }
+ ],
+ "foto": [
+  {
+   "id": "manchester-dianno-1980",
+   "file": "manchester-dianno-1980.jpg",
+   "didascalia": "Paul Di’Anno al microfono e Steve Harris al basso, Manchester Apollo, 1980",
+   "data": "1980",
+   "luogo": "Manchester Apollo",
+   "autore": "Harry Potts",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:IRON_MAIDEN_-_Manchester_Apollo_-_1980.jpg",
+   "larghezza": 944,
+   "altezza": 1280,
+   "consultata": "2026-12-23"
+  },
+  {
+   "id": "manchester-harris-1980",
+   "file": "manchester-harris-1980.jpg",
+   "didascalia": "Steve Harris, basso e fondatore, Manchester Apollo, 1980",
+   "data": "1980",
+   "luogo": "Manchester Apollo",
+   "autore": "Harry Potts",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Iron_Maiden%2C_Steve_Harris_-_Manchester_Apollo_-_1980.jpg",
+   "larghezza": 1280,
+   "altezza": 780,
+   "consultata": "2026-12-23"
+  },
+  {
+   "id": "manchester-trio-1980",
+   "file": "manchester-trio-1980.jpg",
+   "didascalia": "Da sinistra Dave Murray, Steve Harris e Adrian Smith, Manchester Apollo, 30 novembre 1980",
+   "data": "1980-11-30",
+   "luogo": "Manchester Apollo",
+   "autore": "Harry Potts",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:IRON_MAIDEN_-_Steve_Harris_Adrian_Smith_%26_Dave_Murray_-_Manchester_Apollo_-_1980.jpg",
+   "larghezza": 1280,
+   "altezza": 919,
+   "consultata": "2026-12-23"
+  }
  ]
 }

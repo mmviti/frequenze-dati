@@ -476,5 +476,49 @@
    "secondi": 168,
    "fonti": "wp-ace"
   }
- }
+ },
+ "foto": [
+  {
+   "id": "port-talbot-1982",
+   "file": "port-talbot-1982.jpg",
+   "didascalia": "Lemmy al microfono e Eddie Clarke alla chitarra, Port Talbot, Galles, 1982",
+   "data": "1982",
+   "luogo": "Port Talbot",
+   "autore": "Andrew King",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Motorhead_Port_Talbot_1982.jpg",
+   "larghezza": 1280,
+   "altezza": 839,
+   "consultata": "2026-12-23"
+  },
+  {
+   "id": "ritratto-1988",
+   "file": "ritratto-1988.jpg",
+   "didascalia": "Da sinistra Würzel, Phil Taylor, Lemmy e Phil Campbell in una foto promozionale del 1988",
+   "data": "1988",
+   "luogo": "",
+   "autore": "GWR Records",
+   "licenza": "pubblico dominio negli Stati Uniti",
+   "licenza_url": "https://commons.wikimedia.org/wiki/Template:PD-US-1978-89",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mot%C3%B6rhead_%281988_Publicity_Photo%29.jpg",
+   "larghezza": 861,
+   "altezza": 558,
+   "consultata": "2026-12-23"
+  },
+  {
+   "id": "helsinki-2011",
+   "file": "helsinki-2011.jpg",
+   "didascalia": "Mikkey Dee alla batteria, Kaapelitehdas, Helsinki, 18 dicembre 2011",
+   "data": "2011-12-18",
+   "luogo": "Kaapelitehdas, Helsinki",
+   "autore": "Adrián Pérez",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mot%C3%B6rhead_%40_Kaapelitehdas%2C_2011-12-18_%289047667577%29.jpg",
+   "larghezza": 1280,
+   "altezza": 1280,
+   "consultata": "2026-12-23"
+  }
+ ]
 }
