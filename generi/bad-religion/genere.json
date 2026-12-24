@@ -1,0 +1,24 @@
+{
+ "id": "bad-religion",
+ "tipo": "focus",
+ "titolo_di_lavoro": "American Jesus",
+ "perimetro": "I Bad Religion, dal liceo di Woodland Hills (1980) a oggi",
+ "raccolti_il": "2026-12-23",
+ "riusa": [
+  {
+   "genere": "punk-california",
+   "gruppo": "bad-religion",
+   "salta": [
+    "canone"
+   ]
+  }
+ ],
+ "nota": "Qui ci sono solo i dati che la scena non ha: gli album dal 2004 in poi, dischi dal vivo, raccolte e singoli, gli eventi della band, le liste di dischi e canzoni e le durate dei brani di sei album (altre.json, brani). Il resto si riprende da punk-california con \"riusa\".",
+ "scena": {
+  "id": "punksocal",
+  "pagina": "punk-california/",
+  "titolo": "Piscine vuote",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/punk-california/bad-religion/."
+ },
+ "foto": "Le foto stanno in foto/bad-religion/ (copie ridotte da Wikimedia Commons, solo licenze libere); autore, licenza e pagina in altre.json (foto). Vanno sempre mostrate con il credito."
+}
