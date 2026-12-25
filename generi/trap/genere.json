@@ -1,8 +1,8 @@
 {
  "id": "trap",
- "titolo_di_lavoro": "(da decidere)",
+ "titolo": "Otto zero otto",
  "perimetro": "La trap di Atlanta negli anni 2000: da I'm Serious di T.I. (2001) a Flockaveli di Waka Flocka Flame (2010)",
- "raccolti_il": "2026-12-06/07",
+ "raccolti_il": "2026-12-06/07, completati il 2026-12-25",
  "nota": "Ogni valore ha la sua fonte. Picchi USA dalle discografie e pagine degli album su Wikipedia in inglese, che citano Billboard (billboard.com non si apre da qui). Certificazioni: campo 'riaa' come su Wikipedia, campo 'riaa_db' controllato sul database RIAA con la data dell'ultima certificazione (null = non trovata nella ricerca). I campi 'discordanza' e 'verifica' segnalano fonti in disaccordo e dati da ricontrollare.",
  "genere": {
   "origine_del_nome": "Dal termine di Atlanta 'trap house', la casa dove si spaccia droga; riferimenti nei testi dal 1991, suono moderno dal 1999 secondo Wikipedia.",
