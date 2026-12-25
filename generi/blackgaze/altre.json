@@ -1,0 +1,659 @@
+{
+ "brani": {
+  "nota": "Durata di ogni brano, disco per disco.",
+  "righe": [
+   {
+    "uscita": "weakling-dead-as-dreams-2000",
+    "gruppo": "weakling",
+    "disco": "Dead as Dreams",
+    "anno": 2000,
+    "n": 1,
+    "titolo": "Cut Their Grain and Place Fire Therein",
+    "secondi": 628,
+    "fonti": [
+     "wp-dead-as-dreams"
+    ]
+   },
+   {
+    "uscita": "weakling-dead-as-dreams-2000",
+    "gruppo": "weakling",
+    "disco": "Dead as Dreams",
+    "anno": 2000,
+    "n": 2,
+    "titolo": "Dead as Dreams",
+    "secondi": 1239,
+    "fonti": [
+     "wp-dead-as-dreams"
+    ]
+   },
+   {
+    "uscita": "weakling-dead-as-dreams-2000",
+    "gruppo": "weakling",
+    "disco": "Dead as Dreams",
+    "anno": 2000,
+    "n": 3,
+    "titolo": "This Entire Fucking Battlefield",
+    "secondi": 887,
+    "fonti": [
+     "wp-dead-as-dreams"
+    ]
+   },
+   {
+    "uscita": "weakling-dead-as-dreams-2000",
+    "gruppo": "weakling",
+    "disco": "Dead as Dreams",
+    "anno": 2000,
+    "n": 4,
+    "titolo": "No One Can Be Called as a Man While He’ll Die",
+    "secondi": 789,
+    "fonti": [
+     "wp-dead-as-dreams"
+    ]
+   },
+   {
+    "uscita": "weakling-dead-as-dreams-2000",
+    "gruppo": "weakling",
+    "disco": "Dead as Dreams",
+    "anno": 2000,
+    "n": 5,
+    "titolo": "Desasters in the Sun",
+    "secondi": 1025,
+    "fonti": [
+     "wp-dead-as-dreams"
+    ]
+   },
+   {
+    "uscita": "deafheaven-roads-to-judah-2011",
+    "gruppo": "deafheaven",
+    "disco": "Roads to Judah",
+    "anno": 2011,
+    "n": 1,
+    "titolo": "Violet",
+    "secondi": 739,
+    "fonti": [
+     "wp-roads"
+    ]
+   },
+   {
+    "uscita": "deafheaven-roads-to-judah-2011",
+    "gruppo": "deafheaven",
+    "disco": "Roads to Judah",
+    "anno": 2011,
+    "n": 2,
+    "titolo": "Language Games",
+    "secondi": 406,
+    "fonti": [
+     "wp-roads"
+    ]
+   },
+   {
+    "uscita": "deafheaven-roads-to-judah-2011",
+    "gruppo": "deafheaven",
+    "disco": "Roads to Judah",
+    "anno": 2011,
+    "n": 3,
+    "titolo": "Unrequited",
+    "secondi": 571,
+    "fonti": [
+     "wp-roads"
+    ]
+   },
+   {
+    "uscita": "deafheaven-roads-to-judah-2011",
+    "gruppo": "deafheaven",
+    "disco": "Roads to Judah",
+    "anno": 2011,
+    "n": 4,
+    "titolo": "Tunnel of Trees",
+    "secondi": 585,
+    "fonti": [
+     "wp-roads"
+    ]
+   },
+   {
+    "uscita": "deafheaven-sunbather-2013",
+    "gruppo": "deafheaven",
+    "disco": "Sunbather",
+    "anno": 2013,
+    "n": 1,
+    "titolo": "Dream House",
+    "secondi": 555,
+    "fonti": [
+     "wp-sunbather"
+    ]
+   },
+   {
+    "uscita": "deafheaven-sunbather-2013",
+    "gruppo": "deafheaven",
+    "disco": "Sunbather",
+    "anno": 2013,
+    "n": 2,
+    "titolo": "Irresistible",
+    "secondi": 193,
+    "fonti": [
+     "wp-sunbather"
+    ]
+   },
+   {
+    "uscita": "deafheaven-sunbather-2013",
+    "gruppo": "deafheaven",
+    "disco": "Sunbather",
+    "anno": 2013,
+    "n": 3,
+    "titolo": "Sunbather",
+    "secondi": 617,
+    "fonti": [
+     "wp-sunbather"
+    ]
+   },
+   {
+    "uscita": "deafheaven-sunbather-2013",
+    "gruppo": "deafheaven",
+    "disco": "Sunbather",
+    "anno": 2013,
+    "n": 4,
+    "titolo": "Please Remember",
+    "secondi": 386,
+    "fonti": [
+     "wp-sunbather"
+    ]
+   },
+   {
+    "uscita": "deafheaven-sunbather-2013",
+    "gruppo": "deafheaven",
+    "disco": "Sunbather",
+    "anno": 2013,
+    "n": 5,
+    "titolo": "Vertigo",
+    "secondi": 877,
+    "fonti": [
+     "wp-sunbather"
+    ]
+   },
+   {
+    "uscita": "deafheaven-sunbather-2013",
+    "gruppo": "deafheaven",
+    "disco": "Sunbather",
+    "anno": 2013,
+    "n": 6,
+    "titolo": "Windows",
+    "secondi": 283,
+    "fonti": [
+     "wp-sunbather"
+    ]
+   },
+   {
+    "uscita": "deafheaven-sunbather-2013",
+    "gruppo": "deafheaven",
+    "disco": "Sunbather",
+    "anno": 2013,
+    "n": 7,
+    "titolo": "The Pecan Tree",
+    "secondi": 687,
+    "fonti": [
+     "wp-sunbather"
+    ]
+   },
+   {
+    "uscita": "deafheaven-new-bermuda-2015",
+    "gruppo": "deafheaven",
+    "disco": "New Bermuda",
+    "anno": 2015,
+    "n": 1,
+    "titolo": "Brought to the Water",
+    "secondi": 517,
+    "fonti": [
+     "wp-new-bermuda"
+    ]
+   },
+   {
+    "uscita": "deafheaven-new-bermuda-2015",
+    "gruppo": "deafheaven",
+    "disco": "New Bermuda",
+    "anno": 2015,
+    "n": 2,
+    "titolo": "Luna",
+    "secondi": 614,
+    "fonti": [
+     "wp-new-bermuda"
+    ]
+   },
+   {
+    "uscita": "deafheaven-new-bermuda-2015",
+    "gruppo": "deafheaven",
+    "disco": "New Bermuda",
+    "anno": 2015,
+    "n": 3,
+    "titolo": "Baby Blue",
+    "secondi": 606,
+    "fonti": [
+     "wp-new-bermuda"
+    ]
+   },
+   {
+    "uscita": "deafheaven-new-bermuda-2015",
+    "gruppo": "deafheaven",
+    "disco": "New Bermuda",
+    "anno": 2015,
+    "n": 4,
+    "titolo": "Come Back",
+    "secondi": 556,
+    "fonti": [
+     "wp-new-bermuda"
+    ]
+   },
+   {
+    "uscita": "deafheaven-new-bermuda-2015",
+    "gruppo": "deafheaven",
+    "disco": "New Bermuda",
+    "anno": 2015,
+    "n": 5,
+    "titolo": "Gifts for the Earth",
+    "secondi": 502,
+    "fonti": [
+     "wp-new-bermuda"
+    ]
+   },
+   {
+    "uscita": "deafheaven-ordinary-corrupt-human-love-2018",
+    "gruppo": "deafheaven",
+    "disco": "Ordinary Corrupt Human Love",
+    "anno": 2018,
+    "n": 1,
+    "titolo": "You Without End",
+    "secondi": 456,
+    "fonti": [
+     "wp-ordinary"
+    ]
+   },
+   {
+    "uscita": "deafheaven-ordinary-corrupt-human-love-2018",
+    "gruppo": "deafheaven",
+    "disco": "Ordinary Corrupt Human Love",
+    "anno": 2018,
+    "n": 2,
+    "titolo": "Honeycomb",
+    "secondi": 664,
+    "fonti": [
+     "wp-ordinary"
+    ]
+   },
+   {
+    "uscita": "deafheaven-ordinary-corrupt-human-love-2018",
+    "gruppo": "deafheaven",
+    "disco": "Ordinary Corrupt Human Love",
+    "anno": 2018,
+    "n": 3,
+    "titolo": "Canary Yellow",
+    "secondi": 737,
+    "fonti": [
+     "wp-ordinary"
+    ]
+   },
+   {
+    "uscita": "deafheaven-ordinary-corrupt-human-love-2018",
+    "gruppo": "deafheaven",
+    "disco": "Ordinary Corrupt Human Love",
+    "anno": 2018,
+    "n": 4,
+    "titolo": "Near",
+    "secondi": 328,
+    "fonti": [
+     "wp-ordinary"
+    ]
+   },
+   {
+    "uscita": "deafheaven-ordinary-corrupt-human-love-2018",
+    "gruppo": "deafheaven",
+    "disco": "Ordinary Corrupt Human Love",
+    "anno": 2018,
+    "n": 5,
+    "titolo": "Glint",
+    "secondi": 657,
+    "fonti": [
+     "wp-ordinary"
+    ]
+   },
+   {
+    "uscita": "deafheaven-ordinary-corrupt-human-love-2018",
+    "gruppo": "deafheaven",
+    "disco": "Ordinary Corrupt Human Love",
+    "anno": 2018,
+    "n": 6,
+    "titolo": "Night People",
+    "secondi": 247,
+    "fonti": [
+     "wp-ordinary"
+    ]
+   },
+   {
+    "uscita": "deafheaven-ordinary-corrupt-human-love-2018",
+    "gruppo": "deafheaven",
+    "disco": "Ordinary Corrupt Human Love",
+    "anno": 2018,
+    "n": 7,
+    "titolo": "Worthless Animal",
+    "secondi": 607,
+    "fonti": [
+     "wp-ordinary"
+    ]
+   },
+   {
+    "uscita": "deafheaven-infinite-granite-2021",
+    "gruppo": "deafheaven",
+    "disco": "Infinite Granite",
+    "anno": 2021,
+    "n": 1,
+    "titolo": "Shellstar",
+    "secondi": 366,
+    "fonti": [
+     "wp-granite"
+    ]
+   },
+   {
+    "uscita": "deafheaven-infinite-granite-2021",
+    "gruppo": "deafheaven",
+    "disco": "Infinite Granite",
+    "anno": 2021,
+    "n": 2,
+    "titolo": "In Blur",
+    "secondi": 329,
+    "fonti": [
+     "wp-granite"
+    ]
+   },
+   {
+    "uscita": "deafheaven-infinite-granite-2021",
+    "gruppo": "deafheaven",
+    "disco": "Infinite Granite",
+    "anno": 2021,
+    "n": 3,
+    "titolo": "Great Mass of Color",
+    "secondi": 360,
+    "fonti": [
+     "wp-granite"
+    ]
+   },
+   {
+    "uscita": "deafheaven-infinite-granite-2021",
+    "gruppo": "deafheaven",
+    "disco": "Infinite Granite",
+    "anno": 2021,
+    "n": 4,
+    "titolo": "Neptune Raining Diamonds",
+    "secondi": 185,
+    "fonti": [
+     "wp-granite"
+    ]
+   },
+   {
+    "uscita": "deafheaven-infinite-granite-2021",
+    "gruppo": "deafheaven",
+    "disco": "Infinite Granite",
+    "anno": 2021,
+    "n": 5,
+    "titolo": "Lament for Wasps",
+    "secondi": 428,
+    "fonti": [
+     "wp-granite"
+    ]
+   },
+   {
+    "uscita": "deafheaven-infinite-granite-2021",
+    "gruppo": "deafheaven",
+    "disco": "Infinite Granite",
+    "anno": 2021,
+    "n": 6,
+    "titolo": "Villain",
+    "secondi": 341,
+    "fonti": [
+     "wp-granite"
+    ]
+   },
+   {
+    "uscita": "deafheaven-infinite-granite-2021",
+    "gruppo": "deafheaven",
+    "disco": "Infinite Granite",
+    "anno": 2021,
+    "n": 7,
+    "titolo": "The Gnashing",
+    "secondi": 334,
+    "fonti": [
+     "wp-granite"
+    ]
+   },
+   {
+    "uscita": "deafheaven-infinite-granite-2021",
+    "gruppo": "deafheaven",
+    "disco": "Infinite Granite",
+    "anno": 2021,
+    "n": 8,
+    "titolo": "Other Language",
+    "secondi": 370,
+    "fonti": [
+     "wp-granite"
+    ]
+   },
+   {
+    "uscita": "deafheaven-infinite-granite-2021",
+    "gruppo": "deafheaven",
+    "disco": "Infinite Granite",
+    "anno": 2021,
+    "n": 9,
+    "titolo": "Mombasa",
+    "secondi": 497,
+    "fonti": [
+     "wp-granite"
+    ]
+   },
+   {
+    "uscita": "deafheaven-lonely-people-with-power-2025",
+    "gruppo": "deafheaven",
+    "disco": "Lonely People with Power",
+    "anno": 2025,
+    "n": 1,
+    "titolo": "Incidental I",
+    "secondi": 56,
+    "fonti": [
+     "wp-lonely"
+    ]
+   },
+   {
+    "uscita": "deafheaven-lonely-people-with-power-2025",
+    "gruppo": "deafheaven",
+    "disco": "Lonely People with Power",
+    "anno": 2025,
+    "n": 2,
+    "titolo": "Doberman",
+    "secondi": 394,
+    "fonti": [
+     "wp-lonely"
+    ]
+   },
+   {
+    "uscita": "deafheaven-lonely-people-with-power-2025",
+    "gruppo": "deafheaven",
+    "disco": "Lonely People with Power",
+    "anno": 2025,
+    "n": 3,
+    "titolo": "Magnolia",
+    "secondi": 254,
+    "fonti": [
+     "wp-lonely"
+    ]
+   },
+   {
+    "uscita": "deafheaven-lonely-people-with-power-2025",
+    "gruppo": "deafheaven",
+    "disco": "Lonely People with Power",
+    "anno": 2025,
+    "n": 4,
+    "titolo": "The Garden Route",
+    "secondi": 348,
+    "fonti": [
+     "wp-lonely"
+    ]
+   },
+   {
+    "uscita": "deafheaven-lonely-people-with-power-2025",
+    "gruppo": "deafheaven",
+    "disco": "Lonely People with Power",
+    "anno": 2025,
+    "n": 5,
+    "titolo": "Heathen",
+    "secondi": 302,
+    "fonti": [
+     "wp-lonely"
+    ]
+   },
+   {
+    "uscita": "deafheaven-lonely-people-with-power-2025",
+    "gruppo": "deafheaven",
+    "disco": "Lonely People with Power",
+    "anno": 2025,
+    "n": 6,
+    "titolo": "Amethyst",
+    "secondi": 494,
+    "fonti": [
+     "wp-lonely"
+    ]
+   },
+   {
+    "uscita": "deafheaven-lonely-people-with-power-2025",
+    "gruppo": "deafheaven",
+    "disco": "Lonely People with Power",
+    "anno": 2025,
+    "n": 7,
+    "titolo": "Incidental II",
+    "secondi": 260,
+    "fonti": [
+     "wp-lonely"
+    ]
+   },
+   {
+    "uscita": "deafheaven-lonely-people-with-power-2025",
+    "gruppo": "deafheaven",
+    "disco": "Lonely People with Power",
+    "anno": 2025,
+    "n": 8,
+    "titolo": "Revelator",
+    "secondi": 384,
+    "fonti": [
+     "wp-lonely"
+    ]
+   },
+   {
+    "uscita": "deafheaven-lonely-people-with-power-2025",
+    "gruppo": "deafheaven",
+    "disco": "Lonely People with Power",
+    "anno": 2025,
+    "n": 9,
+    "titolo": "Body Behavior",
+    "secondi": 323,
+    "fonti": [
+     "wp-lonely"
+    ]
+   },
+   {
+    "uscita": "deafheaven-lonely-people-with-power-2025",
+    "gruppo": "deafheaven",
+    "disco": "Lonely People with Power",
+    "anno": 2025,
+    "n": 10,
+    "titolo": "Incidental III",
+    "secondi": 128,
+    "fonti": [
+     "wp-lonely"
+    ]
+   },
+   {
+    "uscita": "deafheaven-lonely-people-with-power-2025",
+    "gruppo": "deafheaven",
+    "disco": "Lonely People with Power",
+    "anno": 2025,
+    "n": 11,
+    "titolo": "Winona",
+    "secondi": 448,
+    "fonti": [
+     "wp-lonely"
+    ]
+   },
+   {
+    "uscita": "deafheaven-lonely-people-with-power-2025",
+    "gruppo": "deafheaven",
+    "disco": "Lonely People with Power",
+    "anno": 2025,
+    "n": 12,
+    "titolo": "The Marvelous Orange Tree",
+    "secondi": 337,
+    "fonti": [
+     "wp-lonely"
+    ]
+   }
+  ]
+ },
+ "voti": {
+  "nota": "Media Metacritic dei dischi dei Deafheaven e numero di recensioni.",
+  "righe": [
+   {
+    "uscita": "deafheaven-sunbather-2013",
+    "disco": "Sunbather",
+    "anno": 2013,
+    "voto": 92,
+    "recensioni": 18,
+    "fonti": [
+     "wp-sunbather"
+    ]
+   },
+   {
+    "uscita": "deafheaven-new-bermuda-2015",
+    "disco": "New Bermuda",
+    "anno": 2015,
+    "voto": 85,
+    "recensioni": 17,
+    "fonti": [
+     "wp-new-bermuda"
+    ]
+   },
+   {
+    "uscita": "deafheaven-ordinary-corrupt-human-love-2018",
+    "disco": "Ordinary Corrupt Human Love",
+    "anno": 2018,
+    "voto": 85,
+    "recensioni": 26,
+    "fonti": [
+     "wp-ordinary"
+    ]
+   },
+   {
+    "uscita": "deafheaven-infinite-granite-2021",
+    "disco": "Infinite Granite",
+    "anno": 2021,
+    "voto": 82,
+    "recensioni": 21,
+    "fonti": [
+     "wp-granite"
+    ]
+   },
+   {
+    "uscita": "deafheaven-lonely-people-with-power-2025",
+    "disco": "Lonely People with Power",
+    "anno": 2025,
+    "voto": 85,
+    "recensioni": 16,
+    "fonti": [
+     "wp-lonely"
+    ]
+   }
+  ]
+ },
+ "cifre": {
+  "demo_dollari": 500,
+  "giorni_sunbather": 6,
+  "fonti": [
+   "io-deafheaven",
+   "wp-deafheaven",
+   "wp-sunbather"
+  ]
+ }
+}
