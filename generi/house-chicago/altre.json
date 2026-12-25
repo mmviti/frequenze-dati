@@ -23,5 +23,235 @@
    "nota": "Alle 17 del 18/10/1988 diventa V103 (WVAZ), urban adult contemporary. Venduta a Sky Broadcasting per 27 milioni di dollari.",
    "fonte": "https://en.wikipedia.org/wiki/WVAZ"
   }
- ]
+ ],
+ "residenze": [
+  {
+   "dj": "knuckles",
+   "locale": "Warehouse",
+   "da": 1977.2,
+   "a": 1982.88,
+   "testo": "marzo 1977 – novembre 1982",
+   "nota": "Aperto dalla notte di sabato a mezzogiorno di domenica.",
+   "fonti": [
+    "wp-warehouse-nightclub",
+    "chicago-the-warehouse-report-pdf"
+   ]
+  },
+  {
+   "dj": "knuckles",
+   "locale": "Power Plant",
+   "da": 1983,
+   "a": 1987.7,
+   "testo": "1983 – settembre 1987",
+   "nota": "Per il Comune e 5 Magazine chiude nel 1986.",
+   "fonti": [
+    "grammy-house-music-timeline-important-artists-songs-moments",
+    "chicago-the-warehouse-report-pdf"
+   ]
+  },
+  {
+   "dj": "hardy",
+   "locale": "Den One",
+   "da": 1974.5,
+   "a": 1977,
+   "testo": "1974 – 1977 circa",
+   "nota": "Poi va a Los Angeles.",
+   "fonti": [
+    "wp-ron-hardy",
+    "redbullmusicacademy-den-one-feature"
+   ]
+  },
+  {
+   "dj": "hardy",
+   "locale": "Music Box, S. Indiana",
+   "da": 1983.1,
+   "a": 1984,
+   "testo": "febbraio 1983 – 1984",
+   "nota": "L’edificio viene dichiarato inagibile.",
+   "fonti": [
+    "redbullmusicacademy-ron-hardy-at-the-music-box"
+   ]
+  },
+  {
+   "dj": "hardy",
+   "locale": "Music Box, N. Michigan",
+   "da": 1984,
+   "a": 1987,
+   "testo": "1984 – 1987",
+   "nota": "Per Wikipedia (voce Warehouse) e 5 Magazine fino al 1988.",
+   "fonti": [
+    "redbullmusicacademy-ron-hardy-at-the-music-box",
+    "wp-ron-hardy"
+   ]
+  },
+  {
+   "dj": "hardy",
+   "locale": "Music Box, altre sedi",
+   "da": 1987,
+   "a": 1990.99,
+   "testo": "1987 – 1990",
+   "nota": "Club C.O.D., un centro d’arte, un garage in Lake Street, l’ex Power Plant.",
+   "fonti": [
+    "redbullmusicacademy-ron-hardy-at-the-music-box"
+   ]
+  }
+ ],
+ "ripetizioni": [
+  {
+   "titolo": "Move Your Body",
+   "artista": "Marshall Jefferson",
+   "gruppo": "jefferson",
+   "quando": "agosto 1985",
+   "volte": 6,
+   "nota": "di fila",
+   "fonti": [
+    "wp-move-your-body-marshall-jefferson-song"
+   ]
+  },
+  {
+   "titolo": "Acid Tracks",
+   "artista": "Phuture",
+   "gruppo": "phuture",
+   "quando": "una notte, non si sa quale",
+   "volte": 4,
+   "nota": "la prima svuota la pista, alla quarta sono circa le quattro del mattino",
+   "fonti": [
+    "wp-ron-hardy",
+    "wp-acid-tracks"
+   ]
+  }
+ ],
+ "nastri": [
+  {
+   "titolo": "Your Love",
+   "artista": "Jamie Principle",
+   "gruppo": "principle",
+   "nastro": 1984.5,
+   "testo_nastro": "1984",
+   "vinile": 1986.29,
+   "testo_vinile": "aprile 1986",
+   "fonti": [
+    "wp-your-love-frankie-knuckles-song"
+   ]
+  },
+  {
+   "titolo": "I’ve Lost Control",
+   "artista": "Sleezy D",
+   "gruppo": "sleezy",
+   "nastro": 1984.5,
+   "testo_nastro": "1984",
+   "vinile": 1986.5,
+   "testo_vinile": "1986",
+   "fonti": [
+    "wp-derrick-harris-musician"
+   ]
+  },
+  {
+   "titolo": "Can You Feel It",
+   "artista": "Mr. Fingers",
+   "gruppo": "heard",
+   "nastro": 1984.5,
+   "testo_nastro": "1984",
+   "vinile": 1986.5,
+   "testo_vinile": "1986",
+   "fonti": [
+    "wp-larry-heard",
+    "wp-can-you-feel-it"
+   ]
+  },
+  {
+   "titolo": "Mystery of Love",
+   "artista": "Mr. Fingers",
+   "gruppo": "heard",
+   "nastro": 1984.5,
+   "testo_nastro": "1984",
+   "vinile": 1985.5,
+   "testo_vinile": "1985",
+   "fonti": [
+    "wp-larry-heard"
+   ]
+  },
+  {
+   "titolo": "Move Your Body",
+   "artista": "Marshall Jefferson",
+   "gruppo": "jefferson",
+   "nastro": 1985.62,
+   "testo_nastro": "agosto 1985, al Music Box",
+   "vinile": 1986.45,
+   "testo_vinile": "giugno 1986",
+   "fonti": [
+    "wp-move-your-body-marshall-jefferson-song"
+   ]
+  },
+  {
+   "titolo": "Acid Tracks",
+   "artista": "Phuture",
+   "gruppo": "phuture",
+   "nastro": 1985.92,
+   "testo_nastro": "fine 1985",
+   "vinile": 1987.5,
+   "testo_vinile": "1987",
+   "fonti": [
+    "wp-acid-tracks"
+   ]
+  }
+ ],
+ "dollari": [
+  {
+   "voce": "Le macchine di Marshall Jefferson",
+   "dollari": 9000,
+   "nota": "Sintetizzatore, sequencer, tastiera, batteria elettronica e mixer. A credito, garantito dal lavoro alle poste.",
+   "gruppo": "jefferson",
+   "fonti": [
+    "wp-move-your-body-marshall-jefferson-song"
+   ]
+  },
+  {
+   "voce": "Una canzone di Larry Heard",
+   "dollari": 3000,
+   "nota": "Quanto dice di aver ricevuto dalla Trax per ogni brano, in alcuni contratti.",
+   "gruppo": "heard",
+   "fonti": [
+    "wp-trax-records"
+   ]
+  },
+  {
+   "voce": "Mille copie di Move Your Body",
+   "dollari": 1500,
+   "nota": "Quanto dice Jefferson di aver pagato alla Trax per stamparle.",
+   "gruppo": "jefferson",
+   "fonti": [
+    "rs-trax-2022"
+   ]
+  },
+  {
+   "voce": "Acid Tracks, a testa",
+   "dollari": 1500,
+   "nota": "Il compenso di ognuno dei tre Phuture.",
+   "gruppo": "phuture",
+   "fonti": [
+    "wp-acid-tracks"
+   ]
+  },
+  {
+   "voce": "La TB-303 dei Phuture, usata",
+   "dollari": 200,
+   "nota": "Per Spanky. Per DJ Pierre erano 40. Nuova ne costava 395.",
+   "gruppo": "phuture",
+   "fonti": [
+    "wp-acid-tracks",
+    "wp-tb-303"
+   ]
+  }
+ ],
+ "schemi": {
+  "nota": "Schemi di base del genere, non trascrizioni di brani.",
+  "bpm": [
+   115,
+   130
+  ],
+  "fonti": [
+   "wp-house-music"
+  ]
+ }
 }
