@@ -1,0 +1,11 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+haight,Haight e Ashbury,quartiere,Haight Street e Ashbury Street,San Francisco,dal 2009,37.7699,-122.4469,approssimate,,,,La casa dell’upper Haight con sedici inquilini e la gelateria dove lavora McCoy. La casa non ha un indirizzo nelle fonti: il punto è l’incrocio.,,,verificato,io-deafheaven;rbma-deafheaven,
+outer-mission,L’appartamento,casa,"outer Mission, di fronte alla Highway 101",San Francisco,2012,37.7355,-122.4075,approssimate,,,,Posizione stimata dalla descrizione.,,,verificato,ebx-deafheaven;io-deafheaven;stereogum-sunbather-10,
+aquarius,Aquarius Records,negozio,1055 Valencia Street,San Francisco,1996–2016,37.7563,-122.421,approssimate,,,,,,,verificato,wp-aquarius;stereogum-aquarius,
+judah,Capolinea della N Judah,tram,"Judah Street e La Playa, Ocean Beach",San Francisco,dal 1928,37.7604,-122.509,approssimate,,,,,,,verificato,wp-n-judah;wp-roads,
+atomic,Atomic Garden,studio,un capannone in una zona industriale,East Palo Alto,2006–2016,37.472,-122.135,approssimate,,,,Posizione stimata dalla città: le fonti non danno la via.,,,verificato,impose-shirley;tapeop-shirley;wp-roads,
+gamh,Great American Music Hall,club,859 O’Farrell Street,San Francisco,dal 1907,37.785048,-122.418835,da_fonte,wp-gamh,,,,,,verificato,wp-gamh,
+street25,25th Street Recording,studio,ex officina di auto inglesi,Oakland,dal 2012,37.8145,-122.266,approssimate,,,,Posizione stimata dalla via.,,,verificato,wp-25th-street,
+ghost-ship,Ghost Ship,magazzino,1305 31st Avenue,Oakland,fino al 2016,37.7777,-122.2271,da_fonte,wp-ghost-ship,,,,,,verificato,wp-ghost-ship,
+atomic-east,Atomic Garden East,studio,East Oakland,Oakland,dal 2016,,,mancanti,,,,,,,verificato,impose-shirley;wp-granite,
+modesto,Modesto,città,,Modesto,fino al 2009,37.6391,-120.9969,approssimate,,,,"Fuori dalla mappa, circa 120 chilometri a est.",,,verificato,rbma-deafheaven;wp-whirr,
