@@ -1,0 +1,45 @@
+id,voce,tipo,artista,titolo,anno,gruppo,uscita,lista,posizione,su,nota,discordanza,verifica,stato,fonti
+relationship-of-command-disco-bea-scena,relationship-of-command-disco,disco,At the Drive-In,Relationship of Command,2000,at-the-drive-in,at-the-drive-in-relationship-of-command-2000,bea-scena,1,10,,,,verificato,bea-scena
+de-loused-in-the-comatorium-disco-bea-scena,de-loused-in-the-comatorium-disco,disco,The Mars Volta,De-Loused in the Comatorium,2003,the-mars-volta,the-mars-volta-de-loused-in-the-comatorium-2003,bea-scena,2,10,,,,verificato,bea-scena
+frances-the-mute-disco-bea-scena,frances-the-mute-disco,disco,The Mars Volta,Frances the Mute,2005,the-mars-volta,the-mars-volta-frances-the-mute-2005,bea-scena,3,10,,,,verificato,bea-scena
+in-casino-out-disco-bea-scena,in-casino-out-disco,disco,At the Drive-In,In/Casino/Out,1998,at-the-drive-in,at-the-drive-in-in-casino-out-1998,bea-scena,4,10,,,,verificato,bea-scena
+amputechture-disco-bea-scena,amputechture-disco,disco,The Mars Volta,Amputechture,2006,the-mars-volta,the-mars-volta-amputechture-2006,bea-scena,5,10,,,,verificato,bea-scena
+the-bedlam-in-goliath-disco-bea-scena,the-bedlam-in-goliath-disco,disco,The Mars Volta,The Bedlam in Goliath,2008,the-mars-volta,the-mars-volta-the-bedlam-in-goliath-2008,bea-scena,6,10,,,,verificato,bea-scena
+noctourniquet-disco-bea-scena,noctourniquet-disco,disco,The Mars Volta,Noctourniquet,2012,the-mars-volta,the-mars-volta-noctourniquet-2012,bea-scena,7,10,,,,verificato,bea-scena
+octahedron-disco-bea-scena,octahedron-disco,disco,The Mars Volta,Octahedron,2009,the-mars-volta,the-mars-volta-octahedron-2009,bea-scena,8,10,,,,verificato,bea-scena
+the-mars-volta-disco-bea-scena,the-mars-volta-disco,disco,The Mars Volta,The Mars Volta,2022,the-mars-volta,the-mars-volta-the-mars-volta-2022,bea-scena,9,10,,,,verificato,bea-scena
+inter-alia-disco-bea-scena,inter-alia-disco,disco,At the Drive-In,in•ter a•li•a,2017,at-the-drive-in,at-the-drive-in-inter-alia-2017,bea-scena,10,10,,,,verificato,bea-scena
+relationship-of-command-disco-nme-decennio,relationship-of-command-disco,disco,At the Drive-In,Relationship of Command,2000,at-the-drive-in,at-the-drive-in-relationship-of-command-2000,nme-decennio,12,100,,,,verificato,nme-decennio
+in-casino-out-disco-rs-emo-2016,in-casino-out-disco,disco,At the Drive-In,In/Casino/Out,1998,at-the-drive-in,at-the-drive-in-in-casino-out-1998,rs-emo-2016,20,40,,,,verificato,rs-emo-2016
+de-loused-in-the-comatorium-disco-rs-prog-2015,de-loused-in-the-comatorium-disco,disco,The Mars Volta,De-Loused in the Comatorium,2003,the-mars-volta,the-mars-volta-de-loused-in-the-comatorium-2003,rs-prog-2015,25,50,,,,verificato,rs-prog-2015
+invalid-litter-dept-nme-atdi-10,invalid-litter-dept,canzone,At the Drive-In,Invalid Litter Dept.,,at-the-drive-in,,nme-atdi-10,1,10,,,,verificato,nme-atdi-10
+hourglass-nme-atdi-10,hourglass,canzone,At the Drive-In,Hourglass,,at-the-drive-in,,nme-atdi-10,2,10,,,,verificato,nme-atdi-10
+cosmonaut-nme-atdi-10,cosmonaut,canzone,At the Drive-In,Cosmonaut,,at-the-drive-in,,nme-atdi-10,3,10,,,,verificato,nme-atdi-10
+napoleon-solo-nme-atdi-10,napoleon-solo,canzone,At the Drive-In,Napoleon Solo,,at-the-drive-in,,nme-atdi-10,4,10,,,,verificato,nme-atdi-10
+enfilade-nme-atdi-10,enfilade,canzone,At the Drive-In,Enfilade,,at-the-drive-in,,nme-atdi-10,5,10,,,,verificato,nme-atdi-10
+pattern-against-user-nme-atdi-10,pattern-against-user,canzone,At the Drive-In,Pattern Against User,,at-the-drive-in,,nme-atdi-10,6,10,,,,verificato,nme-atdi-10
+198d-nme-atdi-10,198d,canzone,At the Drive-In,198d,,at-the-drive-in,,nme-atdi-10,7,10,,,,verificato,nme-atdi-10
+one-armed-scissor-nme-atdi-10,one-armed-scissor,canzone,At the Drive-In,One Armed Scissor,,at-the-drive-in,,nme-atdi-10,8,10,,,,verificato,nme-atdi-10
+give-it-a-name-nme-atdi-10,give-it-a-name,canzone,At the Drive-In,Give It a Name,,at-the-drive-in,,nme-atdi-10,9,10,,,,verificato,nme-atdi-10
+rascuache-nme-atdi-10,rascuache,canzone,At the Drive-In,Rascuache,,at-the-drive-in,,nme-atdi-10,10,10,,,,verificato,nme-atdi-10
+arcarsenal-consequence-atdi-10,arcarsenal,canzone,At the Drive-In,Arcarsenal,,at-the-drive-in,,consequence-atdi-10,1,10,,,,verificato,consequence-atdi-10
+pattern-against-user-consequence-atdi-10,pattern-against-user,canzone,At the Drive-In,Pattern Against User,,at-the-drive-in,,consequence-atdi-10,2,10,,,,verificato,consequence-atdi-10
+napoleon-solo-consequence-atdi-10,napoleon-solo,canzone,At the Drive-In,Napoleon Solo,,at-the-drive-in,,consequence-atdi-10,3,10,,,,verificato,consequence-atdi-10
+one-armed-scissor-consequence-atdi-10,one-armed-scissor,canzone,At the Drive-In,One Armed Scissor,,at-the-drive-in,,consequence-atdi-10,4,10,,,,verificato,consequence-atdi-10
+invalid-litter-dept-consequence-atdi-10,invalid-litter-dept,canzone,At the Drive-In,Invalid Litter Dept.,,at-the-drive-in,,consequence-atdi-10,5,10,,,,verificato,consequence-atdi-10
+proxima-centauri-consequence-atdi-10,proxima-centauri,canzone,At the Drive-In,Proxima Centauri,,at-the-drive-in,,consequence-atdi-10,6,10,,,,verificato,consequence-atdi-10
+chanbara-consequence-atdi-10,chanbara,canzone,At the Drive-In,Chanbara,,at-the-drive-in,,consequence-atdi-10,7,10,,,,verificato,consequence-atdi-10
+heliotrope-consequence-atdi-10,heliotrope,canzone,At the Drive-In,Heliotrope,,at-the-drive-in,,consequence-atdi-10,8,10,,,,verificato,consequence-atdi-10
+lopsided-consequence-atdi-10,lopsided,canzone,At the Drive-In,Lopsided,,at-the-drive-in,,consequence-atdi-10,9,10,,,,verificato,consequence-atdi-10
+transatlantic-foe-consequence-atdi-10,transatlantic-foe,canzone,At the Drive-In,Transatlantic Foe,,at-the-drive-in,,consequence-atdi-10,10,10,,,,verificato,consequence-atdi-10
+inertiatic-esp-ticketmaster-tmv,inertiatic-esp,canzone,The Mars Volta,Inertiatic ESP,2003,the-mars-volta,,ticketmaster-tmv,1,11,,,,verificato,ticketmaster-tmv
+cassandra-gemini-ticketmaster-tmv,cassandra-gemini,canzone,The Mars Volta,Cassandra Gemini,2005,the-mars-volta,,ticketmaster-tmv,2,11,,,,verificato,ticketmaster-tmv
+lvia-lviaquez-ticketmaster-tmv,lvia-lviaquez,canzone,The Mars Volta,L’Via L’Viaquez,2005,the-mars-volta,,ticketmaster-tmv,3,11,,,,verificato,ticketmaster-tmv
+roulette-dares-the-haunt-of-ticketmaster-tmv,roulette-dares-the-haunt-of,canzone,The Mars Volta,Roulette Dares (The Haunt Of),2003,the-mars-volta,,ticketmaster-tmv,4,11,,,,verificato,ticketmaster-tmv
+cygnus-vismund-cygnus-ticketmaster-tmv,cygnus-vismund-cygnus,canzone,The Mars Volta,Cygnus… Vismund Cygnus,2005,the-mars-volta,,ticketmaster-tmv,5,11,,,,verificato,ticketmaster-tmv
+cicatriz-esp-ticketmaster-tmv,cicatriz-esp,canzone,The Mars Volta,Cicatriz ESP,2003,the-mars-volta,,ticketmaster-tmv,6,11,,,,verificato,ticketmaster-tmv
+drunkship-of-lanterns-ticketmaster-tmv,drunkship-of-lanterns,canzone,The Mars Volta,Drunkship of Lanterns,2003,the-mars-volta,,ticketmaster-tmv,7,11,,,,verificato,ticketmaster-tmv
+blacklight-shine-ticketmaster-tmv,blacklight-shine,canzone,The Mars Volta,Blacklight Shine,2022,the-mars-volta,,ticketmaster-tmv,8,11,,,,verificato,ticketmaster-tmv
+wax-simulacra-ticketmaster-tmv,wax-simulacra,canzone,The Mars Volta,Wax Simulacra,2008,the-mars-volta,,ticketmaster-tmv,9,11,,,,verificato,ticketmaster-tmv
+vermicide-ticketmaster-tmv,vermicide,canzone,The Mars Volta,Vermicide,2006,the-mars-volta,,ticketmaster-tmv,10,11,,,,verificato,ticketmaster-tmv
+since-weve-been-wrong-ticketmaster-tmv,since-weve-been-wrong,canzone,The Mars Volta,Since We’ve Been Wrong,2009,the-mars-volta,,ticketmaster-tmv,11,11,,,,verificato,ticketmaster-tmv
