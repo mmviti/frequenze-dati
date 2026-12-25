@@ -1,8 +1,10 @@
 persona,relazione,legame,gruppo,data,luogo,eta,causa,categoria,nota,discordanza,verifica,stato,fonti,extra
-funmilayo-ransome-kuti,scena,,,1978-04-13,,,ferite riportate nell'assalto a Kalakuta del 18/2/1977,,,"Wikipedia (Kalakuta Republic): in coma per circa otto settimane, poi morta; ma tra assalto e morte passano quasi 14 mesi. Chief O.O. Davies (TheCable) contesta che sia stata gettata dalla finestra.",,discordanza,wp-funmilayo-ransome-kuti,"{""gruppo_testo"": ""(madre di Fela, attivista)""}"
-fela-kuti,membro,,africa70,1997-08-02,,,complicazioni legate all'AIDS (insufficienza cardiaca secondo l'annuncio del fratello),,,,,verificato,wp-fela-kuti;britannica-fela-kuti,
-joe-king-kologbo,scena,,,,,,causa non resa pubblica nella fonte,,,,Data dedotta: 'poco più di dieci anni' prima del 2017.,da_verificare,bandcamp-joe-king-kologbo-feature,"{""data_testo"": ""circa 2006"", ""gruppo_testo"": ""(scena di Lagos, padre di Oghene Kologbo)""}"
-segun-bucknor,membro,,bucknor,2017-08-11,,,ictus ripetuti; soffriva di ipertensione e diabete,,,The Guardian Nigeria: 'breve malattia' in un ospedale di Lagos.,,discordanza,wp-segun-bucknor,
-ginger-baker,scena,,,2019-10-06,,,"complicazioni della BPCO, ospedale di Canterbury",,,,,verificato,wp-ginger-baker,"{""gruppo_testo"": ""(ospite di Africa 70)""}"
-tony-allen,membro,,africa70,2020-04-30,,,"aneurisma dell'aorta addominale, Ospedale Georges Pompidou, Parigi",,,,,verificato,wp-tony-allen-musician,
-orlando-julius,membro,,oj,2022-04-14,,,morto nel sonno; causa non resa pubblica,,,,,verificato,wp-orlando-julius,
+funmilayo-ransome-kuti,familiare,madre di Fela,,1978-04-13,Lagos,77,ferite riportate nell’assalto a Kalakuta,violenza,,"In coma otto settimane per una voce di Wikipedia, ma dall’assalto passano quasi 14 mesi. Un testimone citato da TheCable nega che sia stata gettata dalla finestra.",,discordanza,wp-funmilayo-ransome-kuti;felakuti-1978,
+fela-kuti,membro,,egypt80,1997-08-02,Lagos,58,"arresto cardiaco, complicazioni legate all’AIDS",aids,"Lo annuncia il fratello Olikoye, medico ed ex ministro della Sanità.",Una delle mogli ha contestato la diagnosi.,,discordanza,wp-fela-kuti;britannica-fela-kuti,
+lester-bowie,membro,,africa70,1999-11-08,New York,58,tumore al fegato,tumore,Ospite di Africa 70 nel 1977.,,,verificato,wp-lester-bowie,
+beko-ransome-kuti,familiare,fratello di Fela,,2006-02-10,Lagos,65,complicazioni di un tumore ai polmoni,tumore,,,,verificato,wp-beko-ransome-kuti,
+segun-bucknor,membro,,segun-bucknor,2017-08-11,Lagos,71,ictus,ictus,,«Breve malattia» per The Guardian Nigeria.,,discordanza,wp-segun-bucknor,
+ginger-baker,membro,,africa70,2019-10-06,Canterbury,80,malattia polmonare cronica,polmoni,Ospite di Africa 70 fino al 1975.,,,verificato,wp-ginger-baker,
+tony-allen,membro,,tonyallen,2020-04-30,Parigi,79,aneurisma dell’aorta addominale,cuore,,,,verificato,wp-tony-allen-musician,
+orlando-julius,membro,,orlando-julius,2022-04-14,Ijebu-Jesa,78,nel sonno; causa non resa pubblica,non resa pubblica,,,,verificato,wp-orlando-julius,
+roy-ayers,scena,,,2025-03-04,New York,84,lunga malattia,malattia,Con Fela nel 1980 per Music of Many Colours.,,,verificato,wp-roy-ayers,

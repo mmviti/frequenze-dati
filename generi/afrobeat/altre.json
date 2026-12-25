@@ -1,266 +1,270 @@
 {
- "formazioni_da_crediti": [
-  {
-   "album": "Shakara (1972)",
-   "band": "africa70",
-   "fonte": "https://en.wikipedia.org/wiki/Shakara_(album)",
-   "musicisti": [
-    {
-     "persona": "Tony Njoku",
-     "ruolo": "tromba"
-    },
-    {
-     "persona": "Igo Chico (Okwechime)",
-     "ruolo": "sax tenore"
-    },
-    {
-     "persona": "Lekan Animashaun",
-     "ruolo": "sax baritono"
-    },
-    {
-     "persona": "Segun Edo",
-     "ruolo": "chitarra"
-    },
-    {
-     "persona": "Tutu Shorunmu",
-     "ruolo": "chitarra"
-    },
-    {
-     "persona": "Tommy James",
-     "ruolo": "basso"
-    },
-    {
-     "persona": "Tony Allen",
-     "ruolo": "batteria"
-    },
-    {
-     "persona": "James Abayomi",
-     "ruolo": "percussioni"
-    },
-    {
-     "persona": "Isaac Olaleye",
-     "ruolo": "maracas"
-    },
-    {
-     "persona": "Henry Koffi",
-     "ruolo": "conga"
-    },
-    {
-     "persona": "Daniel Koranteg",
-     "ruolo": "conga"
-    }
-   ]
-  },
-  {
-   "album": "Gentleman (1973)",
-   "band": "africa70",
-   "fonte": "https://en.wikipedia.org/wiki/Gentleman_(Fela_Kuti_album)",
-   "musicisti": [
-    {
-     "persona": "Igo Chico (Okwechime)",
-     "ruolo": "sax tenore"
-    },
-    {
-     "persona": "Tunde Williams",
-     "ruolo": "tromba"
-    }
-   ]
-  },
-  {
-   "album": "Confusion (1975, registrato 1974)",
-   "band": "africa70",
-   "fonte": "https://en.wikipedia.org/wiki/Confusion_(album)",
-   "musicisti": [
-    {
-     "persona": "Tony Allen",
-     "ruolo": "batteria"
-    },
-    {
-     "persona": "James Abayomi",
-     "ruolo": "bacchette"
-    },
-    {
-     "persona": "Lekan Animashaun",
-     "ruolo": "sax baritono"
-    },
-    {
-     "persona": "George Mark Bruce",
-     "ruolo": "basso"
-    },
-    {
-     "persona": "Segun Edo",
-     "ruolo": "chitarra tenore"
-    },
-    {
-     "persona": "Tutu Shoronmu",
-     "ruolo": "chitarra ritmica"
-    },
-    {
-     "persona": "Henry Kofi",
-     "ruolo": "conga"
-    },
-    {
-     "persona": "Daniel Koranteg",
-     "ruolo": "conga"
-    },
-    {
-     "persona": "Tony Njoku",
-     "ruolo": "tromba"
-    },
-    {
-     "persona": "Isaac Olaleye",
-     "ruolo": "maracas"
-    }
-   ]
-  },
-  {
-   "album": "Expensive Shit (1975)",
-   "band": "africa70",
-   "fonte": "https://en.wikipedia.org/wiki/Expensive_Shit",
-   "musicisti": [
-    {
-     "persona": "Tony Allen",
-     "ruolo": "batteria"
-    },
-    {
-     "persona": "Henry Kofi",
-     "ruolo": "conga"
-    },
-    {
-     "persona": "Nicholas Addo",
-     "ruolo": "conga"
-    },
-    {
-     "persona": "Issac Olaleye",
-     "ruolo": "maracas"
-    },
-    {
-     "persona": "James Abayomi",
-     "ruolo": "bacchette"
-    },
-    {
-     "persona": "Christopher Uwaifor",
-     "ruolo": "sax tenore"
-    },
-    {
-     "persona": "Lekan Animashaun",
-     "ruolo": "sax baritono"
-    },
-    {
-     "persona": "Tunde Williams",
-     "ruolo": "tromba solista"
-    },
-    {
-     "persona": "Ukem Stephen",
-     "ruolo": "seconda tromba"
-    },
-    {
-     "persona": "Oghene Kologbo",
-     "ruolo": "chitarra tenore"
-    },
-    {
-     "persona": "Leke Benson",
-     "ruolo": "chitarra ritmica"
-    },
-    {
-     "persona": "Franco Aboddy",
-     "ruolo": "basso"
-    }
-   ]
-  },
-  {
-   "album": "Teacher Don't Teach Me Nonsense (1986)",
-   "band": "egypt80",
-   "fonte": "https://en.wikipedia.org/wiki/Teacher_Don%27t_Teach_Me_Nonsense",
-   "musicisti": [
-    {
-     "persona": "Oyinade Adeniran",
-     "ruolo": "sax"
-    },
-    {
-     "persona": "Yinusa Akinibosun",
-     "ruolo": "sax"
-    },
-    {
-     "persona": "Lekan Animashaun",
-     "ruolo": "sax"
-    },
-    {
-     "persona": "Rilwan Fagbemi",
-     "ruolo": "sax"
-    },
-    {
-     "persona": "Kola Oni",
-     "ruolo": "sax"
-    },
-    {
-     "persona": "Akomeah Dodo",
-     "ruolo": "tromba"
-    },
-    {
-     "persona": "Stephen Nkem",
-     "ruolo": "tromba"
-    },
-    {
-     "persona": "Oye Shobowale",
-     "ruolo": "tromba"
-    },
-    {
-     "persona": "Bola Taiwo",
-     "ruolo": "tromba"
-    },
-    {
-     "persona": "Stephen Ukem",
-     "ruolo": "tromba"
-    },
-    {
-     "persona": "Clifford Itoje",
-     "ruolo": "chitarra"
-    },
-    {
-     "persona": "Itam Mann",
-     "ruolo": "chitarra"
-    },
-    {
-     "persona": "Soji Odukogbe",
-     "ruolo": "chitarra"
-    },
-    {
-     "persona": "Ijagun Benjy Ola",
-     "ruolo": "batteria"
-    },
-    {
-     "persona": "Atiba Tiamiyu",
-     "ruolo": "batteria"
-    },
-    {
-     "persona": "Femi Oladegunwa",
-     "ruolo": "basso"
-    },
-    {
-     "persona": "Lamptey Addo",
-     "ruolo": "shekere"
-    },
-    {
-     "persona": "George Kassim",
-     "ruolo": "shekere"
-    },
-    {
-     "persona": "Ajayi Adebiyi",
-     "ruolo": "conga"
-    },
-    {
-     "persona": "Michael Obeatta",
-     "ruolo": "conga"
-    },
-    {
-     "persona": "Keji Hamilton",
-     "ruolo": "pianoforte"
-    }
-   ],
-   "nota": "Crediti anche di coriste (Fehintola, Folake e Keuwe A. Kuti, Idolo Umokoro, Kemi Williams) e ballerine."
-  }
- ],
+ "durate": {
+  "nota": "Quanto dura un brano di Fela, per anno del disco (per Highlife Time e My Lady Frustration, della registrazione). Confusion è la somma delle due facciate.",
+  "righe": [
+   {
+    "titolo": "Highlife Time",
+    "anno": 1965,
+    "gruppo": "koola",
+    "secondi": 322,
+    "fonti": [
+     "wp-los-angeles-sessions"
+    ]
+   },
+   {
+    "titolo": "My Lady Frustration",
+    "anno": 1970,
+    "gruppo": "nigeria70",
+    "secondi": 486,
+    "fonti": [
+     "wp-los-angeles-sessions"
+    ]
+   },
+   {
+    "titolo": "Lady",
+    "anno": 1972,
+    "gruppo": "africa70",
+    "secondi": 827,
+    "fonti": [
+     "wp-shakara-album"
+    ]
+   },
+   {
+    "titolo": "Roforofo Fight",
+    "anno": 1972,
+    "gruppo": "africa70",
+    "secondi": 940,
+    "fonti": [
+     "wp-roforofo-fight"
+    ]
+   },
+   {
+    "titolo": "Go Slow",
+    "anno": 1972,
+    "gruppo": "africa70",
+    "secondi": 1042,
+    "fonti": [
+     "wp-roforofo-fight"
+    ]
+   },
+   {
+    "titolo": "Gentleman",
+    "anno": 1973,
+    "gruppo": "africa70",
+    "secondi": 872,
+    "fonti": [
+     "wp-gentleman-fela-kuti-album"
+    ]
+   },
+   {
+    "titolo": "Confusion",
+    "anno": 1975,
+    "gruppo": "africa70",
+    "secondi": 1536,
+    "fonti": [
+     "wp-confusion-album"
+    ]
+   },
+   {
+    "titolo": "Water No Get Enemy",
+    "anno": 1975,
+    "gruppo": "africa70",
+    "secondi": 660,
+    "fonti": [
+     "wp-expensive-shit"
+    ]
+   },
+   {
+    "titolo": "Zombie",
+    "anno": 1976,
+    "gruppo": "africa70",
+    "secondi": 746,
+    "fonti": [
+     "wp-zombie-album"
+    ]
+   },
+   {
+    "titolo": "V.I.P.",
+    "anno": 1979,
+    "gruppo": "africa70",
+    "secondi": 1209,
+    "fonti": [
+     "bandcamp-vip"
+    ]
+   },
+   {
+    "titolo": "Coffin for Head of State",
+    "anno": 1981,
+    "gruppo": "africa70",
+    "secondi": 1362,
+    "fonti": [
+     "bandcamp-coffin"
+    ]
+   },
+   {
+    "titolo": "Teacher Don’t Teach Me Nonsense",
+    "anno": 1986,
+    "gruppo": "egypt80",
+    "secondi": 1548,
+    "fonti": [
+     "wp-teacher-don-t-teach-me-nonsense"
+    ]
+   },
+   {
+    "titolo": "Look and Laugh",
+    "anno": 1986,
+    "gruppo": "egypt80",
+    "secondi": 1849,
+    "fonti": [
+     "wp-teacher-don-t-teach-me-nonsense"
+    ]
+   },
+   {
+    "titolo": "Underground System",
+    "anno": 1992,
+    "gruppo": "egypt80",
+    "secondi": 1706,
+    "fonti": [
+     "bandcamp-underground"
+    ]
+   }
+  ]
+ },
+ "copertine": {
+  "nota": "Le copertine di Lemi Ghariokwu di cui l’autore ha raccontato la storia. In tutto sono 26.",
+  "totale": 26,
+  "righe": [
+   {
+    "titolo": "Alagbon Close",
+    "anno": 1974,
+    "testo": "Una balena rovescia la lancia della polizia, la prigione brucia, Kalakuta resta in piedi sulla roccia. È la prima.",
+    "fonti": [
+     "okayafrica-lemi"
+    ],
+    "uscita": "africa70-alagbon-close-1974"
+   },
+   {
+    "titolo": "Everything Scatter",
+    "anno": 1975,
+    "testo": "Un collage di foto: sul retro i figli di Fela e gli eroi del panafricanismo, come Kwame Nkrumah.",
+    "fonti": [
+     "okayafrica-lemi"
+    ],
+    "uscita": "africa70-everything-scatter-1975"
+   },
+   {
+    "titolo": "Yellow Fever",
+    "anno": 1976,
+    "testo": "Le creme che schiariscono la pelle, con il prezzo ben visibile sul vasetto.",
+    "fonti": [
+     "okayafrica-lemi"
+    ],
+    "uscita": "africa70-yellow-fever-1976"
+   },
+   {
+    "titolo": "Fear Not for Man",
+    "anno": 1977,
+    "testo": "Il titolo è fatto di facce di nigeriani ritagliate una per una.",
+    "fonti": [
+     "okayafrica-lemi",
+     "vinylfactory-lemi"
+    ],
+    "uscita": "africa70-fear-not-for-man-1977"
+   },
+   {
+    "titolo": "J.J.D. (Johnny Just Drop)",
+    "anno": 1977,
+    "testo": "Chi torna dall’estero in jeans, paracadutato in mezzo a Lagos. Fela voleva un altro disegno: lui li mette tutti e due.",
+    "fonti": [
+     "okayafrica-lemi",
+     "vinylfactory-lemi"
+    ],
+    "uscita": "africa70-j-j-d-johnny-just-drop-1977"
+   },
+   {
+    "titolo": "Sorrow Tears and Blood",
+    "anno": 1977,
+    "testo": "Fela la rifiuta e lo prende in giro. I due non si parlano più come prima per otto anni.",
+    "fonti": [
+     "okayafrica-lemi"
+    ],
+    "uscita": "africa70-sorrow-tears-and-blood-1977"
+   },
+   {
+    "titolo": "Beasts of No Nation",
+    "anno": 1989,
+    "testo": "Torna a lavorare con Fela: Thatcher, Reagan e Botha come bestie, i soldati nigeriani come topi.",
+    "fonti": [
+     "okayafrica-lemi",
+     "vinylfactory-lemi"
+    ],
+    "uscita": "egypt80-beasts-of-no-nation-1989"
+   }
+  ]
+ },
+ "capi_di_stato": {
+  "nota": "Capi dello Stato della Nigeria, 1966–1998.",
+  "fonti": [
+   "statehouse-capi"
+  ],
+  "righe": [
+   {
+    "nome": "Gowon",
+    "da": "1966-08-01",
+    "a": "1975-07-29",
+    "militare": 1
+   },
+   {
+    "nome": "Murtala Muhammed",
+    "da": "1975-07-29",
+    "a": "1976-02-13",
+    "militare": 1
+   },
+   {
+    "nome": "Obasanjo",
+    "da": "1976-02-13",
+    "a": "1979-10-01",
+    "militare": 1
+   },
+   {
+    "nome": "Shagari",
+    "da": "1979-10-01",
+    "a": "1983-12-31",
+    "militare": 0
+   },
+   {
+    "nome": "Buhari",
+    "da": "1983-12-31",
+    "a": "1985-08-27",
+    "militare": 1
+   },
+   {
+    "nome": "Babangida",
+    "da": "1985-08-27",
+    "a": "1993-08-26",
+    "militare": 1
+   },
+   {
+    "nome": "Shonekan",
+    "da": "1993-08-26",
+    "a": "1993-11-17",
+    "militare": 0
+   },
+   {
+    "nome": "Abacha",
+    "da": "1993-11-17",
+    "a": "1998-06-08",
+    "militare": 1
+   }
+  ]
+ },
+ "cifre": {
+  "soldati": 1000,
+  "fonti": [
+   "wp-kalakuta-republic",
+   "thecable-day-felas-kalakuta-republic-met-unknown-soldiers"
+  ]
+ },
  "classifiche_postume": {
   "uk": {
    "fonte": "https://officialcharts.com/artist/34280/fela-kuti",
