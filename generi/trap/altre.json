@@ -40,11 +40,11 @@
   {
    "id": "lexluger",
    "nome": "Lex Luger",
-   "origine": "Virginia (non di Atlanta)",
+   "origine": "Suffolk, Virginia",
    "nota": "Produce 11 dei 19 brani di Flockaveli (2010); oltre 200 brani nel 2010-2011; spesso indicato come chi rende popolare il suono trap moderno.",
-   "fonte": "https://en.wikipedia.org/wiki/Flockaveli",
+   "fonte": "https://en.wikipedia.org/wiki/Lex_Luger_(musician)",
    "fonte2": "https://en.wikipedia.org/wiki/Trap_music_(hip_hop)",
-   "verifica": "Origine (Suffolk, Virginia) non letta su una fonte: da verificare."
+   "nascita": "1991-03-06"
   },
   {
    "id": "fatboi",
@@ -377,12 +377,12 @@
   },
   {
    "persona": "Gucci Mane",
-   "da": "2005-07",
+   "da": "2005-10",
    "a": "2006-01-25",
    "tipo": "prigione di contea",
    "stima": true,
    "fonte": "https://en.wikipedia.org/wiki/Gucci_Mane",
-   "nota": "Sei mesi dopo la dichiarazione di ottobre 2005, uscito a fine gennaio 2006: inizio approssimato."
+   "nota": "Condannato in ottobre a sei mesi, esce a fine gennaio 2006."
   },
   {
    "persona": "Gucci Mane",
@@ -395,12 +395,160 @@
   },
   {
    "persona": "Gucci Mane",
-   "da": null,
+   "da": "2009-11-12",
    "a": "2010-05-12",
    "tipo": "prigione della contea di Fulton",
-   "stima": true,
-   "fonte": "https://en.wikipedia.org/wiki/Gucci_Mane",
-   "nota": "Inizio non indicato nel testo letto."
+   "stima": false,
+   "fonte": "https://www.xxlmag.com/?p=62353",
+   "nota": "Condannato a un anno il 12 novembre 2009."
   }
- ]
+ ],
+ "crediti": [
+  {
+   "uscita": "ti-trap-muzik-2003",
+   "gruppo": "ti",
+   "titolo": "Trap Muzik",
+   "anno": 2003,
+   "totale": 17,
+   "produttori": {
+    "San «Chez» Holmes": 5,
+    "DJ Toomp": 4,
+    "Kanye West": 2,
+    "Jazze Pha": 1,
+    "David Banner": 1,
+    "Nick «Fury» Loftin": 1,
+    "Benny Tillman e Carlos Thornton": 1,
+    "T.I.P.": 2
+   },
+   "fonti": [
+    "wp-trap-muzik"
+   ]
+  },
+  {
+   "uscita": "jeezy-let-s-get-it-thug-motivation-101-2005",
+   "gruppo": "jeezy",
+   "titolo": "Let's Get It: Thug Motivation 101",
+   "anno": 2005,
+   "totale": 19,
+   "produttori": {
+    "Shawty Redd": 7,
+    "Midnight Black": 2,
+    "Drumma Boy": 1,
+    "Mannie Fresh": 1,
+    "Don Cannon": 1,
+    "Lil' C": 1,
+    "Mr. Collipark": 1,
+    "Jazze Pha": 1,
+    "J.U.S.T.I.C.E. League": 1,
+    "Akon": 1,
+    "Frank Nitti": 1,
+    "Kevin «Khao» Cates e Sanchez": 1
+   },
+   "fonti": [
+    "wp-let-s-get-it-thug-motivation-101"
+   ]
+  },
+  {
+   "uscita": "ti-king-2006",
+   "gruppo": "ti",
+   "titolo": "King",
+   "anno": 2006,
+   "totale": 18,
+   "produttori": {
+    "Keith Mack": 4,
+    "Kevin «Khao» Cates": 4,
+    "Just Blaze": 2,
+    "Mannie Fresh": 2,
+    "DJ Toomp": 2,
+    "Swizz Beatz": 1,
+    "Nick Fury": 1,
+    "Tony Galvin": 1,
+    "The Neptunes": 1
+   },
+   "fonti": [
+    "wp-king-t-i-album"
+   ]
+  },
+  {
+   "uscita": "gucci-the-state-vs-radric-davis-2009",
+   "gruppo": "gucci",
+   "titolo": "The State vs. Radric Davis",
+   "anno": 2009,
+   "totale": 20,
+   "produttori": {
+    "Drumma Boy": 4,
+    "Fatboi": 4,
+    "Bangladesh": 2,
+    "Shawty Redd": 1,
+    "Scott Storch": 1,
+    "Polow da Don": 1,
+    "Zaytoven": 1,
+    "Jazze Pha": 1,
+    "J.U.S.T.I.C.E. League": 1,
+    "Mannie Fresh": 1
+   },
+   "fonti": [
+    "wp-gucci-mane-discography",
+    "wp-the-state-vs-radric-davis"
+   ]
+  },
+  {
+   "uscita": "waka-flockaveli-2010",
+   "gruppo": "waka",
+   "titolo": "Flockaveli",
+   "anno": 2010,
+   "totale": 19,
+   "produttori": {
+    "Lex Luger": 11,
+    "Southside": 2,
+    "Drumma Boy": 1,
+    "L-Don Beatz": 1,
+    "Cedric «Yayo» Herbert": 1,
+    "Prince N. Purps": 1,
+    "Joey French": 1,
+    "Niko e Lil Jon": 1
+   },
+   "fonti": [
+    "wp-flockaveli"
+   ]
+  }
+ ],
+ "copie_sequestrate": {
+  "minimo": 50000,
+  "massimo": 80000,
+  "fonti": [
+   "xxl-raid",
+   "wp-dj-drama"
+  ]
+ },
+ "parole": [
+  {
+   "anno": 1991,
+   "testo": "la parola «trap» compare nei testi di qualche canzone"
+  },
+  {
+   "anno": 1999,
+   "testo": "nasce il suono moderno, secondo Wikipedia"
+  },
+  {
+   "anno": 2001,
+   "testo": "T.I. la usa in «Dope Boyz»"
+  },
+  {
+   "anno": 2003,
+   "testo": "T.I. la mette in copertina: «Trap Muzik»"
+  }
+ ],
+ "macchina": {
+  "nome": "Roland TR-808",
+  "produzione": [
+   1980,
+   1983
+  ],
+  "unita": 12000,
+  "prezzo_dollari": 1195,
+  "fonti": [
+   "wp-tr-808"
+  ]
+ }
 }
