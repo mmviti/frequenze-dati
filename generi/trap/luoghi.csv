@@ -1,11 +1,13 @@
 id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
-bankhead,Bankhead / Center Hill,quartiere,,,,33.776,-84.468,approssimate,,,,,,,verificato,wp-t-i,"{""artisti"": [""ti"", ""shawtylo""]}"
-bowen,Bowen Homes,case popolari,,,,33.787,-84.474,approssimate,,,,"Il video di 'What Up, What's Haapnin' di T.I. è girato qui.",,,verificato,wp-shawty-lo,"{""artisti"": [""shawtylo""]}"
-crucial,Club Crucial,locale,,,,,,mancanti,,,,,,,verificato,wp-t-i,"{""artisti"": [""ti""]}"
-decatur,Decatur,città,,,,33.775,-84.296,approssimate,,,,,,,verificato,wp-gucci-mane,"{""artisti"": [""gucci""]}"
-eastatl,East Atlanta (Zone 6),quartiere,,,,33.74,-84.34,approssimate,,,,,,,verificato,wp-gucci-mane,"{""artisti"": [""gucci""]}"
-patchwerk,PatchWerk Recording Studios,studio,,,,,,mancanti,,,,,,,verificato,wp-let-s-get-it-thug-motivation-101,"{""album"": [""Let's Get It: Thug Motivation 101""]}"
-stankonia,Stankonia Recording Studios,studio,,,,,,mancanti,,,,,,,verificato,wp-let-s-get-it-thug-motivation-101,"{""album"": [""Let's Get It: Thug Motivation 101""]}"
-dirtysouth,Dirty South Studios,studio,,,,,,mancanti,,,,,,,verificato,wp-let-s-get-it-thug-motivation-101,"{""album"": [""Let's Get It: Thug Motivation 101""]}"
-gh-hq,"Grand Hustle, 1425 Ellsworth Industrial",etichetta,,,,,,mancanti,,,,,,,verificato,wp-grand-hustle-records,"{""artisti"": [""ti""], ""id_raccolta"": ""gh_hq""}"
-forrest,"FCI Forrest City, Arkansas",carcere,,,,35.008,-90.79,approssimate,,,,,,,verificato,wp-t-i,"{""artisti"": [""ti""]}"
+bankhead,Bankhead,quartiere,,Atlanta,,33.7717,-84.4192,approssimate,,,,"La strada, Bankhead Highway, oggi si chiama Donald Lee Hollowell Parkway.",,,verificato,wp-t-i,"{""artisti"": [""ti"", ""shawtylo""]}"
+bowen,Bowen Homes,case popolari,,Atlanta,,33.783,-84.483,approssimate,,,,"104 palazzine di mattoni gialli, 650 appartamenti, costruite nel 1964 e demolite nel 2009. Il video di «What Up, What’s Haapnin’» di T.I. è girato qui.",,,verificato,wp-shawty-lo;wp-case-popolari,"{""artisti"": [""shawtylo""]}"
+crucial,Club Crucial,locale,,Atlanta,,33.7785,-84.4655,approssimate,,,,,,,verificato,wp-t-i,"{""artisti"": [""ti""]}"
+decatur,Decatur,città,,Decatur,,33.775,-84.296,approssimate,,,,,,,verificato,wp-gucci-mane,"{""artisti"": [""gucci""]}"
+eastatl,East Atlanta,quartiere,,Atlanta,,33.735,-84.335,approssimate,,,,"Mountain Park e i Sun Valley Apartments, su Bouldercrest: qui crescono Gucci Mane e OJ da Juiceman.",,,verificato,wp-gucci-mane;fader-gucci-2015,"{""artisti"": [""gucci""]}"
+patchwerk,PatchWerk,studio,1094 Hemphill Avenue,Atlanta,,33.785,-84.4045,approssimate,,,,"Aperto a metà 1995 da Bob Whitfield, giocatore degli Atlanta Falcons.",,,verificato,wp-let-s-get-it-thug-motivation-101;wp-patchwerk,"{""album"": [""Let's Get It: Thug Motivation 101""]}"
+stankonia,Stankonia,studio,,Atlanta,,33.7836,-84.4145,approssimate,,,,,,,verificato,wp-let-s-get-it-thug-motivation-101,"{""album"": [""Let's Get It: Thug Motivation 101""]}"
+dirtysouth,Dirty South Studios,studio,,Atlanta,,,,mancanti,,,,,,,verificato,wp-let-s-get-it-thug-motivation-101,"{""album"": [""Let's Get It: Thug Motivation 101""]}"
+gh-hq,Grand Hustle,etichetta,1425 Ellsworth Industrial,Atlanta,,33.7925,-84.4235,approssimate,,,,,,,verificato,wp-grand-hustle-records,"{""artisti"": [""ti""]}"
+magic-city,Magic City,strip club,241 Forsyth Street,Atlanta,,33.7475,-84.3975,approssimate,,,,Aperto nel 1985 da Michael «Magic» Barney in una ex tipografia.,,,verificato,atlanta-magazine;wp-magic-city,
+riverdale,Riverdale,città,,Riverdale,,33.5726,-84.4132,approssimate,,,,,,,verificato,wp-waka-flocka-flame,
+museo,Trap Music Museum,museo,,Atlanta,,33.771,-84.4085,approssimate,,,,Nato come mostra temporanea nell’ottobre 2018.,,,verificato,rbma-museo,
