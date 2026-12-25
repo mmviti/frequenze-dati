@@ -1,0 +1,323 @@
+{
+ "accese": [
+  {
+   "gruppo": "gauge",
+   "periodi": [
+    [
+     1991,
+     1994
+    ],
+    [
+     2010,
+     2010
+    ]
+   ],
+   "fonti": [
+    "wp-gauge"
+   ]
+  },
+  {
+   "gruppo": "capn-jazz",
+   "periodi": [
+    [
+     1989,
+     1995
+    ],
+    [
+     2010,
+     2010
+    ],
+    [
+     2017,
+     2017
+    ],
+    [
+     2024,
+     2025
+    ]
+   ],
+   "fonti": [
+    "wp-capn-jazz"
+   ]
+  },
+  {
+   "gruppo": "braid",
+   "periodi": [
+    [
+     1993,
+     1999
+    ],
+    [
+     2004,
+     2004
+    ],
+    [
+     2011,
+     2014
+    ],
+    [
+     2023,
+     2026
+    ]
+   ],
+   "fonti": [
+    "wp-braid"
+   ]
+  },
+  {
+   "gruppo": "boys-life",
+   "periodi": [
+    [
+     1993,
+     1997
+    ],
+    [
+     2015,
+     2015
+    ],
+    [
+     2024,
+     2025
+    ]
+   ],
+   "fonti": [
+    "wp-boys-life"
+   ]
+  },
+  {
+   "gruppo": "the-promise-ring",
+   "periodi": [
+    [
+     1995,
+     2002
+    ],
+    [
+     2005,
+     2005
+    ],
+    [
+     2012,
+     2012
+    ],
+    [
+     2015,
+     2016
+    ]
+   ],
+   "fonti": [
+    "wp-promise-ring"
+   ]
+  },
+  {
+   "gruppo": "joan-of-arc",
+   "periodi": [
+    [
+     1995,
+     2020
+    ]
+   ],
+   "fonti": [
+    "wp-joan-of-arc"
+   ]
+  },
+  {
+   "gruppo": "rainer-maria",
+   "periodi": [
+    [
+     1995,
+     2006
+    ],
+    [
+     2014,
+     2017
+    ],
+    [
+     2024,
+     2024
+    ]
+   ],
+   "fonti": [
+    "wp-rainer-maria"
+   ]
+  },
+  {
+   "gruppo": "cursive",
+   "periodi": [
+    [
+     1995,
+     1998
+    ],
+    [
+     1999,
+     2026
+    ]
+   ],
+   "fonti": [
+    "wp-cursive"
+   ]
+  },
+  {
+   "gruppo": "the-get-up-kids",
+   "periodi": [
+    [
+     1995,
+     2005
+    ],
+    [
+     2008,
+     2026
+    ]
+   ],
+   "fonti": [
+    "wp-get-up-kids"
+   ]
+  },
+  {
+   "gruppo": "american-football",
+   "periodi": [
+    [
+     1997,
+     2000
+    ],
+    [
+     2014,
+     2026
+    ]
+   ],
+   "fonti": [
+    "wp-american-football"
+   ]
+  },
+  {
+   "gruppo": "the-anniversary",
+   "periodi": [
+    [
+     1997,
+     2004
+    ],
+    [
+     2016,
+     2016
+    ],
+    [
+     2020,
+     2020
+    ],
+    [
+     2022,
+     2022
+    ],
+    [
+     2025,
+     2025
+    ]
+   ],
+   "fonti": [
+    "wp-anniversary"
+   ]
+  },
+  {
+   "gruppo": "ghosts-and-vodka",
+   "periodi": [
+    [
+     1998,
+     2001
+    ]
+   ],
+   "fonti": [
+    "wp-ghosts-vodka"
+   ]
+  },
+  {
+   "gruppo": "hey-mercedes",
+   "periodi": [
+    [
+     1999,
+     2005
+    ],
+    [
+     2007,
+     2007
+    ],
+    [
+     2016,
+     2017
+    ],
+    [
+     2025,
+     2026
+    ]
+   ],
+   "fonti": [
+    "wp-hey-mercedes"
+   ]
+  },
+  {
+   "gruppo": "owls",
+   "periodi": [
+    [
+     2001,
+     2002
+    ],
+    [
+     2012,
+     2014
+    ]
+   ],
+   "fonti": [
+    "wp-owls"
+   ]
+  }
+ ],
+ "nota_accese": "Anni in cui il gruppo esiste o torna a suonare, secondo la voce di Wikipedia. Un solo concerto accende tutto l’anno.",
+ "accordature": [
+  {
+   "id": "normale",
+   "nome": "Normale",
+   "note": [
+    "E2",
+    "A2",
+    "D3",
+    "G3",
+    "B3",
+    "E4"
+   ],
+   "midi": [
+    40,
+    45,
+    50,
+    55,
+    59,
+    64
+   ]
+  },
+  {
+   "id": "facgce",
+   "nome": "FACGCE",
+   "note": [
+    "F2",
+    "A2",
+    "C3",
+    "G3",
+    "C4",
+    "E4"
+   ],
+   "midi": [
+    41,
+    45,
+    48,
+    55,
+    60,
+    64
+   ],
+   "brani": [
+    "Never Meant",
+    "For Sure"
+   ],
+   "fonti": [
+    "ragajunglism",
+    "guitar-world-2024"
+   ]
+  }
+ ]
+}
