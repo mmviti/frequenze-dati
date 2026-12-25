@@ -1,0 +1,13 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+tavastia,Tavastia,locale,Urho Kekkosen katu 4–6,Helsinki,,60.16858,24.93292,da_fonte,wp-tavastia,,,700 posti. Sotto c’è il Semifinal.,,,verificato,wp-tavastia,
+finnvox,Finnvox,studio,,"Helsinki, Pitäjänmäki",,60.22111,24.85111,da_fonte,wp-finnvox,,,Dal 1965.,,,verificato,wp-finnvox,
+lepakko,Lepakko,centro sociale,Porkkalankatu 1,"Helsinki, Ruoholahti",1979–1999,60.16472,24.91444,da_fonte,wp-lepakko,,,,,,verificato,wp-lepakko,
+nosturi,Nosturi,locale,Telakkakatu 8,"Helsinki, Punavuori",1999–2019,60.15972,24.93083,da_fonte,wp-nosturi,,,,,,verificato,wp-nosturi,
+munkkiniemi,"MD, Munkkiniemi",studio,,"Helsinki, Munkkiniemi",,60.198,24.876,approssimate,,,,,,,verificato,wp-greatest-lovesongs,
+oulunkyla,Oulunkylä,quartiere,,Helsinki,,60.229,24.965,approssimate,,,,Il quartiere dove cresce Ville Valo.,,,verificato,wp-valo,
+helsinki,Helsinki,città,,Helsinki,,60.1699,24.9384,approssimate,,,,,,,verificato,wp-him,
+oulu,Oulu,città,,Oulu,,65.0121,25.4651,approssimate,,,,,,,verificato,wp-sentenced,
+raahe,Raahe,città,,Raahe,,64.684,24.479,approssimate,,,,,,,verificato,wp-charon,
+tampere,Tampere,città,,Tampere,,61.4978,23.761,approssimate,,,,,,,verificato,wp-negative,
+lahti,Lahti,città,,Lahti,,60.9827,25.6612,approssimate,,,,,,,verificato,wp-entwine,
+kouvola,Kouvola,città,,Kouvola,,60.8681,26.7042,approssimate,,,,,,,verificato,wp-to-die-for,

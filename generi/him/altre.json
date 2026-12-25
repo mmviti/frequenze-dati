@@ -1,0 +1,652 @@
+{
+ "brani": [
+  {
+   "uscita": "him-greatest-lovesongs-vol-666-1997",
+   "n": 1,
+   "titolo": "For You",
+   "secondi": 240,
+   "fonti": "wp-greatest-lovesongs"
+  },
+  {
+   "uscita": "him-greatest-lovesongs-vol-666-1997",
+   "n": 2,
+   "titolo": "Your Sweet Six Six Six",
+   "secondi": 252,
+   "fonti": "wp-greatest-lovesongs"
+  },
+  {
+   "uscita": "him-greatest-lovesongs-vol-666-1997",
+   "n": 3,
+   "titolo": "Wicked Game",
+   "secondi": 234,
+   "fonti": "wp-greatest-lovesongs",
+   "nota": "Cover di Chris Isaak: è il pezzo che li ha fatti conoscere."
+  },
+  {
+   "uscita": "him-greatest-lovesongs-vol-666-1997",
+   "n": 4,
+   "titolo": "The Heartless",
+   "secondi": 243,
+   "fonti": "wp-greatest-lovesongs"
+  },
+  {
+   "uscita": "him-greatest-lovesongs-vol-666-1997",
+   "n": 5,
+   "titolo": "Our Diabolikal Rapture",
+   "secondi": 321,
+   "fonti": "wp-greatest-lovesongs"
+  },
+  {
+   "uscita": "him-greatest-lovesongs-vol-666-1997",
+   "n": 6,
+   "titolo": "It’s All Tears",
+   "secondi": 224,
+   "fonti": "wp-greatest-lovesongs"
+  },
+  {
+   "uscita": "him-greatest-lovesongs-vol-666-1997",
+   "n": 7,
+   "titolo": "When Love and Death Embrace",
+   "secondi": 368,
+   "fonti": "wp-greatest-lovesongs"
+  },
+  {
+   "uscita": "him-greatest-lovesongs-vol-666-1997",
+   "n": 8,
+   "titolo": "The Beginning of the End",
+   "secondi": 247,
+   "fonti": "wp-greatest-lovesongs"
+  },
+  {
+   "uscita": "him-greatest-lovesongs-vol-666-1997",
+   "n": 9,
+   "titolo": "(Don’t Fear) The Reaper",
+   "secondi": 390,
+   "fonti": "wp-greatest-lovesongs",
+   "nota": "Cover dei Blue Öyster Cult. In fondo al disco c’è anche una traccia nascosta senza titolo, che non contiamo."
+  },
+  {
+   "uscita": "him-razorblade-romance-2000",
+   "n": 1,
+   "titolo": "I Love You (Prelude to Tragedy)",
+   "secondi": 189,
+   "fonti": "wp-razorblade"
+  },
+  {
+   "uscita": "him-razorblade-romance-2000",
+   "n": 2,
+   "titolo": "Poison Girl",
+   "secondi": 231,
+   "fonti": "wp-razorblade"
+  },
+  {
+   "uscita": "him-razorblade-romance-2000",
+   "n": 3,
+   "titolo": "Join Me in Death",
+   "secondi": 216,
+   "fonti": "wp-razorblade",
+   "nota": "Prima in Finlandia e in Germania."
+  },
+  {
+   "uscita": "him-razorblade-romance-2000",
+   "n": 4,
+   "titolo": "Right Here in My Arms",
+   "secondi": 243,
+   "fonti": "wp-razorblade"
+  },
+  {
+   "uscita": "him-razorblade-romance-2000",
+   "n": 5,
+   "titolo": "Gone with the Sin",
+   "secondi": 262,
+   "fonti": "wp-razorblade"
+  },
+  {
+   "uscita": "him-razorblade-romance-2000",
+   "n": 6,
+   "titolo": "Razorblade Kiss",
+   "secondi": 258,
+   "fonti": "wp-razorblade"
+  },
+  {
+   "uscita": "him-razorblade-romance-2000",
+   "n": 7,
+   "titolo": "Bury Me Deep Inside Your Heart",
+   "secondi": 256,
+   "fonti": "wp-razorblade"
+  },
+  {
+   "uscita": "him-razorblade-romance-2000",
+   "n": 8,
+   "titolo": "Heaven Tonight",
+   "secondi": 198,
+   "fonti": "wp-razorblade"
+  },
+  {
+   "uscita": "him-razorblade-romance-2000",
+   "n": 9,
+   "titolo": "Death Is in Love with Us",
+   "secondi": 178,
+   "fonti": "wp-razorblade"
+  },
+  {
+   "uscita": "him-razorblade-romance-2000",
+   "n": 10,
+   "titolo": "Resurrection",
+   "secondi": 219,
+   "fonti": "wp-razorblade"
+  },
+  {
+   "uscita": "him-razorblade-romance-2000",
+   "n": 11,
+   "titolo": "One Last Time",
+   "secondi": 310,
+   "fonti": "wp-razorblade"
+  },
+  {
+   "uscita": "him-deep-shadows-and-brilliant-highlights-2001",
+   "n": 1,
+   "titolo": "Salt in Our Wounds",
+   "secondi": 238,
+   "fonti": "wp-deep-shadows"
+  },
+  {
+   "uscita": "him-deep-shadows-and-brilliant-highlights-2001",
+   "n": 2,
+   "titolo": "Heartache Every Moment",
+   "secondi": 236,
+   "fonti": "wp-deep-shadows"
+  },
+  {
+   "uscita": "him-deep-shadows-and-brilliant-highlights-2001",
+   "n": 3,
+   "titolo": "Lose You Tonight",
+   "secondi": 222,
+   "fonti": "wp-deep-shadows"
+  },
+  {
+   "uscita": "him-deep-shadows-and-brilliant-highlights-2001",
+   "n": 4,
+   "titolo": "In Joy and Sorrow",
+   "secondi": 240,
+   "fonti": "wp-deep-shadows"
+  },
+  {
+   "uscita": "him-deep-shadows-and-brilliant-highlights-2001",
+   "n": 5,
+   "titolo": "Pretending",
+   "secondi": 235,
+   "fonti": "wp-deep-shadows"
+  },
+  {
+   "uscita": "him-deep-shadows-and-brilliant-highlights-2001",
+   "n": 6,
+   "titolo": "Close to the Flame",
+   "secondi": 226,
+   "fonti": "wp-deep-shadows"
+  },
+  {
+   "uscita": "him-deep-shadows-and-brilliant-highlights-2001",
+   "n": 7,
+   "titolo": "Please Don’t Let It Go",
+   "secondi": 269,
+   "fonti": "wp-deep-shadows"
+  },
+  {
+   "uscita": "him-deep-shadows-and-brilliant-highlights-2001",
+   "n": 8,
+   "titolo": "Beautiful",
+   "secondi": 273,
+   "fonti": "wp-deep-shadows"
+  },
+  {
+   "uscita": "him-deep-shadows-and-brilliant-highlights-2001",
+   "n": 9,
+   "titolo": "Don’t Close Your Heart",
+   "secondi": 279,
+   "fonti": "wp-deep-shadows"
+  },
+  {
+   "uscita": "him-deep-shadows-and-brilliant-highlights-2001",
+   "n": 10,
+   "titolo": "Love You Like I Do",
+   "secondi": 314,
+   "fonti": "wp-deep-shadows"
+  },
+  {
+   "uscita": "him-love-metal-2003",
+   "n": 1,
+   "titolo": "Buried Alive by Love",
+   "secondi": 301,
+   "fonti": "wp-love-metal"
+  },
+  {
+   "uscita": "him-love-metal-2003",
+   "n": 2,
+   "titolo": "The Funeral of Hearts",
+   "secondi": 270,
+   "fonti": "wp-love-metal"
+  },
+  {
+   "uscita": "him-love-metal-2003",
+   "n": 3,
+   "titolo": "Beyond Redemption",
+   "secondi": 268,
+   "fonti": "wp-love-metal"
+  },
+  {
+   "uscita": "him-love-metal-2003",
+   "n": 4,
+   "titolo": "Sweet Pandemonium",
+   "secondi": 345,
+   "fonti": "wp-love-metal"
+  },
+  {
+   "uscita": "him-love-metal-2003",
+   "n": 5,
+   "titolo": "Soul on Fire",
+   "secondi": 242,
+   "fonti": "wp-love-metal"
+  },
+  {
+   "uscita": "him-love-metal-2003",
+   "n": 6,
+   "titolo": "The Sacrament",
+   "secondi": 272,
+   "fonti": "wp-love-metal"
+  },
+  {
+   "uscita": "him-love-metal-2003",
+   "n": 7,
+   "titolo": "This Fortress of Tears",
+   "secondi": 346,
+   "fonti": "wp-love-metal"
+  },
+  {
+   "uscita": "him-love-metal-2003",
+   "n": 8,
+   "titolo": "Circle of Fear",
+   "secondi": 327,
+   "fonti": "wp-love-metal"
+  },
+  {
+   "uscita": "him-love-metal-2003",
+   "n": 9,
+   "titolo": "Endless Dark",
+   "secondi": 335,
+   "fonti": "wp-love-metal"
+  },
+  {
+   "uscita": "him-love-metal-2003",
+   "n": 10,
+   "titolo": "The Path",
+   "secondi": 464,
+   "fonti": "wp-love-metal",
+   "nota": "La più lunga di Love Metal."
+  },
+  {
+   "uscita": "him-dark-light-2005",
+   "n": 1,
+   "titolo": "Vampire Heart",
+   "secondi": 286,
+   "fonti": "wp-dark-light"
+  },
+  {
+   "uscita": "him-dark-light-2005",
+   "n": 2,
+   "titolo": "Rip Out the Wings of a Butterfly",
+   "secondi": 210,
+   "fonti": "wp-dark-light"
+  },
+  {
+   "uscita": "him-dark-light-2005",
+   "n": 3,
+   "titolo": "Under the Rose",
+   "secondi": 290,
+   "fonti": "wp-dark-light"
+  },
+  {
+   "uscita": "him-dark-light-2005",
+   "n": 4,
+   "titolo": "Killing Loneliness",
+   "secondi": 269,
+   "fonti": "wp-dark-light"
+  },
+  {
+   "uscita": "him-dark-light-2005",
+   "n": 5,
+   "titolo": "Dark Light",
+   "secondi": 271,
+   "fonti": "wp-dark-light"
+  },
+  {
+   "uscita": "him-dark-light-2005",
+   "n": 6,
+   "titolo": "Behind the Crimson Door",
+   "secondi": 277,
+   "fonti": "wp-dark-light"
+  },
+  {
+   "uscita": "him-dark-light-2005",
+   "n": 7,
+   "titolo": "The Face of God",
+   "secondi": 276,
+   "fonti": "wp-dark-light"
+  },
+  {
+   "uscita": "him-dark-light-2005",
+   "n": 8,
+   "titolo": "Drunk on Shadows",
+   "secondi": 229,
+   "fonti": "wp-dark-light"
+  },
+  {
+   "uscita": "him-dark-light-2005",
+   "n": 9,
+   "titolo": "Play Dead",
+   "secondi": 276,
+   "fonti": "wp-dark-light"
+  },
+  {
+   "uscita": "him-dark-light-2005",
+   "n": 10,
+   "titolo": "In the Nightside of Eden",
+   "secondi": 340,
+   "fonti": "wp-dark-light"
+  },
+  {
+   "uscita": "him-venus-doom-2007",
+   "n": 1,
+   "titolo": "Venus Doom",
+   "secondi": 308,
+   "fonti": "wp-venus-doom"
+  },
+  {
+   "uscita": "him-venus-doom-2007",
+   "n": 2,
+   "titolo": "Love in Cold Blood",
+   "secondi": 355,
+   "fonti": "wp-venus-doom"
+  },
+  {
+   "uscita": "him-venus-doom-2007",
+   "n": 3,
+   "titolo": "Passion’s Killing Floor",
+   "secondi": 310,
+   "fonti": "wp-venus-doom"
+  },
+  {
+   "uscita": "him-venus-doom-2007",
+   "n": 4,
+   "titolo": "The Kiss of Dawn",
+   "secondi": 354,
+   "fonti": "wp-venus-doom"
+  },
+  {
+   "uscita": "him-venus-doom-2007",
+   "n": 5,
+   "titolo": "Sleepwalking Past Hope",
+   "secondi": 603,
+   "fonti": "wp-venus-doom",
+   "nota": "La più lunga degli otto album, e la prima sia nella lista di Kerrang! sia nel voto dei lettori di Metal Hammer."
+  },
+  {
+   "uscita": "him-venus-doom-2007",
+   "n": 6,
+   "titolo": "Dead Lovers’ Lane",
+   "secondi": 269,
+   "fonti": "wp-venus-doom"
+  },
+  {
+   "uscita": "him-venus-doom-2007",
+   "n": 7,
+   "titolo": "Song or Suicide",
+   "secondi": 70,
+   "fonti": "wp-venus-doom"
+  },
+  {
+   "uscita": "him-venus-doom-2007",
+   "n": 8,
+   "titolo": "Bleed Well",
+   "secondi": 264,
+   "fonti": "wp-venus-doom"
+  },
+  {
+   "uscita": "him-venus-doom-2007",
+   "n": 9,
+   "titolo": "Cyanide Sun",
+   "secondi": 357,
+   "fonti": "wp-venus-doom"
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "n": 1,
+   "titolo": "In Venere Veritas",
+   "secondi": 216,
+   "fonti": "wp-screamworks"
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "n": 2,
+   "titolo": "Scared to Death",
+   "secondi": 221,
+   "fonti": "wp-screamworks"
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "n": 3,
+   "titolo": "Heartkiller",
+   "secondi": 209,
+   "fonti": "wp-screamworks"
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "n": 4,
+   "titolo": "Dying Song",
+   "secondi": 212,
+   "fonti": "wp-screamworks"
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "n": 5,
+   "titolo": "Disarm Me",
+   "secondi": 239,
+   "fonti": "wp-screamworks"
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "n": 6,
+   "titolo": "Love, the Hardest Way",
+   "secondi": 199,
+   "fonti": "wp-screamworks"
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "n": 7,
+   "titolo": "Katherine Wheel",
+   "secondi": 206,
+   "fonti": "wp-screamworks"
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "n": 8,
+   "titolo": "In the Arms of Rain",
+   "secondi": 227,
+   "fonti": "wp-screamworks"
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "n": 9,
+   "titolo": "Ode to Solitude",
+   "secondi": 238,
+   "fonti": "wp-screamworks"
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "n": 10,
+   "titolo": "Shatter Me with Hope",
+   "secondi": 232,
+   "fonti": "wp-screamworks"
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "n": 11,
+   "titolo": "Acoustic Funeral",
+   "secondi": 238,
+   "fonti": "wp-screamworks"
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "n": 12,
+   "titolo": "Like St. Valentine",
+   "secondi": 195,
+   "fonti": "wp-screamworks"
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "n": 13,
+   "titolo": "The Foreboding Sense of Impending Happiness",
+   "secondi": 183,
+   "fonti": "wp-screamworks"
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "n": 1,
+   "titolo": "Unleash the Red",
+   "secondi": 67,
+   "fonti": "wp-tears",
+   "strumentale": true
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "n": 2,
+   "titolo": "All Lips Go Blue",
+   "secondi": 229,
+   "fonti": "wp-tears"
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "n": 3,
+   "titolo": "Love Without Tears",
+   "secondi": 217,
+   "fonti": "wp-tears"
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "n": 4,
+   "titolo": "I Will Be the End of You",
+   "secondi": 213,
+   "fonti": "wp-tears"
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "n": 5,
+   "titolo": "Tears on Tape",
+   "secondi": 201,
+   "fonti": "wp-tears"
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "n": 6,
+   "titolo": "Into the Night",
+   "secondi": 216,
+   "fonti": "wp-tears"
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "n": 7,
+   "titolo": "Hearts at War",
+   "secondi": 226,
+   "fonti": "wp-tears"
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "n": 8,
+   "titolo": "Trapped in Autumn",
+   "secondi": 93,
+   "fonti": "wp-tears",
+   "strumentale": true
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "n": 9,
+   "titolo": "No Love",
+   "secondi": 210,
+   "fonti": "wp-tears"
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "n": 10,
+   "titolo": "Drawn & Quartered",
+   "secondi": 313,
+   "fonti": "wp-tears"
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "n": 11,
+   "titolo": "Lucifer’s Chorale",
+   "secondi": 78,
+   "fonti": "wp-tears",
+   "strumentale": true
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "n": 12,
+   "titolo": "W.L.S.T.D.",
+   "secondi": 252,
+   "fonti": "wp-tears"
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "n": 13,
+   "titolo": "Kiss the Void",
+   "secondi": 141,
+   "fonti": "wp-tears",
+   "strumentale": true
+  }
+ ],
+ "foto": [
+  {
+   "id": "valo-2001",
+   "file": "valo-2001.jpg",
+   "didascalia": "Ville Valo nell’estate di Deep Shadows, 7 luglio 2001",
+   "data": "2001-07-07",
+   "luogo": "",
+   "autore": "Touho_T",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ville_Valo_2001.jpg",
+   "larghezza": 1280,
+   "altezza": 960,
+   "consultata": "2026-12-25"
+  },
+  {
+   "id": "valo-2007",
+   "file": "valo-2007.jpg",
+   "didascalia": "Ville Valo sul palco, 14 luglio 2007",
+   "data": "2007-07-14",
+   "luogo": "",
+   "autore": "Tuomas Vitikainen",
+   "licenza": "CC BY-SA 3.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ville_Valo_performing.jpg",
+   "larghezza": 853,
+   "altezza": 1280,
+   "consultata": "2026-12-25"
+  },
+  {
+   "id": "varsavia-2013",
+   "file": "varsavia-2013.jpg",
+   "didascalia": "Ville Valo e Burton al festival Ursynalia, 1 giugno 2013",
+   "data": "2013-06-01",
+   "luogo": "Varsavia",
+   "autore": "Spens03",
+   "licenza": "CC BY-SA 3.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ursynalia2013,HIM_s06.jpg",
+   "larghezza": 1280,
+   "altezza": 854,
+   "consultata": "2026-12-25"
+  }
+ ]
+}

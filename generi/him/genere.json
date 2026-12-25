@@ -1,0 +1,24 @@
+{
+ "id": "him",
+ "tipo": "focus",
+ "titolo_di_lavoro": "The Funeral of Hearts",
+ "perimetro": "Gli HIM, da Oulunkylä (1991) all’ultima notte al Tavastia (2017)",
+ "raccolti_il": "2026-12-25",
+ "riusa": [
+  {
+   "genere": "love-metal",
+   "gruppo": "him",
+   "salta": [
+    "canone"
+   ]
+  }
+ ],
+ "nota": "Qui ci sono solo i dati che la scena non ha: gli eventi della band, le liste di dischi e canzoni e le durate dei brani degli otto album (altre.json, brani). Il resto si riprende da love-metal con \"riusa\".",
+ "scena": {
+  "id": "lovemetal",
+  "pagina": "love-metal/",
+  "titolo": "Buio alle tre",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/love-metal/him/."
+ },
+ "foto": "Le foto stanno in foto/him/ (copie ridotte da Wikimedia Commons, solo licenze libere); autore, licenza e pagina in altre.json (foto). Vanno sempre mostrate con il credito."
+}
