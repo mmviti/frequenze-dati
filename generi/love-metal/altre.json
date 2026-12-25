@@ -1,0 +1,653 @@
+{
+ "solstizio": {
+  "alba": "9:23",
+  "tramonto": "15:12",
+  "fonti": [
+   "yle-solstizio"
+  ]
+ },
+ "luce_helsinki": [
+  [
+   1,
+   564,
+   922
+  ],
+  [
+   6,
+   561,
+   930
+  ],
+  [
+   11,
+   556,
+   939
+  ],
+  [
+   16,
+   549,
+   950
+  ],
+  [
+   21,
+   540,
+   961
+  ],
+  [
+   26,
+   530,
+   974
+  ],
+  [
+   31,
+   519,
+   987
+  ],
+  [
+   36,
+   508,
+   1000
+  ],
+  [
+   41,
+   495,
+   1014
+  ],
+  [
+   46,
+   482,
+   1027
+  ],
+  [
+   51,
+   468,
+   1041
+  ],
+  [
+   56,
+   454,
+   1054
+  ],
+  [
+   61,
+   439,
+   1067
+  ],
+  [
+   66,
+   424,
+   1080
+  ],
+  [
+   71,
+   409,
+   1092
+  ],
+  [
+   76,
+   394,
+   1105
+  ],
+  [
+   81,
+   379,
+   1117
+  ],
+  [
+   86,
+   423,
+   1189
+  ],
+  [
+   91,
+   408,
+   1201
+  ],
+  [
+   96,
+   393,
+   1213
+  ],
+  [
+   101,
+   378,
+   1226
+  ],
+  [
+   106,
+   363,
+   1238
+  ],
+  [
+   111,
+   348,
+   1250
+  ],
+  [
+   116,
+   333,
+   1263
+  ],
+  [
+   121,
+   319,
+   1275
+  ],
+  [
+   126,
+   306,
+   1288
+  ],
+  [
+   131,
+   293,
+   1300
+  ],
+  [
+   136,
+   281,
+   1312
+  ],
+  [
+   141,
+   269,
+   1324
+  ],
+  [
+   146,
+   259,
+   1335
+  ],
+  [
+   151,
+   250,
+   1345
+  ],
+  [
+   156,
+   243,
+   1354
+  ],
+  [
+   161,
+   238,
+   1361
+  ],
+  [
+   166,
+   234,
+   1366
+  ],
+  [
+   171,
+   233,
+   1369
+  ],
+  [
+   176,
+   235,
+   1370
+  ],
+  [
+   181,
+   238,
+   1369
+  ],
+  [
+   186,
+   244,
+   1365
+  ],
+  [
+   191,
+   251,
+   1359
+  ],
+  [
+   196,
+   260,
+   1352
+  ],
+  [
+   201,
+   271,
+   1342
+  ],
+  [
+   206,
+   282,
+   1332
+  ],
+  [
+   211,
+   293,
+   1321
+  ],
+  [
+   216,
+   305,
+   1308
+  ],
+  [
+   221,
+   317,
+   1295
+  ],
+  [
+   226,
+   329,
+   1281
+  ],
+  [
+   231,
+   341,
+   1267
+  ],
+  [
+   236,
+   354,
+   1253
+  ],
+  [
+   241,
+   365,
+   1238
+  ],
+  [
+   246,
+   377,
+   1223
+  ],
+  [
+   251,
+   389,
+   1207
+  ],
+  [
+   256,
+   401,
+   1192
+  ],
+  [
+   261,
+   412,
+   1176
+  ],
+  [
+   266,
+   424,
+   1161
+  ],
+  [
+   271,
+   436,
+   1146
+  ],
+  [
+   276,
+   448,
+   1130
+  ],
+  [
+   281,
+   460,
+   1115
+  ],
+  [
+   286,
+   472,
+   1100
+  ],
+  [
+   291,
+   485,
+   1086
+  ],
+  [
+   296,
+   497,
+   1071
+  ],
+  [
+   301,
+   510,
+   1058
+  ],
+  [
+   306,
+   464,
+   984
+  ],
+  [
+   311,
+   477,
+   971
+  ],
+  [
+   316,
+   490,
+   959
+  ],
+  [
+   321,
+   503,
+   948
+  ],
+  [
+   326,
+   515,
+   938
+  ],
+  [
+   331,
+   527,
+   930
+  ],
+  [
+   336,
+   537,
+   922
+  ],
+  [
+   341,
+   547,
+   917
+  ],
+  [
+   346,
+   555,
+   913
+  ],
+  [
+   351,
+   560,
+   912
+  ],
+  [
+   356,
+   564,
+   913
+  ],
+  [
+   361,
+   565,
+   916
+  ]
+ ],
+ "luce_album": [
+  {
+   "uscita": "him-greatest-lovesongs-vol-666-1997",
+   "giorno": 307,
+   "alba": 466,
+   "tramonto": 982
+  },
+  {
+   "uscita": "him-razorblade-romance-2000",
+   "giorno": 24,
+   "alba": 534,
+   "tramonto": 969
+  },
+  {
+   "uscita": "him-deep-shadows-and-brilliant-highlights-2001",
+   "giorno": 239,
+   "alba": 361,
+   "tramonto": 1244
+  },
+  {
+   "uscita": "him-love-metal-2003",
+   "giorno": 101,
+   "alba": 378,
+   "tramonto": 1226
+  },
+  {
+   "uscita": "him-dark-light-2005",
+   "giorno": 269,
+   "alba": 431,
+   "tramonto": 1152
+  },
+  {
+   "uscita": "him-venus-doom-2007",
+   "giorno": 257,
+   "alba": 403,
+   "tramonto": 1189
+  },
+  {
+   "uscita": "him-screamworks-love-in-theory-and-practice-2010",
+   "giorno": 39,
+   "alba": 500,
+   "tramonto": 1009
+  },
+  {
+   "uscita": "him-tears-on-tape-2013",
+   "giorno": 116,
+   "alba": 333,
+   "tramonto": 1263
+  },
+  {
+   "uscita": "the-69-eyes-bump-n-grind-1992",
+   "giorno": 78,
+   "alba": 388,
+   "tramonto": 1109
+  },
+  {
+   "uscita": "the-69-eyes-savage-garden-1995",
+   "giorno": 100,
+   "alba": 381,
+   "tramonto": 1223
+  },
+  {
+   "uscita": "the-69-eyes-wrap-your-troubles-in-dreams-1997",
+   "giorno": 41,
+   "alba": 495,
+   "tramonto": 1014
+  },
+  {
+   "uscita": "the-69-eyes-wasting-the-dawn-1999",
+   "giorno": 53,
+   "alba": 462,
+   "tramonto": 1046
+  },
+  {
+   "uscita": "the-69-eyes-blessed-be-2000",
+   "giorno": 266,
+   "alba": 424,
+   "tramonto": 1161
+  },
+  {
+   "uscita": "the-69-eyes-paris-kills-2002",
+   "giorno": 113,
+   "alba": 342,
+   "tramonto": 1255
+  },
+  {
+   "uscita": "the-69-eyes-devils-2004",
+   "giorno": 299,
+   "alba": 505,
+   "tramonto": 1063
+  },
+  {
+   "uscita": "the-69-eyes-angels-2007",
+   "giorno": 59,
+   "alba": 445,
+   "tramonto": 1062
+  },
+  {
+   "uscita": "the-69-eyes-back-in-blood-2009",
+   "giorno": 238,
+   "alba": 358,
+   "tramonto": 1247
+  },
+  {
+   "uscita": "the-69-eyes-x-2012",
+   "giorno": 272,
+   "alba": 438,
+   "tramonto": 1143
+  },
+  {
+   "uscita": "the-69-eyes-universal-monsters-2016",
+   "giorno": 113,
+   "alba": 342,
+   "tramonto": 1255
+  },
+  {
+   "uscita": "the-69-eyes-west-end-2019",
+   "giorno": 256,
+   "alba": 401,
+   "tramonto": 1192
+  },
+  {
+   "uscita": "the-69-eyes-death-of-darkness-2023",
+   "giorno": 111,
+   "alba": 348,
+   "tramonto": 1250
+  },
+  {
+   "uscita": "sentenced-north-from-here-1993",
+   "giorno": 152,
+   "alba": 249,
+   "tramonto": 1347
+  },
+  {
+   "uscita": "sentenced-amok-1995",
+   "giorno": 3,
+   "alba": 563,
+   "tramonto": 925
+  },
+  {
+   "uscita": "sentenced-down-1996",
+   "giorno": 316,
+   "alba": 490,
+   "tramonto": 959
+  },
+  {
+   "uscita": "sentenced-frozen-1998",
+   "giorno": 196,
+   "alba": 260,
+   "tramonto": 1352
+  },
+  {
+   "uscita": "sentenced-crimson-2000",
+   "giorno": 17,
+   "alba": 547,
+   "tramonto": 952
+  },
+  {
+   "uscita": "sentenced-the-cold-white-light-2002",
+   "giorno": 133,
+   "alba": 288,
+   "tramonto": 1305
+  },
+  {
+   "uscita": "sentenced-the-funeral-album-2005",
+   "giorno": 150,
+   "alba": 252,
+   "tramonto": 1343
+  },
+  {
+   "uscita": "charon-songs-for-the-sinners-2005",
+   "giorno": 243,
+   "alba": 370,
+   "tramonto": 1232
+  },
+  {
+   "uscita": "to-die-for-wounds-wide-open-2006",
+   "giorno": 277,
+   "alba": 450,
+   "tramonto": 1127
+  },
+  {
+   "uscita": "entwine-painstained-2009",
+   "giorno": 28,
+   "alba": 526,
+   "tramonto": 979
+  },
+  {
+   "uscita": "entwine-chaotic-nation-2015",
+   "giorno": 275,
+   "alba": 445,
+   "tramonto": 1133
+  }
+ ],
+ "nota_luce": "Calcolo nostro con la formula NOAA, coordinate 60,17 N 24,94 E, ora locale con l’ora legale del 2005 per la curva e dell’anno di uscita per i dischi. Controllato con gli orari di Yle per il 21 dicembre: un minuto di scarto.",
+ "cover": [
+  {
+   "canzone": "(Don’t Fear) The Reaper",
+   "originale": "Blue Öyster Cult",
+   "anno": 1976,
+   "gruppo": "him",
+   "cover": 1997,
+   "dove": "Greatest Lovesongs Vol. 666",
+   "fonti": [
+    "wp-reaper",
+    "wp-greatest-lovesongs"
+   ]
+  },
+  {
+   "canzone": "Wicked Game",
+   "originale": "Chris Isaak",
+   "anno": 1989,
+   "gruppo": "him",
+   "cover": 1996,
+   "dove": "666 Ways to Love: Prologue",
+   "fonti": [
+    "wp-wicked-game",
+    "wp-prologue"
+   ]
+  },
+  {
+   "canzone": "Solitary Man",
+   "originale": "Neil Diamond",
+   "anno": 1966,
+   "gruppo": "him",
+   "cover": 2004,
+   "dove": "And Love Said No",
+   "fonti": [
+    "wp-solitary-man"
+   ]
+  },
+  {
+   "canzone": "Poison Heart",
+   "originale": "Ramones",
+   "anno": 1992,
+   "gruppo": "him",
+   "cover": 2005,
+   "dove": "lato B di Wings of a Butterfly",
+   "fonti": [
+    "wp-poison-heart"
+   ]
+  },
+  {
+   "canzone": "In the Heat of the Night",
+   "originale": "Sandra",
+   "anno": 1985,
+   "gruppo": "to-die-for",
+   "cover": 1999,
+   "dove": "All Eternity",
+   "fonti": [
+    "wp-heat-of-the-night"
+   ]
+  },
+  {
+   "canzone": "New Year’s Day",
+   "originale": "U2",
+   "anno": 1983,
+   "gruppo": "to-die-for",
+   "cover": 2005,
+   "dove": "IV",
+   "fonti": [
+    "wp-new-years-day",
+    "goth-finlandia"
+   ]
+  },
+  {
+   "canzone": "The Trooper",
+   "originale": "Iron Maiden",
+   "anno": 1983,
+   "gruppo": "sentenced",
+   "cover": 1994,
+   "dove": "The Trooper",
+   "fonti": [
+    "wp-trooper"
+   ]
+  }
+ ]
+}
