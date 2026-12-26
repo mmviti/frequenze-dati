@@ -218,7 +218,7 @@
   "influenze": {
    "descrizione": "influenze/influenze.csv: una riga per filo, da chi influenza a chi riceve. Mai senza fonte.",
    "campi": {
-    "da": {"tipo": "id", "obbligatorio": true, "descrizione": "Un genere di generi/, una radice, o merseybeat (la storia sta in quattrogiri)."},
+    "da": {"tipo": "id", "obbligatorio": true, "descrizione": "Un genere di generi/ o una radice."},
     "a": {"tipo": "id", "obbligatorio": true},
     "tipo": {"tipo": "elenco", "valori": ["influenza", "reazione"], "obbligatorio": true, "descrizione": "reazione = il genere nasce contro l'altro."},
     "nota": {"tipo": "testo", "obbligatorio": true, "descrizione": "Il perché del filo, in una riga: si legge nella pagina."},
