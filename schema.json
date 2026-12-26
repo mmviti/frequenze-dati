@@ -197,7 +197,7 @@
     "gruppo": {"tipo": "rif", "tabella": "gruppi", "descrizione": "Se l'artista è nella tabella gruppi del genere."},
     "uscita": {"tipo": "rif", "tabella": "uscite", "descrizione": "Il disco nella tabella uscite, se c'è."},
     "lista": {"tipo": "rif", "tabella": "fonti", "obbligatorio": true, "descrizione": "La lista della critica, cioè una riga della tabella fonti."},
-    "posizione": {"tipo": "intero", "obbligatorio": true, "descrizione": "1 = primo posto."},
+    "posizione": {"tipo": "intero", "descrizione": "1 = primo posto. Vuota se la lista non è in ordine: tutte le sue voci valgono come metà lista."},
     "su": {"tipo": "intero", "obbligatorio": true, "descrizione": "Quante voci ha la lista in tutto."},
     "nota": {}, "discordanza": {}, "verifica": {}, "stato": {}, "fonti": {}
    }
