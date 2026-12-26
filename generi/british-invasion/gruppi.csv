@@ -1,0 +1,21 @@
+id,nome,ruolo,citta,inizio,fine,serie,nota,discordanza,verifica,stato,fonti,extra
+beatles,The Beatles,centro,Liverpool,1960,1970,1,La loro storia completa è in «Quattro giri».,,,verificato,wp-the-cavern-club,
+searchers,The Searchers,centro,Liverpool,1959,,1,"Nati come gruppo skiffle; il nome viene dal western di John Ford «Sentieri selvaggi» (The Searchers, 1956).",,,verificato,wp-the-searchers-band,
+gerry,Gerry and the Pacemakers,centro,Liverpool,1956,1966,1,Fino al 1959 Gerry Marsden and the Mars Bars: la Mars si oppose.,,,verificato,wp-gerry-and-the-pacemakers,
+stones,The Rolling Stones,centro,Londra,1962,,2,Primo concerto al Marquee come 'The Rollin' Stones'. Ancora in attività.,,,verificato,wp-the-rolling-stones,"{""primo_concerto"": ""1962-07-12""}"
+yardbirds,The Yardbirds,centro,Londra,1963,1968-07-07,2,Ultimo concerto a Luton il 7/7/1968; Relf e McCarty avevano lasciato il 12/6/1968. Il gruppo di Page diventa Led Zeppelin nell'ottobre 1968.,La stessa pagina Wikipedia dà la nascita sia nel 1962 (come Metropolitan Blues Quartet) sia nel 1963.,,discordanza,wp-the-yardbirds,
+animals,The Animals,centro,Newcastle,1962,1966-09,2,Formazione originale sciolta nel settembre 1966; poi Eric Burdon and the Animals (1966–1968/69). Nati dall'Alan Price Rhythm and Blues Combo (1958).,,,verificato,wp-the-animals,
+kinks,The Kinks,centro,Londra,1962,1996,3,"Nomi precedenti: Ray Davies Quartet (1962–63), Ramrods (1963), Pete Quaife Band (1963), Ravens (1963–64), Bo-Weevils (1964). Primo concerto importante: Hornsey Town Hall, San Valentino 1963. Anno di fine da verificare.",,,verificato,wp-kinks,"{""nome_definitivo"": ""inizio 1964""}"
+who,The Who,centro,Londra,1964,,3,"Prima Detours, poi per pochi mesi High Numbers.",,,verificato,wp-the-who,
+small-faces,Small Faces,centro,Londra,1965,1969,3,,,,verificato,wp-small-faces,
+dave-clark-five,The Dave Clark Five,centro,Londra (Tottenham),1958,1970,4,Gruppo autonomo dal gennaio 1962.,,,verificato,wp-the-dave-clark-five,
+zombies,The Zombies,centro,St Albans,1962,1967,4,,,,verificato,wp-the-zombies,
+hollies,The Hollies,centro,Manchester,1962,,5,,,,verificato,wp-the-hollies,
+hermans-hermits,Herman’s Hermits,centro,Manchester,1963,,5,,,,verificato,wp-hermans-hermits,
+bluesinc,Alexis Korner's Blues Incorporated,antenato,Londra (Ealing),1961,1966,,17/3/1962: Korner e Davies spostano il loro club dal Roundhouse pub all'Ealing Jazz Club (non detto esplicitamente che sia il primo concerto del gruppo). Residenza al Marquee il giovedì dal 3/5/1962. Sciolto da Korner nel 1966.,,,verificato,wp-alexis-korner-s-blues-incorporated,"{""primo_concerto"": ""1962-03-17"", ""radice"": true}"
+prettythings,The Pretty Things,contorno,Sidcup (Kent),1963-09,2018,,"Fondati da Dick Taylor, ex bassista dei primi Rolling Stones, e Phil May.",,,verificato,wp-the-pretty-things,
+them,Them,contorno,Belfast → Londra (registrazioni),1964-04,1966,,Primo concerto al Maritime Hotel di Belfast; i Gamblers diventano Them. Van Morrison esce nel 1966; il nome continua senza di lui fino ai primi anni '70.,,,verificato,wp-them-band,"{""primo_concerto"": ""1964-04-17""}"
+cdallstars,Cyril Davies R&B All-Stars,antenato,Londra,1962-11,1964-01,,"Formati da Davies dopo l'uscita da Blues Incorporated, in gran parte con musicisti dei Savages di Screaming Lord Sutch; dopo la morte di Davies diventano gli Hoochie Coochie Men di Long John Baldry.",,,verificato,wp-cyril-davies,"{""satellite"": true}"
+gbo,Graham Bond Organisation,contorno,Londra,1963,1967,,"Bond, Bruce e Baker escono da Blues Incorporated; con Heckstall-Smith. Primo album The Sound of '65 (febbraio 1965). Anno di nascita dedotto (Bruce esce da BI nel 1963): da verificare.",,,verificato,wp-graham-bond,"{""satellite"": true}"
+hoochie,Long John Baldry and the Hoochie Coochie Men / Steampacket,contorno,Londra,1964,1966,,"Con Rod Stewart; diventano Steampacket nel 1965 (con Julie Driscoll e Brian Auger), sciolti nel 1966.",,,verificato,wp-long-john-baldry,"{""satellite"": true}"
+manfredmann,Manfred Mann,contorno,Londra,,,,,,,verificato,occ-alltheno1songs-php,

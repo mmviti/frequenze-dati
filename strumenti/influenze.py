@@ -2,13 +2,13 @@
 
 Uso:  python3 strumenti/influenze.py    controlla le tre tabelle
 controlla.py lo lancia insieme ai generi; pubblica.py scrive v1/influenze.json (radici, influenze, fonti).
-Gli id di "da" e "a" sono generi di generi/, radici, o le storie fuori da questo repo (ESTERNI).
+Gli id di "da" e "a" sono generi di generi/, radici, o storie fuori da questo repo (ESTERNI, per ora nessuna).
 """
 import csv, json, pathlib, re, sys
 
 R = pathlib.Path(__file__).resolve().parents[1]
 S = json.loads((R / 'schema.json').read_text())
-ESTERNI = {'merseybeat'}  # «Quattro giri», repo quattrogiri
+ESTERNI = set()
 RX = {'id': r'[a-z0-9]+(-[a-z0-9]+)*', 'anno': r'\d{4}', 'data': r'\d{4}(-\d\d(-\d\d)?)?'}
 
 
