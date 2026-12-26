@@ -1,8 +1,8 @@
 {
- "id": "british-rnb",
- "titolo_di_lavoro": "(da scegliere)",
- "perimetro": "British R&B: Londra e cintura sud-ovest (Ealing, Richmond, Twickenham, Kingston, Sidcup, Dartford), 1962–1967, con Newcastle (Animals) e Belfast (Them) come province che registrano e suonano a Londra",
- "raccolti_il": "2026-12-06/07",
+ "id": "british-invasion",
+ "titolo_di_lavoro": "Rotta per New York",
+ "perimetro": "British Invasion, 1962–1967: tredici gruppi di Liverpool, Londra, Manchester, Newcastle e St Albans, dallo skiffle alla psichedelia, con lo sbarco americano del 1964 al centro. Unisce la raccolta sul British R&B (Ealing, Richmond, Marquee).",
+ "raccolti_il": "2026-12-06/26",
  "nota": "Picchi UK verificati sulle pagine artista di officialcharts.com (campo verifica_uk, con data d'ingresso e settimane in classifica). Picchi USA (Billboard) e certificazioni dalle discografie Wikipedia che citano Billboard, BPI e RIAA: billboard.com e riaa.com non sono stati consultati direttamente. Le date 'ingresso_uk' sono quelle mostrate da Official Charts sulla pagina artista. Ogni valore ha la sua fonte; i disaccordi sono nel campo 'disaccordi'.",
  "perimetro_note": [
   "Animals: nati a Newcastle (1962), poi a Londra dal 1964 (data del trasferimento da raccogliere).",

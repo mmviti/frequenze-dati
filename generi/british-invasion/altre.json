@@ -1,0 +1,2251 @@
+{
+ "vivi_verificati": [
+  "Dick Taylor",
+  "Mick Avory",
+  "Eric Burdon",
+  "Alan Price",
+  "John Steel",
+  "Twink",
+  "John Stax",
+  "Wally Waller",
+  "Jim Armstrong"
+ ],
+ "vette_us": {
+  "nota": "I numeri uno della classifica americana dei singoli (Billboard Hot 100), settimana per settimana, 1964–1967. paese uk = artista britannico.",
+  "righe": [
+   {
+    "data": "1964-01-04",
+    "titolo": "There! I’ve Said It Again",
+    "artista": "Bobby Vinton",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-01-11",
+    "titolo": "There! I’ve Said It Again",
+    "artista": "Bobby Vinton",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-01-18",
+    "titolo": "There! I’ve Said It Again",
+    "artista": "Bobby Vinton",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-01-25",
+    "titolo": "There! I’ve Said It Again",
+    "artista": "Bobby Vinton",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-02-01",
+    "titolo": "I Want to Hold Your Hand",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-02-08",
+    "titolo": "I Want to Hold Your Hand",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-02-15",
+    "titolo": "I Want to Hold Your Hand",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-02-22",
+    "titolo": "I Want to Hold Your Hand",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-02-29",
+    "titolo": "I Want to Hold Your Hand",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-03-07",
+    "titolo": "I Want to Hold Your Hand",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-03-14",
+    "titolo": "I Want to Hold Your Hand",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-03-21",
+    "titolo": "She Loves You",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-03-28",
+    "titolo": "She Loves You",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-04-04",
+    "titolo": "Can’t Buy Me Love",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-04-11",
+    "titolo": "Can’t Buy Me Love",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-04-18",
+    "titolo": "Can’t Buy Me Love",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-04-25",
+    "titolo": "Can’t Buy Me Love",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-05-02",
+    "titolo": "Can’t Buy Me Love",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-05-09",
+    "titolo": "Hello, Dolly!",
+    "artista": "Louis Armstrong",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-05-16",
+    "titolo": "My Guy",
+    "artista": "Mary Wells",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-05-23",
+    "titolo": "My Guy",
+    "artista": "Mary Wells",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-05-30",
+    "titolo": "Love Me Do",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-06-06",
+    "titolo": "Chapel of Love",
+    "artista": "The Dixie Cups",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-06-13",
+    "titolo": "Chapel of Love",
+    "artista": "The Dixie Cups",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-06-20",
+    "titolo": "Chapel of Love",
+    "artista": "The Dixie Cups",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-06-27",
+    "titolo": "A World Without Love",
+    "artista": "Peter and Gordon",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1964-07-04",
+    "titolo": "I Get Around",
+    "artista": "The Beach Boys",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-07-11",
+    "titolo": "I Get Around",
+    "artista": "The Beach Boys",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-07-18",
+    "titolo": "Rag Doll",
+    "artista": "The Four Seasons",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-07-25",
+    "titolo": "Rag Doll",
+    "artista": "The Four Seasons",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-08-01",
+    "titolo": "A Hard Day’s Night",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-08-08",
+    "titolo": "A Hard Day’s Night",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1964-08-15",
+    "titolo": "Everybody Loves Somebody",
+    "artista": "Dean Martin",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-08-22",
+    "titolo": "Where Did Our Love Go",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-08-29",
+    "titolo": "Where Did Our Love Go",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-09-05",
+    "titolo": "The House of the Rising Sun",
+    "artista": "The Animals",
+    "paese": "uk",
+    "gruppo": "animals"
+   },
+   {
+    "data": "1964-09-12",
+    "titolo": "The House of the Rising Sun",
+    "artista": "The Animals",
+    "paese": "uk",
+    "gruppo": "animals"
+   },
+   {
+    "data": "1964-09-19",
+    "titolo": "The House of the Rising Sun",
+    "artista": "The Animals",
+    "paese": "uk",
+    "gruppo": "animals"
+   },
+   {
+    "data": "1964-09-26",
+    "titolo": "Oh, Pretty Woman",
+    "artista": "Roy Orbison",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-10-03",
+    "titolo": "Oh, Pretty Woman",
+    "artista": "Roy Orbison",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-10-10",
+    "titolo": "Oh, Pretty Woman",
+    "artista": "Roy Orbison",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-10-17",
+    "titolo": "Do Wah Diddy Diddy",
+    "artista": "Manfred Mann",
+    "paese": "uk",
+    "gruppo": "manfredmann"
+   },
+   {
+    "data": "1964-10-24",
+    "titolo": "Do Wah Diddy Diddy",
+    "artista": "Manfred Mann",
+    "paese": "uk",
+    "gruppo": "manfredmann"
+   },
+   {
+    "data": "1964-10-31",
+    "titolo": "Baby Love",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-11-07",
+    "titolo": "Baby Love",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-11-14",
+    "titolo": "Baby Love",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-11-21",
+    "titolo": "Baby Love",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-11-28",
+    "titolo": "Leader of the Pack",
+    "artista": "The Shangri-Las",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-12-05",
+    "titolo": "Ringo",
+    "artista": "Lorne Greene",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-12-12",
+    "titolo": "Mr. Lonely",
+    "artista": "Bobby Vinton",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-12-19",
+    "titolo": "Come See About Me",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1964-12-26",
+    "titolo": "I Feel Fine",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1965-01-02",
+    "titolo": "I Feel Fine",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1965-01-09",
+    "titolo": "I Feel Fine",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1965-01-16",
+    "titolo": "Come See About Me",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-01-23",
+    "titolo": "Downtown",
+    "artista": "Petula Clark",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1965-01-30",
+    "titolo": "Downtown",
+    "artista": "Petula Clark",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1965-02-06",
+    "titolo": "You’ve Lost That Lovin’ Feelin’",
+    "artista": "The Righteous Brothers",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-02-13",
+    "titolo": "You’ve Lost That Lovin’ Feelin’",
+    "artista": "The Righteous Brothers",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-02-20",
+    "titolo": "This Diamond Ring",
+    "artista": "Gary Lewis and the Playboys",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-02-27",
+    "titolo": "This Diamond Ring",
+    "artista": "Gary Lewis and the Playboys",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-03-06",
+    "titolo": "My Girl",
+    "artista": "The Temptations",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-03-13",
+    "titolo": "Eight Days a Week",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1965-03-20",
+    "titolo": "Eight Days a Week",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1965-03-27",
+    "titolo": "Stop! In the Name of Love",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-04-03",
+    "titolo": "Stop! In the Name of Love",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-04-10",
+    "titolo": "I’m Telling You Now",
+    "artista": "Freddie and the Dreamers",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1965-04-17",
+    "titolo": "I’m Telling You Now",
+    "artista": "Freddie and the Dreamers",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1965-04-24",
+    "titolo": "Game of Love",
+    "artista": "Wayne Fontana and the Mindbenders",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1965-05-01",
+    "titolo": "Mrs. Brown, You’ve Got a Lovely Daughter",
+    "artista": "Herman’s Hermits",
+    "paese": "uk",
+    "gruppo": "hermans-hermits"
+   },
+   {
+    "data": "1965-05-08",
+    "titolo": "Mrs. Brown, You’ve Got a Lovely Daughter",
+    "artista": "Herman’s Hermits",
+    "paese": "uk",
+    "gruppo": "hermans-hermits"
+   },
+   {
+    "data": "1965-05-15",
+    "titolo": "Mrs. Brown, You’ve Got a Lovely Daughter",
+    "artista": "Herman’s Hermits",
+    "paese": "uk",
+    "gruppo": "hermans-hermits"
+   },
+   {
+    "data": "1965-05-22",
+    "titolo": "Ticket to Ride",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1965-05-29",
+    "titolo": "Help Me, Rhonda",
+    "artista": "The Beach Boys",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-06-05",
+    "titolo": "Help Me, Rhonda",
+    "artista": "The Beach Boys",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-06-12",
+    "titolo": "Back in My Arms Again",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-06-19",
+    "titolo": "I Can’t Help Myself",
+    "artista": "Four Tops",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-06-26",
+    "titolo": "Mr. Tambourine Man",
+    "artista": "The Byrds",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-07-03",
+    "titolo": "I Can’t Help Myself",
+    "artista": "Four Tops",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-07-10",
+    "titolo": "(I Can’t Get No) Satisfaction",
+    "artista": "The Rolling Stones",
+    "paese": "uk",
+    "gruppo": "stones"
+   },
+   {
+    "data": "1965-07-17",
+    "titolo": "(I Can’t Get No) Satisfaction",
+    "artista": "The Rolling Stones",
+    "paese": "uk",
+    "gruppo": "stones"
+   },
+   {
+    "data": "1965-07-24",
+    "titolo": "(I Can’t Get No) Satisfaction",
+    "artista": "The Rolling Stones",
+    "paese": "uk",
+    "gruppo": "stones"
+   },
+   {
+    "data": "1965-07-31",
+    "titolo": "(I Can’t Get No) Satisfaction",
+    "artista": "The Rolling Stones",
+    "paese": "uk",
+    "gruppo": "stones"
+   },
+   {
+    "data": "1965-08-07",
+    "titolo": "I’m Henry VIII, I Am",
+    "artista": "Herman’s Hermits",
+    "paese": "uk",
+    "gruppo": "hermans-hermits"
+   },
+   {
+    "data": "1965-08-14",
+    "titolo": "I Got You Babe",
+    "artista": "Sonny & Cher",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-08-21",
+    "titolo": "I Got You Babe",
+    "artista": "Sonny & Cher",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-08-28",
+    "titolo": "I Got You Babe",
+    "artista": "Sonny & Cher",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-09-04",
+    "titolo": "Help!",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1965-09-11",
+    "titolo": "Help!",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1965-09-18",
+    "titolo": "Help!",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1965-09-25",
+    "titolo": "Eve of Destruction",
+    "artista": "Barry McGuire",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-10-02",
+    "titolo": "Hang On Sloopy",
+    "artista": "The McCoys",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-10-09",
+    "titolo": "Yesterday",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1965-10-16",
+    "titolo": "Yesterday",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1965-10-23",
+    "titolo": "Yesterday",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1965-10-30",
+    "titolo": "Yesterday",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1965-11-06",
+    "titolo": "Get Off of My Cloud",
+    "artista": "The Rolling Stones",
+    "paese": "uk",
+    "gruppo": "stones"
+   },
+   {
+    "data": "1965-11-13",
+    "titolo": "Get Off of My Cloud",
+    "artista": "The Rolling Stones",
+    "paese": "uk",
+    "gruppo": "stones"
+   },
+   {
+    "data": "1965-11-20",
+    "titolo": "I Hear a Symphony",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-11-27",
+    "titolo": "I Hear a Symphony",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-12-04",
+    "titolo": "Turn! Turn! Turn!",
+    "artista": "The Byrds",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-12-11",
+    "titolo": "Turn! Turn! Turn!",
+    "artista": "The Byrds",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-12-18",
+    "titolo": "Turn! Turn! Turn!",
+    "artista": "The Byrds",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1965-12-25",
+    "titolo": "Over and Over",
+    "artista": "The Dave Clark Five",
+    "paese": "uk",
+    "gruppo": "dave-clark-five"
+   },
+   {
+    "data": "1966-01-01",
+    "titolo": "The Sound of Silence",
+    "artista": "Simon & Garfunkel",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-01-08",
+    "titolo": "We Can Work It Out",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1966-01-15",
+    "titolo": "We Can Work It Out",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1966-01-22",
+    "titolo": "The Sound of Silence",
+    "artista": "Simon & Garfunkel",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-01-29",
+    "titolo": "We Can Work It Out",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1966-02-05",
+    "titolo": "My Love",
+    "artista": "Petula Clark",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1966-02-12",
+    "titolo": "My Love",
+    "artista": "Petula Clark",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1966-02-19",
+    "titolo": "Lightnin’ Strikes",
+    "artista": "Lou Christie",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-02-26",
+    "titolo": "These Boots Are Made for Walkin’",
+    "artista": "Nancy Sinatra",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-03-05",
+    "titolo": "The Ballad of the Green Berets",
+    "artista": "Barry Sadler",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-03-12",
+    "titolo": "The Ballad of the Green Berets",
+    "artista": "Barry Sadler",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-03-19",
+    "titolo": "The Ballad of the Green Berets",
+    "artista": "Barry Sadler",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-03-26",
+    "titolo": "The Ballad of the Green Berets",
+    "artista": "Barry Sadler",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-04-02",
+    "titolo": "The Ballad of the Green Berets",
+    "artista": "Barry Sadler",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-04-09",
+    "titolo": "(You’re My) Soul and Inspiration",
+    "artista": "The Righteous Brothers",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-04-16",
+    "titolo": "(You’re My) Soul and Inspiration",
+    "artista": "The Righteous Brothers",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-04-23",
+    "titolo": "(You’re My) Soul and Inspiration",
+    "artista": "The Righteous Brothers",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-04-30",
+    "titolo": "Good Lovin’",
+    "artista": "The Young Rascals",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-05-07",
+    "titolo": "Monday, Monday",
+    "artista": "The Mamas & the Papas",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-05-14",
+    "titolo": "Monday, Monday",
+    "artista": "The Mamas & the Papas",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-05-21",
+    "titolo": "Monday, Monday",
+    "artista": "The Mamas & the Papas",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-05-28",
+    "titolo": "When a Man Loves a Woman",
+    "artista": "Percy Sledge",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-06-04",
+    "titolo": "When a Man Loves a Woman",
+    "artista": "Percy Sledge",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-06-11",
+    "titolo": "Paint It Black",
+    "artista": "The Rolling Stones",
+    "paese": "uk",
+    "gruppo": "stones"
+   },
+   {
+    "data": "1966-06-18",
+    "titolo": "Paint It Black",
+    "artista": "The Rolling Stones",
+    "paese": "uk",
+    "gruppo": "stones"
+   },
+   {
+    "data": "1966-06-25",
+    "titolo": "Paperback Writer",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1966-07-02",
+    "titolo": "Strangers in the Night",
+    "artista": "Frank Sinatra",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-07-09",
+    "titolo": "Paperback Writer",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1966-07-16",
+    "titolo": "Hanky Panky",
+    "artista": "Tommy James and the Shondells",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-07-23",
+    "titolo": "Hanky Panky",
+    "artista": "Tommy James and the Shondells",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-07-30",
+    "titolo": "Wild Thing",
+    "artista": "The Troggs",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1966-08-06",
+    "titolo": "Wild Thing",
+    "artista": "The Troggs",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1966-08-13",
+    "titolo": "Summer in the City",
+    "artista": "The Lovin’ Spoonful",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-08-20",
+    "titolo": "Summer in the City",
+    "artista": "The Lovin’ Spoonful",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-08-27",
+    "titolo": "Summer in the City",
+    "artista": "The Lovin’ Spoonful",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-09-03",
+    "titolo": "Sunshine Superman",
+    "artista": "Donovan",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1966-09-10",
+    "titolo": "You Can’t Hurry Love",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-09-17",
+    "titolo": "You Can’t Hurry Love",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-09-24",
+    "titolo": "Cherish",
+    "artista": "The Association",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-10-01",
+    "titolo": "Cherish",
+    "artista": "The Association",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-10-08",
+    "titolo": "Cherish",
+    "artista": "The Association",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-10-15",
+    "titolo": "Reach Out I’ll Be There",
+    "artista": "Four Tops",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-10-22",
+    "titolo": "Reach Out I’ll Be There",
+    "artista": "Four Tops",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-10-29",
+    "titolo": "96 Tears",
+    "artista": "? and the Mysterians",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-11-05",
+    "titolo": "Last Train to Clarksville",
+    "artista": "The Monkees",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-11-12",
+    "titolo": "Poor Side of Town",
+    "artista": "Johnny Rivers",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-11-19",
+    "titolo": "You Keep Me Hangin’ On",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-11-26",
+    "titolo": "You Keep Me Hangin’ On",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-12-03",
+    "titolo": "Winchester Cathedral",
+    "artista": "The New Vaudeville Band",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1966-12-10",
+    "titolo": "Good Vibrations",
+    "artista": "The Beach Boys",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1966-12-17",
+    "titolo": "Winchester Cathedral",
+    "artista": "The New Vaudeville Band",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1966-12-24",
+    "titolo": "Winchester Cathedral",
+    "artista": "The New Vaudeville Band",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1966-12-31",
+    "titolo": "I’m a Believer",
+    "artista": "The Monkees",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-01-07",
+    "titolo": "I’m a Believer",
+    "artista": "The Monkees",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-01-14",
+    "titolo": "I’m a Believer",
+    "artista": "The Monkees",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-01-21",
+    "titolo": "I’m a Believer",
+    "artista": "The Monkees",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-01-28",
+    "titolo": "I’m a Believer",
+    "artista": "The Monkees",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-02-04",
+    "titolo": "I’m a Believer",
+    "artista": "The Monkees",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-02-11",
+    "titolo": "I’m a Believer",
+    "artista": "The Monkees",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-02-18",
+    "titolo": "Kind of a Drag",
+    "artista": "The Buckinghams",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-02-25",
+    "titolo": "Kind of a Drag",
+    "artista": "The Buckinghams",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-03-04",
+    "titolo": "Ruby Tuesday",
+    "artista": "The Rolling Stones",
+    "paese": "uk",
+    "gruppo": "stones"
+   },
+   {
+    "data": "1967-03-11",
+    "titolo": "Love Is Here and Now You’re Gone",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-03-18",
+    "titolo": "Penny Lane",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1967-03-25",
+    "titolo": "Happy Together",
+    "artista": "The Turtles",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-04-01",
+    "titolo": "Happy Together",
+    "artista": "The Turtles",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-04-08",
+    "titolo": "Happy Together",
+    "artista": "The Turtles",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-04-15",
+    "titolo": "Somethin’ Stupid",
+    "artista": "Nancy & Frank Sinatra",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-04-22",
+    "titolo": "Somethin’ Stupid",
+    "artista": "Nancy & Frank Sinatra",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-04-29",
+    "titolo": "Somethin’ Stupid",
+    "artista": "Nancy & Frank Sinatra",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-05-06",
+    "titolo": "Somethin’ Stupid",
+    "artista": "Nancy & Frank Sinatra",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-05-13",
+    "titolo": "The Happening",
+    "artista": "The Supremes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-05-20",
+    "titolo": "Groovin’",
+    "artista": "The Young Rascals",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-05-27",
+    "titolo": "Groovin’",
+    "artista": "The Young Rascals",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-06-03",
+    "titolo": "Respect",
+    "artista": "Aretha Franklin",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-06-10",
+    "titolo": "Respect",
+    "artista": "Aretha Franklin",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-06-17",
+    "titolo": "Groovin’",
+    "artista": "The Young Rascals",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-06-24",
+    "titolo": "Groovin’",
+    "artista": "The Young Rascals",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-07-01",
+    "titolo": "Windy",
+    "artista": "The Association",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-07-08",
+    "titolo": "Windy",
+    "artista": "The Association",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-07-15",
+    "titolo": "Windy",
+    "artista": "The Association",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-07-22",
+    "titolo": "Windy",
+    "artista": "The Association",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-07-29",
+    "titolo": "Light My Fire",
+    "artista": "The Doors",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-08-05",
+    "titolo": "Light My Fire",
+    "artista": "The Doors",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-08-12",
+    "titolo": "Light My Fire",
+    "artista": "The Doors",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-08-19",
+    "titolo": "All You Need Is Love",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1967-08-26",
+    "titolo": "Ode to Billie Joe",
+    "artista": "Bobbie Gentry",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-09-02",
+    "titolo": "Ode to Billie Joe",
+    "artista": "Bobbie Gentry",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-09-09",
+    "titolo": "Ode to Billie Joe",
+    "artista": "Bobbie Gentry",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-09-16",
+    "titolo": "Ode to Billie Joe",
+    "artista": "Bobbie Gentry",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-09-23",
+    "titolo": "The Letter",
+    "artista": "The Box Tops",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-09-30",
+    "titolo": "The Letter",
+    "artista": "The Box Tops",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-10-07",
+    "titolo": "The Letter",
+    "artista": "The Box Tops",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-10-14",
+    "titolo": "The Letter",
+    "artista": "The Box Tops",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-10-21",
+    "titolo": "To Sir with Love",
+    "artista": "Lulu",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1967-10-28",
+    "titolo": "To Sir with Love",
+    "artista": "Lulu",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1967-11-04",
+    "titolo": "To Sir with Love",
+    "artista": "Lulu",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1967-11-11",
+    "titolo": "To Sir with Love",
+    "artista": "Lulu",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1967-11-18",
+    "titolo": "To Sir with Love",
+    "artista": "Lulu",
+    "paese": "uk",
+    "gruppo": null
+   },
+   {
+    "data": "1967-11-25",
+    "titolo": "Incense and Peppermints",
+    "artista": "Strawberry Alarm Clock",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-12-02",
+    "titolo": "Daydream Believer",
+    "artista": "The Monkees",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-12-09",
+    "titolo": "Daydream Believer",
+    "artista": "The Monkees",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-12-16",
+    "titolo": "Daydream Believer",
+    "artista": "The Monkees",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-12-23",
+    "titolo": "Daydream Believer",
+    "artista": "The Monkees",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1967-12-30",
+    "titolo": "Hello, Goodbye",
+    "artista": "The Beatles",
+    "paese": "uk",
+    "gruppo": "beatles"
+   }
+  ],
+  "fonti": [
+   "wp-list-of-billboard-hot-100-number-ones-of-1964",
+   "wp-list-of-billboard-hot-100-number-ones-of-1965",
+   "wp-list-of-billboard-hot-100-number-ones-of-1966",
+   "wp-list-of-billboard-hot-100-number-ones-of-1967"
+  ]
+ },
+ "vette_uk_1963": {
+  "nota": "I numeri uno britannici del 1963, settimana per settimana. paese liverpool = artista di Liverpool (Billy J. Kramer; i Dakotas erano di Manchester).",
+  "righe": [
+   {
+    "data": "1963-01-03",
+    "titolo": "The Next Time / Bachelor Boy",
+    "artista": "Cliff Richard and the Shadows",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-01-10",
+    "titolo": "The Next Time / Bachelor Boy",
+    "artista": "Cliff Richard and the Shadows",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-01-17",
+    "titolo": "The Next Time / Bachelor Boy",
+    "artista": "Cliff Richard and the Shadows",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-01-24",
+    "titolo": "Dance On!",
+    "artista": "The Shadows",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-01-31",
+    "titolo": "Diamonds",
+    "artista": "Jet Harris and Tony Meehan",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-02-07",
+    "titolo": "Diamonds",
+    "artista": "Jet Harris and Tony Meehan",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-02-14",
+    "titolo": "Diamonds",
+    "artista": "Jet Harris and Tony Meehan",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-02-21",
+    "titolo": "The Wayward Wind",
+    "artista": "Frank Ifield",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-02-28",
+    "titolo": "The Wayward Wind",
+    "artista": "Frank Ifield",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-03-07",
+    "titolo": "The Wayward Wind",
+    "artista": "Frank Ifield",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-03-14",
+    "titolo": "Summer Holiday",
+    "artista": "Cliff Richard and the Shadows",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-03-21",
+    "titolo": "Summer Holiday",
+    "artista": "Cliff Richard and the Shadows",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-03-28",
+    "titolo": "Foot Tapper",
+    "artista": "The Shadows",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-04-04",
+    "titolo": "Summer Holiday",
+    "artista": "Cliff Richard and the Shadows",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-04-11",
+    "titolo": "How Do You Do It?",
+    "artista": "Gerry and the Pacemakers",
+    "paese": "liverpool",
+    "gruppo": "gerry"
+   },
+   {
+    "data": "1963-04-18",
+    "titolo": "How Do You Do It?",
+    "artista": "Gerry and the Pacemakers",
+    "paese": "liverpool",
+    "gruppo": "gerry"
+   },
+   {
+    "data": "1963-04-25",
+    "titolo": "How Do You Do It?",
+    "artista": "Gerry and the Pacemakers",
+    "paese": "liverpool",
+    "gruppo": "gerry"
+   },
+   {
+    "data": "1963-05-02",
+    "titolo": "From Me to You",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-05-09",
+    "titolo": "From Me to You",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-05-16",
+    "titolo": "From Me to You",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-05-23",
+    "titolo": "From Me to You",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-05-30",
+    "titolo": "From Me to You",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-06-06",
+    "titolo": "From Me to You",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-06-13",
+    "titolo": "From Me to You",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-06-20",
+    "titolo": "I Like It",
+    "artista": "Gerry and the Pacemakers",
+    "paese": "liverpool",
+    "gruppo": "gerry"
+   },
+   {
+    "data": "1963-06-27",
+    "titolo": "I Like It",
+    "artista": "Gerry and the Pacemakers",
+    "paese": "liverpool",
+    "gruppo": "gerry"
+   },
+   {
+    "data": "1963-07-04",
+    "titolo": "I Like It",
+    "artista": "Gerry and the Pacemakers",
+    "paese": "liverpool",
+    "gruppo": "gerry"
+   },
+   {
+    "data": "1963-07-11",
+    "titolo": "I Like It",
+    "artista": "Gerry and the Pacemakers",
+    "paese": "liverpool",
+    "gruppo": "gerry"
+   },
+   {
+    "data": "1963-07-18",
+    "titolo": "Confessin’",
+    "artista": "Frank Ifield",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-07-25",
+    "titolo": "Confessin’",
+    "artista": "Frank Ifield",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-08-01",
+    "titolo": "(You’re the) Devil in Disguise",
+    "artista": "Elvis Presley",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-08-08",
+    "titolo": "Sweets for My Sweet",
+    "artista": "The Searchers",
+    "paese": "liverpool",
+    "gruppo": "searchers"
+   },
+   {
+    "data": "1963-08-15",
+    "titolo": "Sweets for My Sweet",
+    "artista": "The Searchers",
+    "paese": "liverpool",
+    "gruppo": "searchers"
+   },
+   {
+    "data": "1963-08-22",
+    "titolo": "Bad to Me",
+    "artista": "Billy J. Kramer and the Dakotas",
+    "paese": "liverpool",
+    "gruppo": null
+   },
+   {
+    "data": "1963-08-29",
+    "titolo": "Bad to Me",
+    "artista": "Billy J. Kramer and the Dakotas",
+    "paese": "liverpool",
+    "gruppo": null
+   },
+   {
+    "data": "1963-09-05",
+    "titolo": "Bad to Me",
+    "artista": "Billy J. Kramer and the Dakotas",
+    "paese": "liverpool",
+    "gruppo": null
+   },
+   {
+    "data": "1963-09-12",
+    "titolo": "She Loves You",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-09-19",
+    "titolo": "She Loves You",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-09-26",
+    "titolo": "She Loves You",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-10-03",
+    "titolo": "She Loves You",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-10-10",
+    "titolo": "Do You Love Me",
+    "artista": "Brian Poole and the Tremeloes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-10-17",
+    "titolo": "Do You Love Me",
+    "artista": "Brian Poole and the Tremeloes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-10-24",
+    "titolo": "Do You Love Me",
+    "artista": "Brian Poole and the Tremeloes",
+    "paese": "altro",
+    "gruppo": null
+   },
+   {
+    "data": "1963-10-31",
+    "titolo": "You’ll Never Walk Alone",
+    "artista": "Gerry and the Pacemakers",
+    "paese": "liverpool",
+    "gruppo": "gerry"
+   },
+   {
+    "data": "1963-11-07",
+    "titolo": "You’ll Never Walk Alone",
+    "artista": "Gerry and the Pacemakers",
+    "paese": "liverpool",
+    "gruppo": "gerry"
+   },
+   {
+    "data": "1963-11-14",
+    "titolo": "You’ll Never Walk Alone",
+    "artista": "Gerry and the Pacemakers",
+    "paese": "liverpool",
+    "gruppo": "gerry"
+   },
+   {
+    "data": "1963-11-21",
+    "titolo": "You’ll Never Walk Alone",
+    "artista": "Gerry and the Pacemakers",
+    "paese": "liverpool",
+    "gruppo": "gerry"
+   },
+   {
+    "data": "1963-11-28",
+    "titolo": "She Loves You",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-12-05",
+    "titolo": "She Loves You",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-12-12",
+    "titolo": "I Want to Hold Your Hand",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-12-19",
+    "titolo": "I Want to Hold Your Hand",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   },
+   {
+    "data": "1963-12-26",
+    "titolo": "I Want to Hold Your Hand",
+    "artista": "The Beatles",
+    "paese": "liverpool",
+    "gruppo": "beatles"
+   }
+  ],
+  "fonti": [
+   "wp-list-of-uk-singles-chart-number-ones-of-the-1960s"
+  ]
+ },
+ "arrivi": {
+  "nota": "Il primo singolo di ogni gruppo entrato nei primi dieci posti della classifica americana. Senza data: mai entrato, si dà il miglior piazzamento.",
+  "righe": [
+   {
+    "gruppo": "beatles",
+    "data": "1964-01-25",
+    "titolo": "I Want to Hold Your Hand",
+    "picco": 1
+   },
+   {
+    "gruppo": "dave-clark-five",
+    "data": "1964-03-28",
+    "titolo": "Glad All Over",
+    "picco": 6
+   },
+   {
+    "gruppo": "gerry",
+    "data": "1964-06-20",
+    "titolo": "Don’t Let the Sun Catch You Crying",
+    "picco": 4
+   },
+   {
+    "gruppo": "animals",
+    "data": "1964-08-15",
+    "titolo": "The House of the Rising Sun",
+    "picco": 1
+   },
+   {
+    "gruppo": "zombies",
+    "data": "1964-11-14",
+    "titolo": "She’s Not There",
+    "picco": 2
+   },
+   {
+    "gruppo": "stones",
+    "data": "1964-11-21",
+    "titolo": "Time Is on My Side",
+    "picco": 6
+   },
+   {
+    "gruppo": "kinks",
+    "data": "1964-11-21",
+    "titolo": "You Really Got Me",
+    "picco": 7
+   },
+   {
+    "gruppo": "searchers",
+    "data": "1965-01-02",
+    "titolo": "Love Potion Number Nine",
+    "picco": 3
+   },
+   {
+    "gruppo": "hermans-hermits",
+    "data": "1965-03-13",
+    "titolo": "Can’t You Hear My Heartbeat",
+    "picco": 2
+   },
+   {
+    "gruppo": "yardbirds",
+    "data": "1965-06-19",
+    "titolo": "For Your Love",
+    "picco": 6
+   },
+   {
+    "gruppo": "hollies",
+    "data": "1966-09-10",
+    "titolo": "Bus Stop",
+    "picco": 5
+   },
+   {
+    "gruppo": "who",
+    "data": "1967-11-18",
+    "titolo": "I Can See for Miles",
+    "picco": 9
+   },
+   {
+    "gruppo": "small-faces",
+    "data": null,
+    "titolo": "Itchycoo Park",
+    "picco": 16
+   }
+  ],
+  "fonti": [
+   "wp-list-of-billboard-hot-100-top-ten-singles-in-1964",
+   "wp-list-of-billboard-hot-100-top-ten-singles-in-1965",
+   "wp-list-of-billboard-hot-100-top-ten-singles-in-1966",
+   "wp-list-of-billboard-hot-100-top-ten-singles-in-1967"
+  ]
+ },
+ "facciate": {
+  "nota": "I primi cinque album britannici dei Rolling Stones: brani firmati dal gruppo (Jagger/Richards, Nanker Phelge) e cover.",
+  "righe": [
+   {
+    "uscita": "stones-the-rolling-stones-1964",
+    "titolo": "The Rolling Stones",
+    "anno": 1964,
+    "brani": [
+     {
+      "titolo": "Route 66",
+      "proprio": 0
+     },
+     {
+      "titolo": "I Just Want to Make Love to You",
+      "proprio": 0
+     },
+     {
+      "titolo": "Honest I Do",
+      "proprio": 0
+     },
+     {
+      "titolo": "Mona",
+      "proprio": 0
+     },
+     {
+      "titolo": "Now I’ve Got a Witness",
+      "proprio": 1
+     },
+     {
+      "titolo": "Little by Little",
+      "proprio": 1
+     },
+     {
+      "titolo": "I’m a King Bee",
+      "proprio": 0
+     },
+     {
+      "titolo": "Carol",
+      "proprio": 0
+     },
+     {
+      "titolo": "Tell Me",
+      "proprio": 1
+     },
+     {
+      "titolo": "Can I Get a Witness",
+      "proprio": 0
+     },
+     {
+      "titolo": "You Can Make It If You Try",
+      "proprio": 0
+     },
+     {
+      "titolo": "Walking the Dog",
+      "proprio": 0
+     }
+    ]
+   },
+   {
+    "uscita": "stones-the-rolling-stones-no-2-1965",
+    "titolo": "The Rolling Stones No. 2",
+    "anno": 1965,
+    "brani": [
+     {
+      "titolo": "Everybody Needs Somebody to Love",
+      "proprio": 0
+     },
+     {
+      "titolo": "Down Home Girl",
+      "proprio": 0
+     },
+     {
+      "titolo": "You Can’t Catch Me",
+      "proprio": 0
+     },
+     {
+      "titolo": "Time Is on My Side",
+      "proprio": 0
+     },
+     {
+      "titolo": "What a Shame",
+      "proprio": 1
+     },
+     {
+      "titolo": "Grown Up Wrong",
+      "proprio": 1
+     },
+     {
+      "titolo": "Down the Road Apiece",
+      "proprio": 0
+     },
+     {
+      "titolo": "Under the Boardwalk",
+      "proprio": 0
+     },
+     {
+      "titolo": "I Can’t Be Satisfied",
+      "proprio": 0
+     },
+     {
+      "titolo": "Pain in My Heart",
+      "proprio": 0
+     },
+     {
+      "titolo": "Off the Hook",
+      "proprio": 1
+     },
+     {
+      "titolo": "Susie Q",
+      "proprio": 0
+     }
+    ]
+   },
+   {
+    "uscita": "stones-out-of-our-heads-uk-1965",
+    "titolo": "Out of Our Heads",
+    "anno": 1965,
+    "brani": [
+     {
+      "titolo": "She Said Yeah",
+      "proprio": 0
+     },
+     {
+      "titolo": "Mercy, Mercy",
+      "proprio": 0
+     },
+     {
+      "titolo": "Hitch Hike",
+      "proprio": 0
+     },
+     {
+      "titolo": "That’s How Strong My Love Is",
+      "proprio": 0
+     },
+     {
+      "titolo": "Good Times",
+      "proprio": 0
+     },
+     {
+      "titolo": "Gotta Get Away",
+      "proprio": 1
+     },
+     {
+      "titolo": "Talkin’ ’Bout You",
+      "proprio": 0
+     },
+     {
+      "titolo": "Cry to Me",
+      "proprio": 0
+     },
+     {
+      "titolo": "Oh, Baby",
+      "proprio": 0
+     },
+     {
+      "titolo": "Heart of Stone",
+      "proprio": 1
+     },
+     {
+      "titolo": "The Under Assistant West Coast Promotion Man",
+      "proprio": 1
+     },
+     {
+      "titolo": "I’m Free",
+      "proprio": 1
+     }
+    ]
+   },
+   {
+    "uscita": "stones-aftermath-uk-1966",
+    "titolo": "Aftermath",
+    "anno": 1966,
+    "brani": [
+     {
+      "titolo": "Mother’s Little Helper",
+      "proprio": 1
+     },
+     {
+      "titolo": "Stupid Girl",
+      "proprio": 1
+     },
+     {
+      "titolo": "Lady Jane",
+      "proprio": 1
+     },
+     {
+      "titolo": "Under My Thumb",
+      "proprio": 1
+     },
+     {
+      "titolo": "Doncha Bother Me",
+      "proprio": 1
+     },
+     {
+      "titolo": "Goin’ Home",
+      "proprio": 1
+     },
+     {
+      "titolo": "Flight 505",
+      "proprio": 1
+     },
+     {
+      "titolo": "High and Dry",
+      "proprio": 1
+     },
+     {
+      "titolo": "Out of Time",
+      "proprio": 1
+     },
+     {
+      "titolo": "It’s Not Easy",
+      "proprio": 1
+     },
+     {
+      "titolo": "I Am Waiting",
+      "proprio": 1
+     },
+     {
+      "titolo": "Take It or Leave It",
+      "proprio": 1
+     },
+     {
+      "titolo": "Think",
+      "proprio": 1
+     },
+     {
+      "titolo": "What to Do",
+      "proprio": 1
+     }
+    ]
+   },
+   {
+    "uscita": "stones-between-the-buttons-1967",
+    "titolo": "Between the Buttons",
+    "anno": 1967,
+    "brani": [
+     {
+      "titolo": "Yesterday’s Papers",
+      "proprio": 1
+     },
+     {
+      "titolo": "My Obsession",
+      "proprio": 1
+     },
+     {
+      "titolo": "Back Street Girl",
+      "proprio": 1
+     },
+     {
+      "titolo": "Connection",
+      "proprio": 1
+     },
+     {
+      "titolo": "She Smiled Sweetly",
+      "proprio": 1
+     },
+     {
+      "titolo": "Cool, Calm & Collected",
+      "proprio": 1
+     },
+     {
+      "titolo": "All Sold Out",
+      "proprio": 1
+     },
+     {
+      "titolo": "Please Go Home",
+      "proprio": 1
+     },
+     {
+      "titolo": "Who’s Been Sleeping Here?",
+      "proprio": 1
+     },
+     {
+      "titolo": "Complicated",
+      "proprio": 1
+     },
+     {
+      "titolo": "Miss Amanda Jones",
+      "proprio": 1
+     },
+     {
+      "titolo": "Something Happened to Me Yesterday",
+      "proprio": 1
+     }
+    ]
+   }
+  ],
+  "fonti": [
+   "wp-the-rolling-stones-album",
+   "wp-the-rolling-stones-no-2",
+   "wp-out-of-our-heads",
+   "wp-aftermath-rolling-stones-album",
+   "wp-between-the-buttons"
+  ]
+ },
+ "cifre": {
+  "spettatori_sullivan": 73,
+  "primi_posti_4_aprile_1964": 5,
+  "fonti": [
+   "wp-the-beatles-in-the-united-states",
+   "wp-british-invasion"
+  ]
+ }
+}

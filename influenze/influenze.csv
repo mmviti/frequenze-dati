@@ -1,17 +1,17 @@
 da,a,tipo,nota,discordanza,verifica,stato,fonti
 rhythm-and-blues,rock-and-roll,influenza,È la radice più diretta: il rock and roll parte dal rhythm and blues.,,,verificato,wp-rock-and-roll
 country,rock-and-roll,influenza,L’altra metà della miscela: il country degli anni 40 e 50.,,,verificato,wp-rock-and-roll
-rock-and-roll,merseybeat,influenza,I gruppi beat fondono il rock and roll americano e quello britannico.,,,verificato,wp-beat-music
-skiffle,merseybeat,influenza,"Molti gruppi nascono dalla scena skiffle, in declino a fine anni 50.",,,verificato,wp-beat-music
-rhythm-and-blues,merseybeat,influenza,Il ritmo usa il backbeat comune a rock and roll e rhythm and blues.,,,verificato,wp-beat-music
+rock-and-roll,british-invasion,influenza,I gruppi beat fondono il rock and roll americano e quello britannico.,,,verificato,wp-beat-music
+skiffle,british-invasion,influenza,"Molti gruppi nascono dalla scena skiffle, in declino a fine anni 50.",,,verificato,wp-beat-music
+rhythm-and-blues,british-invasion,influenza,Il ritmo usa il backbeat comune a rock and roll e rhythm and blues.,,,verificato,wp-beat-music
 samba,bossa-nova,influenza,Al centro della bossa nova c’è un ritmo che viene dal samba.,,,verificato,wp-bossa-nova
 jazz,bossa-nova,influenza,"Il jazz moderno ha formato la generazione della bossa nova, che poi ha sedotto i jazzisti.",Quanto pesi è discusso: per Tom Jobim l’influenza è reciproca.,,discordanza,wp-bossa-nova;senado-tom-jobim
 mento,ska-reggae,influenza,Lo ska unisce il mento caraibico al jazz e al rhythm and blues americani.,,,verificato,wp-ska
 jazz,ska-reggae,influenza,"Con il rhythm and blues, è la parte americana della miscela.",,,verificato,wp-ska
 rhythm-and-blues,ska-reggae,influenza,"Il ritmo di Fats Domino, con l’accento sul levare, è un’influenza particolare.",,,verificato,wp-ska
-merseybeat,psichedelia-sf,influenza,"Beatles e Rolling Stones aiutano a far nascere la nuova musica americana, soprattutto a San Francisco.",,,verificato,wp-psychedelic-rock
+british-invasion,psichedelia-sf,influenza,"Beatles e Rolling Stones aiutano a far nascere la nuova musica americana, soprattutto a San Francisco.",,,verificato,wp-psychedelic-rock
 folk,psichedelia-sf,influenza,Diversi musicisti folk californiani passano al folk rock e formano il «San Francisco Sound».,,,verificato,wp-psychedelic-rock
-merseybeat,garage-rock,influenza,I Beatles e la British Invasion aprono il periodo più attivo del garage americano.,,,verificato,wp-garage-rock
+british-invasion,garage-rock,influenza,I Beatles e la British Invasion aprono il periodo più attivo del garage americano.,,,verificato,wp-garage-rock
 blues,heavy-metal,influenza,La base è il blues rock suonato a volume alto.,,,verificato,wp-heavy-metal-music
 psichedelia-sf,heavy-metal,influenza,Il blues rock si combina con il rock psichedelico e l’acid rock.,,,verificato,wp-heavy-metal-music
 heavy-metal,doom-metal,influenza,I Black Sabbath sono considerati i capostipiti del doom.,,,verificato,wp-doom-metal
@@ -46,7 +46,7 @@ florida,black-metal,influenza,È indicato tra le origini del genere.,,,verificat
 florida,goteborg,influenza,È la base su cui si innesta la melodia.,,,verificato,wp-melodic-death-metal
 nwobhm,goteborg,influenza,I riff devono molto a gruppi come gli Iron Maiden.,,,verificato,wp-melodic-death-metal
 black-metal,goteborg,influenza,Molti gruppi del genere si ispirano al black metal.,,,verificato,wp-melodic-death-metal
-merseybeat,britpop,influenza,Il britpop riprende il pop britannico degli anni 60; gli Oasis si rifanno ai Beatles.,,,verificato,wp-britpop
+british-invasion,britpop,influenza,Il britpop riprende il pop britannico degli anni 60; gli Oasis si rifanno ai Beatles.,,,verificato,wp-britpop
 punk,britpop,influenza,"Tra i riferimenti c’è il punk degli anni 70, con il glam.",,,verificato,wp-britpop
 madchester,britpop,influenza,È la radice immediata del britpop.,,,verificato,wp-britpop
 grunge,britpop,reazione,"Damon Albarn dei Blur dichiara di voler cacciare il grunge, come il punk aveva fatto con gli hippie.",,,verificato,wp-britpop;vice-blur
