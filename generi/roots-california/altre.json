@@ -1,0 +1,314 @@
+{
+ "stima_chitarre": {
+  "valore": 5000,
+  "nota": "Meno di 5.000 strumenti, secondo le stime.",
+  "fonti": [
+   "reverb-weissenborn",
+   "wp-weissenborn"
+  ]
+ },
+ "affitto": {
+  "valore": 35,
+  "nota": "Dollari al mese, nel 1958.",
+  "fonti": [
+   "fmc-storia"
+  ]
+ },
+ "date_aperte": {
+  "valore": 23,
+  "fonti": [
+   "wp-ben-harper"
+  ]
+ },
+ "tasti": [
+  {
+   "quando": "verso il 1923",
+   "anno": 1923,
+   "titolo": "La bottega",
+   "testo": "Hermann Weissenborn, a Los Angeles, costruisce in koa chitarre dal manico cavo. Si suonano sdraiate sulle ginocchia, come alle Hawaii.",
+   "chi": "Weissenborn",
+   "fonti": [
+    "reverb-weissenborn",
+    "wp-weissenborn"
+   ]
+  },
+  {
+   "quando": "1937",
+   "anno": 1937,
+   "titolo": "Il silenzio",
+   "testo": "Il liutaio muore, la bottega chiude. Le chitarre finiscono dimenticate.",
+   "chi": "",
+   "fonti": [
+    "reverb-weissenborn"
+   ]
+  },
+  {
+   "quando": "1958",
+   "anno": 1958,
+   "titolo": "Il negozio",
+   "testo": "Charles e Dorothy Chase aprono il Folk Music Center a Claremont.",
+   "chi": "Chase",
+   "fonti": [
+    "fmc-storia"
+   ]
+  },
+  {
+   "quando": "anno ignoto",
+   "anno": 1971,
+   "titolo": "La prima",
+   "testo": "Charles Chase vende a David Lindley la sua prima Weissenborn.",
+   "chi": "Lindley",
+   "fonti": [
+    "gp-wide-open"
+   ]
+  },
+  {
+   "quando": "anni Settanta",
+   "anno": 1977,
+   "titolo": "Il vicino",
+   "testo": "Lindley entra spesso in negozio e suona. Il nipote dei Chase, Ben, ascolta.",
+   "chi": "Harper",
+   "fonti": [
+    "gp-wide-open",
+    "reverb-weissenborn"
+   ]
+  },
+  {
+   "quando": "1994",
+   "anno": 1994,
+   "titolo": "Il primo disco",
+   "testo": "Ben Harper suona una Weissenborn su Welcome to the Cruel World.",
+   "chi": "Harper",
+   "fonti": [
+    "wp-cruel-world"
+   ]
+  },
+  {
+   "quando": "2000",
+   "anno": 2000,
+   "titolo": "Il favore",
+   "testo": "Ben Harper suona la slide in Flake, la canzone che farà conoscere Jack Johnson.",
+   "chi": "Johnson",
+   "fonti": [
+    "wp-brushfire"
+   ]
+  },
+  {
+   "quando": "2003",
+   "anno": 2003,
+   "titolo": "Di nuovo a casa",
+   "testo": "Jack Johnson registra On and On nel suo studio, sulla North Shore di Oahu. Il suono è tornato alle Hawaii.",
+   "chi": "Johnson",
+   "fonti": [
+    "wp-jack-johnson"
+   ]
+  }
+ ],
+ "nota_tasti": "Due posizioni non sono date certe: la vendita a Lindley e i pomeriggi di Lindley in negozio. Le fonti non danno l’anno.",
+ "favori": [
+  {
+   "da": "Taj Mahal",
+   "a": "Ben Harper",
+   "anno": 1990,
+   "testo": "Taj Mahal lo porta in tour e lo fa suonare su Follow the Drinking Gourd",
+   "fonti": [
+    "wp-ben-harper"
+   ]
+  },
+  {
+   "da": "Chris Darrow",
+   "a": "Ben Harper",
+   "anno": 1994,
+   "testo": "Whipping Boy, sul primo album, è una sua canzone",
+   "fonti": [
+    "wp-darrow",
+    "wp-cruel-world"
+   ]
+  },
+  {
+   "da": "David Lindley",
+   "a": "Ben Harper",
+   "anno": 1999,
+   "testo": "Banjo, violino e mandolino su Burn to Shine; tambura su Both Sides of the Gun",
+   "fonti": [
+    "wp-burn-to-shine",
+    "wp-both-sides"
+   ]
+  },
+  {
+   "da": "J.P. Plunier",
+   "a": "Ben Harper",
+   "anno": 1994,
+   "testo": "Produce i primi quattro album per la Virgin",
+   "fonti": [
+    "wp-cruel-world",
+    "wp-fight",
+    "wp-will-to-live",
+    "wp-burn-to-shine"
+   ]
+  },
+  {
+   "da": "Jack Johnson",
+   "a": "G. Love",
+   "anno": 1999,
+   "testo": "Scrive e canta Rodeo Clowns, su Philadelphonic",
+   "fonti": [
+    "wp-philadelphonic"
+   ]
+  },
+  {
+   "da": "J.P. Plunier",
+   "a": "Jack Johnson",
+   "anno": 2000,
+   "testo": "Produce Brushfire Fairytales e lo pubblica con la sua etichetta",
+   "fonti": [
+    "wp-brushfire",
+    "relix-brushfire"
+   ]
+  },
+  {
+   "da": "Ben Harper",
+   "a": "Jack Johnson",
+   "anno": 2000,
+   "testo": "Suona la slide in Flake, poi lo porta in tour per 23 date",
+   "fonti": [
+    "wp-brushfire",
+    "wp-ben-harper"
+   ]
+  },
+  {
+   "da": "Jack Johnson",
+   "a": "Donavon Frankenreiter",
+   "anno": 2004,
+   "testo": "Pubblica il suo primo album con la Brushfire",
+   "fonti": [
+    "relix-brushfire"
+   ]
+  },
+  {
+   "da": "Jack Johnson",
+   "a": "G. Love",
+   "anno": 2004,
+   "testo": "Lo prende alla Brushfire dopo che la Sony lo ha lasciato",
+   "fonti": [
+    "relix-brushfire"
+   ]
+  }
+ ],
+ "nota_favori": "Solo i legami documentati dalle fonti lette. Con i Sublime e i Long Beach Dub Allstars non ne abbiamo trovati.",
+ "copie": [
+  {
+   "uscita": "ben-harper-welcome-to-the-cruel-world-1994",
+   "milioni": 0.5,
+   "fonti": [
+    "wp-bh-discografia"
+   ]
+  },
+  {
+   "uscita": "ben-harper-fight-for-your-mind-1995",
+   "milioni": 0.5,
+   "fonti": [
+    "wp-bh-discografia"
+   ]
+  },
+  {
+   "uscita": "ben-harper-burn-to-shine-1999",
+   "milioni": 0.5,
+   "fonti": [
+    "wp-bh-discografia"
+   ]
+  },
+  {
+   "uscita": "ben-harper-live-from-mars-2001",
+   "milioni": 0.5,
+   "fonti": [
+    "wp-bh-discografia"
+   ]
+  },
+  {
+   "uscita": "ben-harper-diamonds-on-the-inside-2003",
+   "milioni": 0.5,
+   "fonti": [
+    "wp-bh-discografia"
+   ]
+  },
+  {
+   "uscita": "sublime-40oz-to-freedom-1992",
+   "milioni": 2,
+   "fonti": [
+    "wp-sublime-discografia"
+   ]
+  },
+  {
+   "uscita": "sublime-robbin-the-hood-1994",
+   "milioni": 0.5,
+   "fonti": [
+    "wp-sublime-discografia"
+   ]
+  },
+  {
+   "uscita": "sublime-sublime-1996",
+   "milioni": 10,
+   "fonti": [
+    "wp-sublime-discografia"
+   ]
+  },
+  {
+   "uscita": "sublime-second-hand-smoke-1997",
+   "milioni": 1,
+   "fonti": [
+    "wp-sublime-discografia"
+   ]
+  },
+  {
+   "uscita": "sublime-greatest-hits-1999",
+   "milioni": 0.5,
+   "fonti": [
+    "wp-sublime-discografia"
+   ]
+  },
+  {
+   "uscita": "jack-johnson-brushfire-fairytales-2001",
+   "milioni": 1,
+   "fonti": [
+    "wp-jj-discografia"
+   ]
+  },
+  {
+   "uscita": "jack-johnson-on-and-on-2003",
+   "milioni": 1,
+   "fonti": [
+    "wp-jj-discografia"
+   ]
+  },
+  {
+   "uscita": "jack-johnson-in-between-dreams-2005",
+   "milioni": 2,
+   "fonti": [
+    "wp-jj-discografia"
+   ]
+  },
+  {
+   "uscita": "jack-johnson-sing-a-longs-and-lullabies-for-the-film-curious-george-2006",
+   "milioni": 1,
+   "fonti": [
+    "wp-jj-discografia"
+   ]
+  },
+  {
+   "uscita": "jack-johnson-sleep-through-the-static-2008",
+   "milioni": 1,
+   "fonti": [
+    "wp-jj-discografia"
+   ]
+  },
+  {
+   "uscita": "jack-johnson-to-the-sea-2010",
+   "milioni": 0.5,
+   "fonti": [
+    "wp-jj-discografia"
+   ]
+  }
+ ],
+ "nota_copie": "Milioni di copie certificate dalla RIAA negli Stati Uniti: oro 0,5, platino 1, diamante 10. Contano le certificazioni chieste dalle etichette, non le vendite esatte."
+}

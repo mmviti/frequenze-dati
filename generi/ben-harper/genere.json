@@ -1,0 +1,50 @@
+{
+ "id": "ben-harper",
+ "tipo": "focus",
+ "titolo_di_lavoro": "Diamonds on the Inside",
+ "perimetro": "Ben Harper, dal negozio dei nonni a Claremont (1958) al tour del 2026",
+ "raccolti_il": "2026-12-27",
+ "riusa": [
+  {
+   "genere": "roots-california",
+   "gruppo": "ben-harper"
+  },
+  {
+   "genere": "roots-california",
+   "gruppo": "innocent-criminals"
+  },
+  {
+   "genere": "roots-california",
+   "gruppo": "relentless7"
+  },
+  {
+   "genere": "roots-california",
+   "gruppo": "fistful-of-mercy",
+   "righe": {
+    "eventi": [
+     "e003",
+     "e004",
+     "e005",
+     "e008",
+     "e009",
+     "e025",
+     "e028",
+     "e029",
+     "e039"
+    ],
+    "morti": [
+     "charles-chase",
+     "david-lindley",
+     "chris-darrow"
+    ]
+   }
+  }
+ ],
+ "nota": "Qui ci sono solo alcuni eventi della vita di Ben Harper che la scena non ha. Dischi, formazioni, classifiche, canone e il resto degli eventi si riprendono da roots-california con \"riusa\".",
+ "scena": {
+  "id": "rootscal",
+  "pagina": "roots-california/",
+  "titolo": "Legno di koa",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/roots-california/ben-harper/."
+ }
+}
