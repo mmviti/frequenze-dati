@@ -1,0 +1,92 @@
+{
+ "id": "fela-kuti",
+ "tipo": "focus",
+ "titolo_di_lavoro": "Unknown Soldier",
+ "perimetro": "Fela Kuti, da Abeokuta (1938) alla Rock & Roll Hall of Fame (2026)",
+ "raccolti_il": "2026-12-26",
+ "riusa": [
+  {
+   "genere": "afrobeat",
+   "gruppo": "highliferakers"
+  },
+  {
+   "genere": "afrobeat",
+   "gruppo": "koola1"
+  },
+  {
+   "genere": "afrobeat",
+   "gruppo": "quintet"
+  },
+  {
+   "genere": "afrobeat",
+   "gruppo": "koola"
+  },
+  {
+   "genere": "afrobeat",
+   "gruppo": "nigeria70"
+  },
+  {
+   "genere": "afrobeat",
+   "gruppo": "africa70"
+  },
+  {
+   "genere": "afrobeat",
+   "gruppo": "egypt80",
+   "righe": {
+    "eventi": [
+     "e001",
+     "e002",
+     "e003",
+     "e004",
+     "e005",
+     "e006",
+     "e007",
+     "e008",
+     "e018",
+     "e019",
+     "e020",
+     "e021",
+     "e023",
+     "e025",
+     "e026",
+     "e027",
+     "e029",
+     "e030",
+     "e031",
+     "e032",
+     "e034",
+     "e035",
+     "e036",
+     "e040",
+     "e041",
+     "e043",
+     "e044",
+     "e045",
+     "e047",
+     "e051",
+     "e052",
+     "e053",
+     "e054",
+     "e055",
+     "e056",
+     "e057",
+     "e062",
+     "e063",
+     "e064"
+    ],
+    "morti": [
+     "tony-allen",
+     "funmilayo-ransome-kuti"
+    ]
+   }
+  }
+ ],
+ "nota": "Qui ci sono solo i dati che la scena non ha: alcuni eventi della vita di Fela, le durate dei brani di 22 dischi e i numeri dell’inchiesta del 1977 (altre.json). Dischi, formazioni, canone e il resto degli eventi si riprendono da afrobeat con \"riusa\".",
+ "scena": {
+  "id": "afro",
+  "pagina": "afrobeat/",
+  "titolo": "La repubblica di Kalakuta",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/afrobeat/fela-kuti/."
+ },
+ "foto": "Le foto stanno in foto/fela-kuti/ (copie ridotte da Wikimedia Commons, solo licenze libere o pubblico dominio); autore, licenza e pagina in altre.json (foto). Vanno sempre mostrate con il credito."
+}
