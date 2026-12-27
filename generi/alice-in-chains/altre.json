@@ -1,0 +1,754 @@
+{
+ "brani": [
+  {
+   "uscita": "alice-in-chains-facelift-1990",
+   "n": 1,
+   "titolo": "We Die Young",
+   "secondi": 152,
+   "fonti": "wp-facelift",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-facelift-1990",
+   "n": 2,
+   "titolo": "Man in the Box",
+   "secondi": 286,
+   "fonti": "wp-facelift",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-facelift-1990",
+   "n": 3,
+   "titolo": "Sea of Sorrow",
+   "secondi": 349,
+   "fonti": "wp-facelift",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-facelift-1990",
+   "n": 4,
+   "titolo": "Bleed the Freak",
+   "secondi": 241,
+   "fonti": "wp-facelift",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-facelift-1990",
+   "n": 5,
+   "titolo": "I Can’t Remember",
+   "secondi": 222,
+   "fonti": "wp-facelift",
+   "parole": "insieme",
+   "nota": "Parole di Staley e Cantrell insieme."
+  },
+  {
+   "uscita": "alice-in-chains-facelift-1990",
+   "n": 6,
+   "titolo": "Love, Hate, Love",
+   "secondi": 386,
+   "fonti": "wp-facelift",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-facelift-1990",
+   "n": 7,
+   "titolo": "It Ain’t Like That",
+   "secondi": 277,
+   "fonti": "wp-facelift",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-facelift-1990",
+   "n": 8,
+   "titolo": "Sunshine",
+   "secondi": 284,
+   "fonti": "wp-facelift",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-facelift-1990",
+   "n": 9,
+   "titolo": "Put You Down",
+   "secondi": 196,
+   "fonti": "wp-facelift",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-facelift-1990",
+   "n": 10,
+   "titolo": "Confusion",
+   "secondi": 344,
+   "fonti": "wp-facelift",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-facelift-1990",
+   "n": 11,
+   "titolo": "I Know Somethin (Bout You)",
+   "secondi": 262,
+   "fonti": "wp-facelift",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-facelift-1990",
+   "n": 12,
+   "titolo": "Real Thing",
+   "secondi": 243,
+   "fonti": "wp-facelift",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-sap-1992",
+   "n": 1,
+   "titolo": "Brother",
+   "secondi": 267,
+   "fonti": "wp-sap",
+   "nota": "Nei ritornelli canta Ann Wilson delle Heart.",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-sap-1992",
+   "n": 2,
+   "titolo": "Got Me Wrong",
+   "secondi": 252,
+   "fonti": "wp-sap",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-sap-1992",
+   "n": 3,
+   "titolo": "Right Turn",
+   "secondi": 197,
+   "fonti": "wp-sap",
+   "nota": "Con Chris Cornell e Mark Arm: sul disco la firma è Alice Mudgarden.",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-sap-1992",
+   "n": 4,
+   "titolo": "Am I Inside",
+   "secondi": 309,
+   "fonti": "wp-sap",
+   "parole": "insieme",
+   "nota": "Il disco dà la firma di entrambi, senza dire chi ha scritto le parole."
+  },
+  {
+   "uscita": "alice-in-chains-sap-1992",
+   "n": 5,
+   "titolo": "Love Song",
+   "secondi": 224,
+   "fonti": "wp-sap",
+   "parole": "insieme",
+   "nota": "Firmata da tutta la band: la fonte non dice di chi sono le parole."
+  },
+  {
+   "uscita": "alice-in-chains-dirt-1992",
+   "n": 1,
+   "titolo": "Them Bones",
+   "secondi": 150,
+   "fonti": "wp-dirt",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-dirt-1992",
+   "n": 2,
+   "titolo": "Dam That River",
+   "secondi": 189,
+   "fonti": "wp-dirt",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-dirt-1992",
+   "n": 3,
+   "titolo": "Rain When I Die",
+   "secondi": 361,
+   "fonti": "wp-dirt",
+   "parole": "insieme",
+   "nota": "Parole di Staley e Cantrell insieme."
+  },
+  {
+   "uscita": "alice-in-chains-dirt-1992",
+   "n": 4,
+   "titolo": "Down in a Hole",
+   "secondi": 338,
+   "fonti": "wp-dirt",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-dirt-1992",
+   "n": 5,
+   "titolo": "Sickman",
+   "secondi": 329,
+   "fonti": "wp-dirt",
+   "parole": "insieme",
+   "nota": "Il disco dà la firma di entrambi, senza dire chi ha scritto le parole."
+  },
+  {
+   "uscita": "alice-in-chains-dirt-1992",
+   "n": 6,
+   "titolo": "Rooster",
+   "secondi": 375,
+   "fonti": "wp-dirt",
+   "nota": "Per il padre di Cantrell, soldato in Vietnam: Rooster era il suo soprannome da bambino.",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-dirt-1992",
+   "n": 7,
+   "titolo": "Junkhead",
+   "secondi": 309,
+   "fonti": "wp-dirt",
+   "parole": "insieme",
+   "nota": "Il disco dà la firma di entrambi, senza dire chi ha scritto le parole."
+  },
+  {
+   "uscita": "alice-in-chains-dirt-1992",
+   "n": 8,
+   "titolo": "Dirt",
+   "secondi": 316,
+   "fonti": "wp-dirt",
+   "parole": "insieme",
+   "nota": "Il disco dà la firma di entrambi, senza dire chi ha scritto le parole."
+  },
+  {
+   "uscita": "alice-in-chains-dirt-1992",
+   "n": 9,
+   "titolo": "God Smack",
+   "secondi": 236,
+   "fonti": "wp-dirt",
+   "parole": "insieme",
+   "nota": "Il disco dà la firma di entrambi, senza dire chi ha scritto le parole."
+  },
+  {
+   "uscita": "alice-in-chains-dirt-1992",
+   "n": 10,
+   "titolo": "Iron Gland",
+   "secondi": 43,
+   "fonti": "wp-dirt",
+   "nota": "Dura 43 secondi. La voce è di Tom Araya degli Slayer.",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-dirt-1992",
+   "n": 11,
+   "titolo": "Hate to Feel",
+   "secondi": 315,
+   "fonti": "wp-dirt",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-dirt-1992",
+   "n": 12,
+   "titolo": "Angry Chair",
+   "secondi": 288,
+   "fonti": "wp-dirt",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-dirt-1992",
+   "n": 13,
+   "titolo": "Would?",
+   "secondi": 208,
+   "fonti": "wp-dirt",
+   "nota": "Per Andrew Wood dei Mother Love Bone. Cantrell canta le strofe, Staley il ritornello.",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-jar-of-flies-1994",
+   "n": 1,
+   "titolo": "Rotten Apple",
+   "secondi": 418,
+   "fonti": "wp-jar",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-jar-of-flies-1994",
+   "n": 2,
+   "titolo": "Nutshell",
+   "secondi": 259,
+   "fonti": "wp-jar",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-jar-of-flies-1994",
+   "n": 3,
+   "titolo": "I Stay Away",
+   "secondi": 254,
+   "fonti": "wp-jar",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-jar-of-flies-1994",
+   "n": 4,
+   "titolo": "No Excuses",
+   "secondi": 255,
+   "fonti": "wp-jar",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-jar-of-flies-1994",
+   "n": 5,
+   "titolo": "Whale & Wasp",
+   "secondi": 157,
+   "fonti": "wp-jar",
+   "strumentale": true
+  },
+  {
+   "uscita": "alice-in-chains-jar-of-flies-1994",
+   "n": 6,
+   "titolo": "Don’t Follow",
+   "secondi": 262,
+   "fonti": "wp-jar",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-jar-of-flies-1994",
+   "n": 7,
+   "titolo": "Swing on This",
+   "secondi": 244,
+   "fonti": "wp-jar",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-alice-in-chains-1995",
+   "n": 1,
+   "titolo": "Grind",
+   "secondi": 284,
+   "fonti": "wp-aic-album",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-alice-in-chains-1995",
+   "n": 2,
+   "titolo": "Brush Away",
+   "secondi": 202,
+   "fonti": "wp-aic-album",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-alice-in-chains-1995",
+   "n": 3,
+   "titolo": "Sludge Factory",
+   "secondi": 432,
+   "fonti": "wp-aic-album",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-alice-in-chains-1995",
+   "n": 4,
+   "titolo": "Heaven Beside You",
+   "secondi": 327,
+   "fonti": "wp-aic-album",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-alice-in-chains-1995",
+   "n": 5,
+   "titolo": "Head Creeps",
+   "secondi": 388,
+   "fonti": "wp-aic-album",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-alice-in-chains-1995",
+   "n": 6,
+   "titolo": "Again",
+   "secondi": 245,
+   "fonti": "wp-aic-album",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-alice-in-chains-1995",
+   "n": 7,
+   "titolo": "Shame in You",
+   "secondi": 335,
+   "fonti": "wp-aic-album",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-alice-in-chains-1995",
+   "n": 8,
+   "titolo": "God Am",
+   "secondi": 248,
+   "fonti": "wp-aic-album",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-alice-in-chains-1995",
+   "n": 9,
+   "titolo": "So Close",
+   "secondi": 165,
+   "fonti": "wp-aic-album",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-alice-in-chains-1995",
+   "n": 10,
+   "titolo": "Nothin’ Song",
+   "secondi": 340,
+   "fonti": "wp-aic-album",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-alice-in-chains-1995",
+   "n": 11,
+   "titolo": "Frogs",
+   "secondi": 498,
+   "fonti": "wp-aic-album",
+   "parole": "staley"
+  },
+  {
+   "uscita": "alice-in-chains-alice-in-chains-1995",
+   "n": 12,
+   "titolo": "Over Now",
+   "secondi": 423,
+   "fonti": "wp-aic-album",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-black-gives-way-to-blue-2009",
+   "n": 1,
+   "titolo": "All Secrets Known",
+   "secondi": 282,
+   "fonti": "wp-black-gives",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-black-gives-way-to-blue-2009",
+   "n": 2,
+   "titolo": "Check My Brain",
+   "secondi": 237,
+   "fonti": "wp-black-gives",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-black-gives-way-to-blue-2009",
+   "n": 3,
+   "titolo": "Last of My Kind",
+   "secondi": 352,
+   "fonti": "wp-black-gives",
+   "nota": "Parole e melodia di DuVall, che la canta da solo.",
+   "parole": "duvall"
+  },
+  {
+   "uscita": "alice-in-chains-black-gives-way-to-blue-2009",
+   "n": 4,
+   "titolo": "Your Decision",
+   "secondi": 283,
+   "fonti": "wp-black-gives",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-black-gives-way-to-blue-2009",
+   "n": 5,
+   "titolo": "A Looking in View",
+   "secondi": 426,
+   "fonti": "wp-black-gives",
+   "parole": "insieme",
+   "nota": "Firmata da tutta la band: la fonte non dice di chi sono le parole."
+  },
+  {
+   "uscita": "alice-in-chains-black-gives-way-to-blue-2009",
+   "n": 6,
+   "titolo": "When the Sun Rose Again",
+   "secondi": 240,
+   "fonti": "wp-black-gives",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-black-gives-way-to-blue-2009",
+   "n": 7,
+   "titolo": "Acid Bubble",
+   "secondi": 415,
+   "fonti": "wp-black-gives",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-black-gives-way-to-blue-2009",
+   "n": 8,
+   "titolo": "Lesson Learned",
+   "secondi": 256,
+   "fonti": "wp-black-gives",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-black-gives-way-to-blue-2009",
+   "n": 9,
+   "titolo": "Take Her Out",
+   "secondi": 240,
+   "fonti": "wp-black-gives",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-black-gives-way-to-blue-2009",
+   "n": 10,
+   "titolo": "Private Hell",
+   "secondi": 338,
+   "fonti": "wp-black-gives",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-black-gives-way-to-blue-2009",
+   "n": 11,
+   "titolo": "Black Gives Way to Blue",
+   "secondi": 183,
+   "fonti": "wp-black-gives",
+   "nota": "Per Layne Staley. Al pianoforte c’è Elton John.",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-the-devil-put-dinosaurs-here-2013",
+   "n": 1,
+   "titolo": "Hollow",
+   "secondi": 343,
+   "fonti": "wp-devil",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-the-devil-put-dinosaurs-here-2013",
+   "n": 2,
+   "titolo": "Pretty Done",
+   "secondi": 275,
+   "fonti": "wp-devil",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-the-devil-put-dinosaurs-here-2013",
+   "n": 3,
+   "titolo": "Stone",
+   "secondi": 263,
+   "fonti": "wp-devil",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-the-devil-put-dinosaurs-here-2013",
+   "n": 4,
+   "titolo": "Voices",
+   "secondi": 342,
+   "fonti": "wp-devil",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-the-devil-put-dinosaurs-here-2013",
+   "n": 5,
+   "titolo": "The Devil Put Dinosaurs Here",
+   "secondi": 398,
+   "fonti": "wp-devil",
+   "parole": "insieme",
+   "nota": "Firmata da tutta la band: la fonte non dice di chi sono le parole."
+  },
+  {
+   "uscita": "alice-in-chains-the-devil-put-dinosaurs-here-2013",
+   "n": 6,
+   "titolo": "Lab Monkey",
+   "secondi": 359,
+   "fonti": "wp-devil",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-the-devil-put-dinosaurs-here-2013",
+   "n": 7,
+   "titolo": "Low Ceiling",
+   "secondi": 315,
+   "fonti": "wp-devil",
+   "parole": "insieme",
+   "nota": "Firmata da tutta la band: la fonte non dice di chi sono le parole."
+  },
+  {
+   "uscita": "alice-in-chains-the-devil-put-dinosaurs-here-2013",
+   "n": 8,
+   "titolo": "Breath on a Window",
+   "secondi": 318,
+   "fonti": "wp-devil",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-the-devil-put-dinosaurs-here-2013",
+   "n": 9,
+   "titolo": "Scalpel",
+   "secondi": 321,
+   "fonti": "wp-devil",
+   "parole": "insieme",
+   "nota": "Firmata da tutta la band: la fonte non dice di chi sono le parole."
+  },
+  {
+   "uscita": "alice-in-chains-the-devil-put-dinosaurs-here-2013",
+   "n": 10,
+   "titolo": "Phantom Limb",
+   "secondi": 427,
+   "fonti": "wp-devil",
+   "nota": "Parole e assolo di chitarra di DuVall.",
+   "parole": "duvall"
+  },
+  {
+   "uscita": "alice-in-chains-the-devil-put-dinosaurs-here-2013",
+   "n": 11,
+   "titolo": "Hung on a Hook",
+   "secondi": 334,
+   "fonti": "wp-devil",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-the-devil-put-dinosaurs-here-2013",
+   "n": 12,
+   "titolo": "Choke",
+   "secondi": 344,
+   "fonti": "wp-devil",
+   "parole": "insieme",
+   "nota": "Firmata da tutta la band: la fonte non dice di chi sono le parole."
+  },
+  {
+   "uscita": "alice-in-chains-rainier-fog-2018",
+   "n": 1,
+   "titolo": "The One You Know",
+   "secondi": 289,
+   "fonti": "wp-rainier-fog",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-rainier-fog-2018",
+   "n": 2,
+   "titolo": "Rainier Fog",
+   "secondi": 301,
+   "fonti": "wp-rainier-fog",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-rainier-fog-2018",
+   "n": 3,
+   "titolo": "Red Giant",
+   "secondi": 325,
+   "fonti": "wp-rainier-fog",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-rainier-fog-2018",
+   "n": 4,
+   "titolo": "Fly",
+   "secondi": 318,
+   "fonti": "wp-rainier-fog",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-rainier-fog-2018",
+   "n": 5,
+   "titolo": "Drone",
+   "secondi": 390,
+   "fonti": "wp-rainier-fog",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-rainier-fog-2018",
+   "n": 6,
+   "titolo": "Deaf Ears Blind Eyes",
+   "secondi": 284,
+   "fonti": "wp-rainier-fog",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-rainier-fog-2018",
+   "n": 7,
+   "titolo": "Maybe",
+   "secondi": 336,
+   "fonti": "wp-rainier-fog",
+   "parole": "cantrell"
+  },
+  {
+   "uscita": "alice-in-chains-rainier-fog-2018",
+   "n": 8,
+   "titolo": "So Far Under",
+   "secondi": 273,
+   "fonti": "wp-rainier-fog",
+   "parole": "duvall"
+  },
+  {
+   "uscita": "alice-in-chains-rainier-fog-2018",
+   "n": 9,
+   "titolo": "Never Fade",
+   "secondi": 280,
+   "fonti": "wp-rainier-fog",
+   "nota": "DuVall canta le strofe, Cantrell il ritornello.",
+   "parole": "insieme"
+  },
+  {
+   "uscita": "alice-in-chains-rainier-fog-2018",
+   "n": 10,
+   "titolo": "All I Am",
+   "secondi": 435,
+   "fonti": "wp-rainier-fog",
+   "parole": "cantrell"
+  }
+ ],
+ "foto": [
+  {
+   "id": "n-chains-1987",
+   "file": "n-chains-1987.jpg",
+   "didascalia": "Gli Alice N’ Chains nel 1987: Nick Pollock, James Bergstrom, Layne Staley e Johnny Bacolas",
+   "data": "1987",
+   "luogo": "Seattle",
+   "autore": "autore sconosciuto",
+   "licenza": "Pubblico dominio negli Stati Uniti",
+   "licenza_url": "https://commons.wikimedia.org/wiki/Template:PD-US-1978-89",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Alice_N%27_Chains_1987_photo.jpg",
+   "larghezza": 1437,
+   "altezza": 954,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "boston-due-voci-1992",
+   "file": "boston-due-voci-1992.jpg",
+   "didascalia": "Layne Staley e, dietro, Jerry Cantrell a Boston, 27 novembre 1992",
+   "data": "1992-11-27",
+   "luogo": "Boston, The Channel",
+   "autore": "Rex Aran Emrick",
+   "licenza": "CC BY-SA 3.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:AiCBoston02.jpg",
+   "larghezza": 873,
+   "altezza": 579,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "boston-staley-1992",
+   "file": "boston-staley-1992.jpg",
+   "didascalia": "Layne Staley a Boston, 27 novembre 1992",
+   "data": "1992-11-27",
+   "luogo": "Boston, The Channel",
+   "autore": "Rex Aran Emrick",
+   "licenza": "CC BY-SA 3.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Staley04.jpg",
+   "larghezza": 871,
+   "altezza": 573,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "boston-occhiali-1992",
+   "file": "boston-occhiali-1992.jpg",
+   "didascalia": "Layne Staley a Boston, 27 novembre 1992",
+   "data": "1992-11-27",
+   "luogo": "Boston, The Channel",
+   "autore": "Rex Aran Emrick",
+   "licenza": "CC BY-SA 3.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Staley01.jpg",
+   "larghezza": 869,
+   "altezza": 590,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "prove-orchestra-2007",
+   "file": "prove-orchestra-2007.jpg",
+   "didascalia": "William DuVall e Jerry Cantrell alle prove con un’orchestra, novembre 2007",
+   "data": "2007-11-01",
+   "luogo": "Seattle",
+   "autore": "Dan Hershman",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Alice_in_Chains_rehearsal.jpg",
+   "larghezza": 500,
+   "altezza": 375,
+   "consultata": "2026-12-27"
+  }
+ ]
+}
