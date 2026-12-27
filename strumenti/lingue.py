@@ -16,13 +16,13 @@ LINGUE = ('en', 'es', 'pt')
 NOTE = ('nota', 'discordanza')
 # i campi che si leggono nelle pagine; gli altri sono codici, nomi propri o servono solo a chi raccoglie i dati
 CAMPI = {
-    'fonti': ('titolo',), 'gruppi': ('nome', 'citta') + NOTE, 'persone': ('ruolo_scena',) + NOTE, 'membri': ('ruolo',) + NOTE,
+    'fonti': ('titolo', 'editore'), 'gruppi': ('nome', 'citta') + NOTE, 'persone': ('ruolo_scena',) + NOTE, 'membri': ('ruolo',) + NOTE,
     'uscite': ('titolo', 'tipo', 'etichetta', 'studio') + NOTE, 'eventi': ('testo',) + NOTE, 'luoghi': ('nome', 'citta', 'anni') + NOTE,
     'morti': ('causa',) + NOTE, 'etichette': NOTE, 'canone': NOTE, 'da_fare': ('testo',),
     'influenze': NOTE, 'radici': ('nome', 'quando', 'nota'),
 }
 # nei nomi e nei titoli la maggior parte delle voci resta uguale: si segnalano solo se il dizionario non copre nient'altro
-NOMI = {('fonti', 'titolo'), ('gruppi', 'nome'), ('gruppi', 'citta'), ('uscite', 'etichetta'), ('uscite', 'studio'), ('uscite', 'tipo'), ('luoghi', 'nome'),
+NOMI = {('fonti', 'titolo'), ('fonti', 'editore'), ('gruppi', 'nome'), ('gruppi', 'citta'), ('uscite', 'etichetta'), ('uscite', 'studio'), ('uscite', 'tipo'), ('luoghi', 'nome'),
         ('luoghi', 'citta'), ('radici', 'nome')}
 # i titoli dei dischi non si traducono, tranne le parole nostre: «Split con…», «(dal vivo)», «(con…)»
 TITOLO = re.compile(r'\((dal vivo|raccolta|colonna sonora|split|con )|\bcon |, con ')
