@@ -35,14 +35,21 @@ def leggi(cart):
 
 def riusate(genere):
     """Le righe di una band prese da un altro genere (campo "riusa" di genere.json), tabella per tabella.
-    "salta": ["canone"] nella voce di riusa lascia fuori quelle tabelle (es. il canone del genere, quando il focus ha il suo)."""
+    "salta": ["canone"] nella voce di riusa lascia fuori quelle tabelle (es. il canone del genere, quando il focus ha il suo).
+    Chi ha avuto più formazioni (Fela Kuti) mette una voce per gruppo. "righe": {"eventi": [id…], "morti": [persona…]} aggiunge righe scelte
+    che nel genere non hanno un gruppo o ne hanno un altro (in quel caso qui il gruppo resta vuoto)."""
     g = R / 'generi' / genere / 'genere.json'
-    out = {}
+    out, suoi = {}, set()
+    if g.exists():
+        suoi = {ru['gruppo'] for ru in json.loads(g.read_text()).get('riusa', [])}
     for ru in (json.loads(g.read_text()).get('riusa', []) if g.exists() else []):
         Q, b = leggi(R / 'generi' / ru['genere']), ru['gruppo']
         sel = {'gruppi': [r for r in Q.get('gruppi', []) if r['id'] == b]}
         for t in ('membri', 'uscite', 'eventi', 'morti', 'canone'):
             sel[t] = [] if t in ru.get('salta', []) else [r for r in Q.get(t, []) if r.get('gruppo') == b]
+        for t, k in (('eventi', 'id'), ('morti', 'persona')):
+            scelte = ru.get('righe', {}).get(t, [])
+            sel[t] += [dict(r, gruppo=r['gruppo'] if r['gruppo'] in suoi else '') for r in Q.get(t, []) if r[k] in scelte and r.get('gruppo') not in suoi]
         us = {r['id'] for r in sel['uscite']}
         for t in ('classifiche', 'certificazioni'):
             sel[t] = [r for r in Q.get(t, []) if r['uscita'] in us]
@@ -54,7 +61,8 @@ def riusate(genere):
         fo = {x for rr in sel.values() for r in rr for k in ('fonti', 'fonte_coordinate', 'lista') for x in r.get(k, '').split(';') if x}
         sel['fonti'] = [r for r in Q.get('fonti', []) if r['id'] in fo]
         for t, rr in sel.items():
-            out.setdefault(t, []).extend(rr)
+            gia = out.setdefault(t, [])
+            gia.extend(r for r in rr if r not in gia)
     return out
 
 
