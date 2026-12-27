@@ -28,6 +28,7 @@ Con GitHub Pages su `main`, le pagine leggono:
 | --- | --- |
 | `https://mmviti.github.io/frequenze-dati/v1/indice.json` | i generi, con perimetro e conteggi |
 | `…/v1/<genere>/tabelle.json` | tutte le tabelle del genere con i tipi dello schema (numeri, liste di fonti, `extra` come oggetto), più `genere` e `altre` |
+| `…/v1/en/…` | le stesse tabelle in inglese, per i generi tradotti |
 | `…/v1/influenze.json` | il grafo delle influenze: `radici`, `influenze`, `fonti` (lo legge `FQ.influenze` del design system) |
 | `…/v1/<genere>/storia.json` | per le storie già collegate (oggi `rock-and-roll`): la forma che usano gli script della pagina |
 
@@ -53,6 +54,10 @@ Con GitHub Pages su `main`, le pagine leggono:
 Ogni riga ha `fonti` (id della tabella fonti, separati da `;`) e i campi `nota`, `discordanza`, `verifica`, `stato`. Lo stato si calcola: `discordanza` se le fonti non concordano, `da_verificare` se manca o è dedotto qualcosa, altrimenti `verificato`. Una riga senza fonti è ammessa solo se `verifica` dice cosa manca. Quello che vale per un solo genere va in `extra` (JSON); se serve a più generi diventa una colonna.
 
 Le date hanno la precisione della fonte (`1956`, `1956-03`, `1956-03-23`), mai di più. Una data vuota resta vuota: il testo della fonte (`1980/1981`, `circa 2006`) sta in `extra.data_testo`.
+
+## Le traduzioni
+
+L'italiano è l'originale. `generi/<genere>/en.json` (e `influenze/en.json`) è un dizionario `{"frase italiana": "frase inglese"}`: `pubblica.py` lo applica e scrive `v1/en/<genere>/tabelle.json`, con la stessa forma. `python3 strumenti/lingue.py` dice quante frasi mancano, `python3 strumenti/lingue.py en <genere>` le elenca pronte da riempire. Se una frase italiana cambia, in inglese torna in italiano finché non si traduce di nuovo. Le citazioni nate in inglese si riportano con le parole originali della fonte, non ritradotte.
 
 ## Le influenze tra i generi
 
