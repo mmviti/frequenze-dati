@@ -359,6 +359,48 @@
  ],
  "foto": [
   {
+   "id": "mtv-1992",
+   "file": "mtv-1992.jpg",
+   "didascalia": "Kurt Cobain e, dietro, Krist Novoselic agli MTV Video Music Awards, settembre 1992",
+   "data": "1992-09-09",
+   "luogo": "Los Angeles",
+   "autore": "P.B. Rage",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Nirvana_around_1992_%28high_quality%29.jpg",
+   "larghezza": 552,
+   "altezza": 600,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "panchina-viretta-2014",
+   "file": "panchina-viretta-2014.jpg",
+   "didascalia": "La panchina di Viretta Park a vent’anni dalla morte di Kurt Cobain, aprile 2014",
+   "data": "2014-04-05",
+   "luogo": "Seattle, Viretta Park",
+   "autore": "HoneyKnut",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Kurt_Cobain_Bench_Viretta_Park.jpg",
+   "larghezza": 1600,
+   "altezza": 1200,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "cartello-aberdeen-2014",
+   "file": "cartello-aberdeen-2014.jpg",
+   "didascalia": "Il cartello d’ingresso di Aberdeen, agosto 2014",
+   "data": "2014-08-30",
+   "luogo": "Aberdeen",
+   "autore": "Jay Thompson",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Welcome_to_Aberdeen%2C_Come_As_You_Are.jpg",
+   "larghezza": 640,
+   "altezza": 640,
+   "consultata": "2026-12-27"
+  },
+  {
    "id": "novoselic-aberdeen-2014",
    "file": "novoselic-aberdeen-2014.jpg",
    "didascalia": "Krist Novoselic nel centro di Aberdeen, settembre 2014",
@@ -370,6 +412,20 @@
    "pagina": "https://commons.wikimedia.org/wiki/File:Krist_Novoselic_in_Aberdeen.jpg",
    "larghezza": 864,
    "altezza": 561,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "ponte-young-street-2018",
+   "file": "ponte-young-street-2018.jpg",
+   "didascalia": "Scritte per Kurt Cobain sotto il ponte di Young Street, giugno 2018",
+   "data": "2018-06-22",
+   "luogo": "Aberdeen",
+   "autore": "Bri",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Under_the_Young_Street_Bridge.jpg",
+   "larghezza": 1600,
+   "altezza": 1200,
    "consultata": "2026-12-27"
   },
   {
