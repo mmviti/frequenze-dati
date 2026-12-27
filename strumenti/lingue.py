@@ -16,20 +16,28 @@ LINGUE = ('en', 'es', 'pt')
 NOTE = ('nota', 'discordanza')
 # i campi che si leggono nelle pagine; gli altri sono codici, nomi propri o servono solo a chi raccoglie i dati
 CAMPI = {
-    'fonti': ('titolo',), 'gruppi': ('citta',) + NOTE, 'persone': ('ruolo_scena', 'nota'), 'membri': ('ruolo',) + NOTE,
-    'uscite': ('titolo', 'tipo', 'etichetta') + NOTE, 'eventi': ('testo',) + NOTE, 'luoghi': ('nome', 'citta', 'anni') + NOTE,
+    'fonti': ('titolo', 'editore'), 'gruppi': ('nome', 'citta') + NOTE, 'persone': ('ruolo_scena',) + NOTE, 'membri': ('ruolo',) + NOTE,
+    'uscite': ('titolo', 'tipo', 'etichetta', 'studio') + NOTE, 'eventi': ('testo',) + NOTE, 'luoghi': ('nome', 'citta', 'anni') + NOTE,
     'morti': ('causa',) + NOTE, 'etichette': NOTE, 'canone': NOTE, 'da_fare': ('testo',),
     'influenze': NOTE, 'radici': ('nome', 'quando', 'nota'),
 }
 # nei nomi e nei titoli la maggior parte delle voci resta uguale: si segnalano solo se il dizionario non copre nient'altro
-NOMI = {('fonti', 'titolo'), ('gruppi', 'citta'), ('uscite', 'etichetta'), ('uscite', 'tipo'), ('luoghi', 'nome'),
+NOMI = {('fonti', 'titolo'), ('fonti', 'editore'), ('gruppi', 'nome'), ('gruppi', 'citta'), ('uscite', 'etichetta'), ('uscite', 'studio'), ('uscite', 'tipo'), ('luoghi', 'nome'),
         ('luoghi', 'citta'), ('radici', 'nome')}
 # i titoli dei dischi non si traducono, tranne le parole nostre: «Split con…», «(dal vivo)», «(con…)»
 TITOLO = re.compile(r'\((dal vivo|raccolta|colonna sonora|split|con )|\bcon |, con ')
 
 
+# lo stesso per i nomi dei gruppi: «Elvis Presley (con Scotty Moore…)»
+NOME = re.compile(r'\((con|dal|poi) |, poi | di |\be\b')
+
+
 def si_traduce(tabella, campo, v):
-    return isinstance(v, str) and (campo != 'titolo' or tabella != 'uscite' or bool(TITOLO.search(v)))
+    if tabella == 'uscite' and campo == 'titolo':
+        return isinstance(v, str) and bool(TITOLO.search(v))
+    if tabella == 'gruppi' and campo == 'nome':
+        return isinstance(v, str) and bool(NOME.search(v))
+    return isinstance(v, str)
 
 
 def dizionario(cartella, lingua):
@@ -51,8 +59,18 @@ def traduci(dati, diz):
     return out
 
 
+def estra(v, diz):
+    """In «extra» si traducono solo le frasi che hanno una voce: le parole singole possono essere codici usati dai grafici."""
+    if isinstance(v, dict):
+        return {k: estra(x, diz) for k, x in v.items()}
+    if isinstance(v, list):
+        return [estra(x, diz) for x in v]
+    return diz.get(v, v) if isinstance(v, str) and ' ' in v else v
+
+
 def tabelle(T, diz):
-    return {t: [{k: diz.get(v, v) if k in CAMPI.get(t, ()) and si_traduce(t, k, v) else v for k, v in r.items()} for r in rs]
+    return {t: [{k: estra(v, diz) if k == 'extra' else diz.get(v, v) if k in CAMPI.get(t, ()) and si_traduce(t, k, v) else v
+                 for k, v in r.items()} for r in rs]
             if isinstance(rs, list) else rs for t, rs in T.items()}
 
 
