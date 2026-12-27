@@ -1,0 +1,15 @@
+{
+ "id": "weezer",
+ "tipo": "focus",
+ "titolo_di_lavoro": "Undone",
+ "perimetro": "I Weezer, dal 1992 a oggi",
+ "raccolti_il": "2026-12-27",
+ "nota": "La scena midwest-emo non ha righe della band (i Weezer sono di Los Angeles): qui c’è tutto, senza \"riusa\". In altre.json i colori degli album omonimi (colori), i voti a Pinkerton allora e dopo (giudizi: testata, voto, su) e le tappe della sua riscoperta (tappe). us_rock è la classifica Modern Rock, poi Alternative Airplay.",
+ "scena": {
+  "id": "midwestemo",
+  "pagina": "midwest-emo/",
+  "titolo": "La finestra accesa",
+  "nota": "Il focus vive sotto la scena che ha amato Pinkerton: frequenze.net/midwest-emo/weezer/."
+ },
+ "foto": "Le foto stanno in foto/weezer/ (copie ridotte da Wikimedia Commons, solo licenze libere); autore, licenza e pagina in altre.json (foto). Vanno sempre mostrate con il credito."
+}

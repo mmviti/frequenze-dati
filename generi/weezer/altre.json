@@ -1,0 +1,99 @@
+{
+ "colori": [
+  {
+   "uscita": "weezer-weezer-blue-album-1994",
+   "colore": "#2f8fd6"
+  },
+  {
+   "uscita": "weezer-weezer-green-album-2001",
+   "colore": "#7cc142"
+  },
+  {
+   "uscita": "weezer-weezer-red-album-2008",
+   "colore": "#cf2f2a"
+  },
+  {
+   "uscita": "weezer-weezer-white-album-2016",
+   "colore": "#f4f1ea"
+  },
+  {
+   "uscita": "weezer-weezer-teal-album-2019",
+   "colore": "#1fa5a0"
+  },
+  {
+   "uscita": "weezer-weezer-black-album-2019",
+   "colore": "#1c1c20"
+  },
+  {
+   "uscita": "weezer-weezer-gold-album-2026",
+   "colore": "#e2ac2b"
+  }
+ ],
+ "giudizi": [
+  {
+   "testata": "Pitchfork",
+   "data": "1996-09",
+   "voto": 7.5,
+   "su": 10,
+   "autore": "Ryan Schreiber",
+   "fonti": "wzp-pitchfork-1996"
+  },
+  {
+   "testata": "Pitchfork",
+   "data": "2010-11-03",
+   "voto": 10,
+   "su": 10,
+   "autore": "Ian Cohen",
+   "nota": "Per l’edizione deluxe.",
+   "fonti": "wzp-pitchfork-2010"
+  },
+  {
+   "testata": "Rolling Stone",
+   "data": "1996",
+   "voto": 3,
+   "su": 5,
+   "fonti": "wzp-pinkerton"
+  },
+  {
+   "testata": "Rolling Stone",
+   "data": "2004",
+   "voto": 5,
+   "su": 5,
+   "nota": "Entra anche nella Hall of Fame della rivista.",
+   "fonti": "wzp-pinkerton;wp-pinkerton"
+  }
+ ],
+ "tappe": [
+  {
+   "data": "1996",
+   "breve": "Terzo peggior disco dell’anno",
+   "testo": "I lettori di Rolling Stone lo votano terzo peggior disco dell’anno.",
+   "fonti": "wp-pinkerton"
+  },
+  {
+   "data": "2001-07",
+   "breve": "Disco d’oro",
+   "testo": "Negli Stati Uniti è disco d’oro, quasi cinque anni dopo l’uscita.",
+   "fonti": "wp-emo"
+  },
+  {
+   "data": "2002",
+   "breve": "16º di sempre",
+   "testo": "I lettori di Rolling Stone lo votano sedicesimo miglior disco di sempre.",
+   "fonti": "wp-pinkerton"
+  },
+  {
+   "data": "2003",
+   "breve": "53º degli anni Novanta",
+   "testo": "Pitchfork lo mette al numero 53 tra i dischi degli anni Novanta.",
+   "fonti": "wp-pinkerton;wzp-pinkerton"
+  },
+  {
+   "data": "2016-09-16",
+   "breve": "Disco di platino",
+   "testo": "Un milione di copie negli Stati Uniti, otto giorni prima dei vent’anni.",
+   "fonti": "wzp-pinkerton;stereogum-platino"
+  }
+ ],
+ "foto": []
+}

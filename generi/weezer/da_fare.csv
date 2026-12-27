@@ -1,0 +1,7 @@
+id,tipo,testo,stato,fonti
+wz01,discordanza,"Quale gamba è stata operata nel 1995: la sinistra per la voce su Cuomo, la destra per quella su Pinkerton.",aperto,wp-cuomo;wp-pinkerton
+wz02,discordanza,"Il «terzo peggior disco del 1996»: un voto dei lettori di Rolling Stone per la voce sull’album, un giudizio della rivista per la voce sull’emo.",aperto,wp-pinkerton;wp-emo
+wz03,discordanza,Il disco d’oro di Pinkerton: luglio 2001 per la voce sull’emo e 2001 per Weezerpedia; la voce sull’album dice solo «entro l’agosto 2009».,aperto,wp-emo;wzp-pinkerton;wp-pinkerton
+wz04,discordanza,"L’incidente delle sorelle Allan: tornando dal concerto di Denver per la voce sulla band, andando a un concerto per la voce su Hear You Me.",aperto,wp-weezer;wp-hear-you-me
+wz05,da_raccogliere,I picchi in classifica dei quattro SZNZ.,aperto,wp-weezer-discography;wp-sznz
+wz06,da_raccogliere,I giorni di uscita dei singoli.,aperto,wp-weezer-discography
