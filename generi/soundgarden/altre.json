@@ -1,0 +1,1008 @@
+{
+ "brani": [
+  {
+   "uscita": "soundgarden-ultramega-ok-1988",
+   "n": 1,
+   "titolo": "Flower",
+   "secondi": 205,
+   "fonti": "wp-ultramega",
+   "musica": [
+    "kim-thayil"
+   ]
+  },
+  {
+   "uscita": "soundgarden-ultramega-ok-1988",
+   "n": 2,
+   "titolo": "All Your Lies",
+   "secondi": 231,
+   "fonti": "wp-ultramega",
+   "musica": [
+    "kim-thayil",
+    "hiro-yamamoto"
+   ]
+  },
+  {
+   "uscita": "soundgarden-ultramega-ok-1988",
+   "n": 3,
+   "titolo": "665",
+   "secondi": 97,
+   "fonti": "wp-ultramega",
+   "musica": [
+    "hiro-yamamoto"
+   ]
+  },
+  {
+   "uscita": "soundgarden-ultramega-ok-1988",
+   "n": 4,
+   "titolo": "Beyond the Wheel",
+   "secondi": 260,
+   "fonti": "wp-ultramega",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-ultramega-ok-1988",
+   "n": 5,
+   "titolo": "667",
+   "secondi": 56,
+   "fonti": "wp-ultramega",
+   "musica": [
+    "hiro-yamamoto"
+   ]
+  },
+  {
+   "uscita": "soundgarden-ultramega-ok-1988",
+   "n": 6,
+   "titolo": "Mood for Trouble",
+   "secondi": 261,
+   "fonti": "wp-ultramega",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-ultramega-ok-1988",
+   "n": 7,
+   "titolo": "Circle of Power",
+   "secondi": 125,
+   "fonti": "wp-ultramega",
+   "musica": [
+    "kim-thayil"
+   ]
+  },
+  {
+   "uscita": "soundgarden-ultramega-ok-1988",
+   "n": 8,
+   "titolo": "He Didn’t",
+   "secondi": 167,
+   "fonti": "wp-ultramega",
+   "musica": [
+    "matt-cameron"
+   ]
+  },
+  {
+   "uscita": "soundgarden-ultramega-ok-1988",
+   "n": 9,
+   "titolo": "Smokestack Lightning",
+   "secondi": 307,
+   "fonti": "wp-ultramega",
+   "nota": "Di Howlin’ Wolf (Chester Burnett).",
+   "cover": true
+  },
+  {
+   "uscita": "soundgarden-ultramega-ok-1988",
+   "n": 10,
+   "titolo": "Nazi Driver",
+   "secondi": 232,
+   "fonti": "wp-ultramega",
+   "musica": [
+    "hiro-yamamoto"
+   ]
+  },
+  {
+   "uscita": "soundgarden-ultramega-ok-1988",
+   "n": 11,
+   "titolo": "Head Injury",
+   "secondi": 142,
+   "fonti": "wp-ultramega",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-ultramega-ok-1988",
+   "n": 12,
+   "titolo": "Incessant Mace",
+   "secondi": 387,
+   "fonti": "wp-ultramega",
+   "musica": [
+    "kim-thayil"
+   ]
+  },
+  {
+   "uscita": "soundgarden-ultramega-ok-1988",
+   "n": 13,
+   "titolo": "One Minute of Silence",
+   "secondi": 62,
+   "fonti": "wp-ultramega",
+   "nota": "Un minuto di silenzio firmato John Lennon e Yoko Ono.",
+   "cover": true
+  },
+  {
+   "uscita": "soundgarden-louder-than-love-1989",
+   "n": 1,
+   "titolo": "Ugly Truth",
+   "secondi": 326,
+   "fonti": "wp-louder",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-louder-than-love-1989",
+   "n": 2,
+   "titolo": "Hands All Over",
+   "secondi": 360,
+   "fonti": "wp-louder",
+   "musica": [
+    "kim-thayil"
+   ]
+  },
+  {
+   "uscita": "soundgarden-louder-than-love-1989",
+   "n": 3,
+   "titolo": "Gun",
+   "secondi": 282,
+   "fonti": "wp-louder",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-louder-than-love-1989",
+   "n": 4,
+   "titolo": "Power Trip",
+   "secondi": 251,
+   "fonti": "wp-louder",
+   "musica": [
+    "hiro-yamamoto"
+   ]
+  },
+  {
+   "uscita": "soundgarden-louder-than-love-1989",
+   "n": 5,
+   "titolo": "Get on the Snake",
+   "secondi": 224,
+   "fonti": "wp-louder",
+   "musica": [
+    "kim-thayil"
+   ]
+  },
+  {
+   "uscita": "soundgarden-louder-than-love-1989",
+   "n": 6,
+   "titolo": "Full On Kevin’s Mom",
+   "secondi": 217,
+   "fonti": "wp-louder",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-louder-than-love-1989",
+   "n": 7,
+   "titolo": "Loud Love",
+   "secondi": 297,
+   "fonti": "wp-louder",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-louder-than-love-1989",
+   "n": 8,
+   "titolo": "I Awake",
+   "secondi": 261,
+   "fonti": "wp-louder",
+   "nota": "Le parole sono di Kate McDonald.",
+   "musica": [
+    "hiro-yamamoto"
+   ]
+  },
+  {
+   "uscita": "soundgarden-louder-than-love-1989",
+   "n": 9,
+   "titolo": "No Wrong No Right",
+   "secondi": 288,
+   "fonti": "wp-louder",
+   "musica": [
+    "hiro-yamamoto"
+   ]
+  },
+  {
+   "uscita": "soundgarden-louder-than-love-1989",
+   "n": 10,
+   "titolo": "Uncovered",
+   "secondi": 272,
+   "fonti": "wp-louder",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-louder-than-love-1989",
+   "n": 11,
+   "titolo": "Big Dumb Sex",
+   "secondi": 251,
+   "fonti": "wp-louder",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-louder-than-love-1989",
+   "n": 12,
+   "titolo": "Full On (Reprise)",
+   "secondi": 162,
+   "fonti": "wp-louder",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "n": 1,
+   "titolo": "Rusty Cage",
+   "secondi": 266,
+   "fonti": "wp-badmotorfinger",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "n": 2,
+   "titolo": "Outshined",
+   "secondi": 310,
+   "fonti": "wp-badmotorfinger",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "n": 3,
+   "titolo": "Slaves & Bulldozers",
+   "secondi": 415,
+   "fonti": "wp-badmotorfinger",
+   "musica": [
+    "ben-shepherd",
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "n": 4,
+   "titolo": "Jesus Christ Pose",
+   "secondi": 350,
+   "fonti": "wp-badmotorfinger",
+   "musica": [
+    "matt-cameron",
+    "ben-shepherd",
+    "kim-thayil",
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "n": 5,
+   "titolo": "Face Pollution",
+   "secondi": 143,
+   "fonti": "wp-badmotorfinger",
+   "musica": [
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "n": 6,
+   "titolo": "Somewhere",
+   "secondi": 260,
+   "fonti": "wp-badmotorfinger",
+   "musica": [
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "n": 7,
+   "titolo": "Searching with My Good Eye Closed",
+   "secondi": 391,
+   "fonti": "wp-badmotorfinger",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "n": 8,
+   "titolo": "Room a Thousand Years Wide",
+   "secondi": 245,
+   "fonti": "wp-badmotorfinger",
+   "musica": [
+    "matt-cameron"
+   ]
+  },
+  {
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "n": 9,
+   "titolo": "Mind Riot",
+   "secondi": 289,
+   "fonti": "wp-badmotorfinger",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "n": 10,
+   "titolo": "Drawing Flies",
+   "secondi": 146,
+   "fonti": "wp-badmotorfinger",
+   "musica": [
+    "matt-cameron"
+   ]
+  },
+  {
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "n": 11,
+   "titolo": "Holy Water",
+   "secondi": 307,
+   "fonti": "wp-badmotorfinger",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "n": 12,
+   "titolo": "New Damage",
+   "secondi": 340,
+   "fonti": "wp-badmotorfinger",
+   "musica": [
+    "kim-thayil",
+    "matt-cameron"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 1,
+   "titolo": "Let Me Drown",
+   "secondi": 231,
+   "fonti": "wp-superunknown",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 2,
+   "titolo": "My Wave",
+   "secondi": 312,
+   "fonti": "wp-superunknown",
+   "musica": [
+    "chris-cornell",
+    "kim-thayil"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 3,
+   "titolo": "Fell on Black Days",
+   "secondi": 282,
+   "fonti": "wp-superunknown",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 4,
+   "titolo": "Mailman",
+   "secondi": 265,
+   "fonti": "wp-superunknown",
+   "musica": [
+    "matt-cameron"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 5,
+   "titolo": "Superunknown",
+   "secondi": 306,
+   "fonti": "wp-superunknown",
+   "musica": [
+    "kim-thayil",
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 6,
+   "titolo": "Head Down",
+   "secondi": 368,
+   "fonti": "wp-superunknown",
+   "musica": [
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 7,
+   "titolo": "Black Hole Sun",
+   "secondi": 318,
+   "fonti": "wp-superunknown",
+   "nota": "Cornell: scritta in un quarto d’ora, dopo aver capito male una frase del telegiornale.",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 8,
+   "titolo": "Spoonman",
+   "secondi": 246,
+   "fonti": "wp-superunknown",
+   "nota": "Artis the Spoonman suona i cucchiai, Matt Cameron pentole e padelle.",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 9,
+   "titolo": "Limo Wreck",
+   "secondi": 347,
+   "fonti": "wp-superunknown",
+   "musica": [
+    "matt-cameron",
+    "kim-thayil"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 10,
+   "titolo": "The Day I Tried to Live",
+   "secondi": 319,
+   "fonti": "wp-superunknown",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 11,
+   "titolo": "Kickstand",
+   "secondi": 94,
+   "fonti": "wp-superunknown",
+   "musica": [
+    "kim-thayil"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 12,
+   "titolo": "Fresh Tendrils",
+   "secondi": 256,
+   "fonti": "wp-superunknown",
+   "musica": [
+    "matt-cameron"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 13,
+   "titolo": "4th of July",
+   "secondi": 308,
+   "fonti": "wp-superunknown",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 14,
+   "titolo": "Half",
+   "secondi": 134,
+   "fonti": "wp-superunknown",
+   "musica": [
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-superunknown-1994",
+   "n": 15,
+   "titolo": "Like Suicide",
+   "secondi": 421,
+   "fonti": "wp-superunknown",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 1,
+   "titolo": "Pretty Noose",
+   "secondi": 252,
+   "fonti": "wp-upside",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 2,
+   "titolo": "Rhinosaur",
+   "secondi": 194,
+   "fonti": "wp-upside",
+   "musica": [
+    "matt-cameron"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 3,
+   "titolo": "Zero Chance",
+   "secondi": 258,
+   "fonti": "wp-upside",
+   "musica": [
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 4,
+   "titolo": "Dusty",
+   "secondi": 274,
+   "fonti": "wp-upside",
+   "musica": [
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 5,
+   "titolo": "Ty Cobb",
+   "secondi": 185,
+   "fonti": "wp-upside",
+   "musica": [
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 6,
+   "titolo": "Blow Up the Outside World",
+   "secondi": 346,
+   "fonti": "wp-upside",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 7,
+   "titolo": "Burden in My Hand",
+   "secondi": 290,
+   "fonti": "wp-upside",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 8,
+   "titolo": "Never Named",
+   "secondi": 148,
+   "fonti": "wp-upside",
+   "musica": [
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 9,
+   "titolo": "Applebite",
+   "secondi": 310,
+   "fonti": "wp-upside",
+   "musica": [
+    "matt-cameron"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 10,
+   "titolo": "Never the Machine Forever",
+   "secondi": 216,
+   "fonti": "wp-upside",
+   "musica": [
+    "kim-thayil"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 11,
+   "titolo": "Tighter & Tighter",
+   "secondi": 366,
+   "fonti": "wp-upside",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 12,
+   "titolo": "No Attention",
+   "secondi": 267,
+   "fonti": "wp-upside",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 13,
+   "titolo": "Switch Opens",
+   "secondi": 233,
+   "fonti": "wp-upside",
+   "musica": [
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 14,
+   "titolo": "Overfloater",
+   "secondi": 309,
+   "fonti": "wp-upside",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 15,
+   "titolo": "An Unkind",
+   "secondi": 128,
+   "fonti": "wp-upside",
+   "musica": [
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "n": 16,
+   "titolo": "Boot Camp",
+   "secondi": 179,
+   "fonti": "wp-upside",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-king-animal-2012",
+   "n": 1,
+   "titolo": "Been Away Too Long",
+   "secondi": 216,
+   "fonti": "wp-king-animal",
+   "musica": [
+    "chris-cornell",
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-king-animal-2012",
+   "n": 2,
+   "titolo": "Non-State Actor",
+   "secondi": 237,
+   "fonti": "wp-king-animal",
+   "musica": [
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-king-animal-2012",
+   "n": 3,
+   "titolo": "By Crooked Steps",
+   "secondi": 240,
+   "fonti": "wp-king-animal",
+   "musica": [
+    "matt-cameron",
+    "kim-thayil",
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-king-animal-2012",
+   "n": 4,
+   "titolo": "A Thousand Days Before",
+   "secondi": 263,
+   "fonti": "wp-king-animal",
+   "musica": [
+    "kim-thayil"
+   ]
+  },
+  {
+   "uscita": "soundgarden-king-animal-2012",
+   "n": 5,
+   "titolo": "Blood on the Valley Floor",
+   "secondi": 228,
+   "fonti": "wp-king-animal",
+   "musica": [
+    "kim-thayil"
+   ]
+  },
+  {
+   "uscita": "soundgarden-king-animal-2012",
+   "n": 6,
+   "titolo": "Bones of Birds",
+   "secondi": 262,
+   "fonti": "wp-king-animal",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-king-animal-2012",
+   "n": 7,
+   "titolo": "Taree",
+   "secondi": 218,
+   "fonti": "wp-king-animal",
+   "musica": [
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-king-animal-2012",
+   "n": 8,
+   "titolo": "Attrition",
+   "secondi": 172,
+   "fonti": "wp-king-animal",
+   "musica": [
+    "ben-shepherd"
+   ]
+  },
+  {
+   "uscita": "soundgarden-king-animal-2012",
+   "n": 9,
+   "titolo": "Black Saturday",
+   "secondi": 209,
+   "fonti": "wp-king-animal",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-king-animal-2012",
+   "n": 10,
+   "titolo": "Halfway There",
+   "secondi": 196,
+   "fonti": "wp-king-animal",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-king-animal-2012",
+   "n": 11,
+   "titolo": "Worse Dreams",
+   "secondi": 293,
+   "fonti": "wp-king-animal",
+   "musica": [
+    "chris-cornell"
+   ]
+  },
+  {
+   "uscita": "soundgarden-king-animal-2012",
+   "n": 12,
+   "titolo": "Eyelid’s Mouth",
+   "secondi": 279,
+   "fonti": "wp-king-animal",
+   "musica": [
+    "matt-cameron"
+   ]
+  },
+  {
+   "uscita": "soundgarden-king-animal-2012",
+   "n": 13,
+   "titolo": "Rowing",
+   "secondi": 308,
+   "fonti": "wp-king-animal",
+   "musica": [
+    "ben-shepherd",
+    "chris-cornell"
+   ]
+  }
+ ],
+ "tempi": [
+  {
+   "titolo": "Get on the Snake",
+   "uscita": "soundgarden-louder-than-love-1989",
+   "anno": 1989,
+   "segno": "9/4",
+   "colpi": 9,
+   "unita": 4,
+   "accenti": [
+    1
+   ],
+   "nota": "",
+   "fonti": "wp-louder"
+  },
+  {
+   "titolo": "I Awake",
+   "uscita": "soundgarden-louder-than-love-1989",
+   "anno": 1989,
+   "segno": "14/8",
+   "colpi": 14,
+   "unita": 8,
+   "accenti": [
+    1
+   ],
+   "nota": "La fonte ci conta cinque tempi: 4/4, 6/4, 9/8, 11/8 e 14/8. Qui c’è il più lungo.",
+   "fonti": "wp-louder"
+  },
+  {
+   "titolo": "Rusty Cage",
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "anno": 1991,
+   "segno": "19/8",
+   "colpi": 19,
+   "unita": 8,
+   "accenti": [
+    1,
+    4,
+    7,
+    10,
+    13,
+    15,
+    18
+   ],
+   "nota": "Parte in 4/4. Nella seconda metà, più lenta, il giro si ripete ogni 19 colpi, qui divisi in 3+3+3+3+2+3+2.",
+   "fonti": "wp-rusty-cage"
+  },
+  {
+   "titolo": "Outshined",
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "anno": 1991,
+   "segno": "7/4",
+   "colpi": 7,
+   "unita": 4,
+   "accenti": [
+    1
+   ],
+   "nota": "Le strofe.",
+   "fonti": "wp-outshined;wp-badmotorfinger"
+  },
+  {
+   "titolo": "Face Pollution",
+   "uscita": "soundgarden-badmotorfinger-1991",
+   "anno": 1991,
+   "segno": "9/8",
+   "colpi": 9,
+   "unita": 8,
+   "accenti": [
+    1
+   ],
+   "nota": "",
+   "fonti": "wp-badmotorfinger"
+  },
+  {
+   "titolo": "My Wave",
+   "uscita": "soundgarden-superunknown-1994",
+   "anno": 1994,
+   "segno": "5/4",
+   "colpi": 5,
+   "unita": 4,
+   "accenti": [
+    1
+   ],
+   "nota": "Si alterna al 4/4.",
+   "fonti": "wp-my-wave;wp-superunknown"
+  },
+  {
+   "titolo": "Fell on Black Days",
+   "uscita": "soundgarden-superunknown-1994",
+   "anno": 1994,
+   "segno": "6/4",
+   "colpi": 6,
+   "unita": 4,
+   "accenti": [
+    1
+   ],
+   "nota": "Cornell: la batteria va dritta anche se il riff è in sei, quindi non sembra strana.",
+   "fonti": "wp-fell"
+  },
+  {
+   "titolo": "Spoonman",
+   "uscita": "soundgarden-superunknown-1994",
+   "anno": 1994,
+   "segno": "7/4",
+   "colpi": 7,
+   "unita": 4,
+   "accenti": [
+    1
+   ],
+   "nota": "Il riff. Il ritornello è in 4/4, un pezzo dell’assolo di cucchiai in 3/4.",
+   "fonti": "wp-spoonman"
+  },
+  {
+   "titolo": "Limo Wreck",
+   "uscita": "soundgarden-superunknown-1994",
+   "anno": 1994,
+   "segno": "15/8",
+   "colpi": 15,
+   "unita": 8,
+   "accenti": [
+    1
+   ],
+   "nota": "",
+   "fonti": "wp-superunknown"
+  },
+  {
+   "titolo": "The Day I Tried to Live",
+   "uscita": "soundgarden-superunknown-1994",
+   "anno": 1994,
+   "segno": "7/4 + 4/4 + 4/4",
+   "colpi": 15,
+   "unita": 4,
+   "accenti": [
+    1,
+    8,
+    12
+   ],
+   "nota": "Una battuta da sette e due da quattro. La voce dell’album dà 7/8 invece di 7/4.",
+   "fonti": "wp-the-day"
+  },
+  {
+   "titolo": "Never the Machine Forever",
+   "uscita": "soundgarden-down-on-the-upside-1996",
+   "anno": 1996,
+   "segno": "9/8",
+   "colpi": 9,
+   "unita": 8,
+   "accenti": [
+    1
+   ],
+   "nota": "",
+   "fonti": "wp-upside"
+  },
+  {
+   "titolo": "Non-State Actor",
+   "uscita": "soundgarden-king-animal-2012",
+   "anno": 2012,
+   "segno": "7/8",
+   "colpi": 7,
+   "unita": 8,
+   "accenti": [
+    1
+   ],
+   "nota": "Quasi tutta in 4/4, con parti in 5/8 e in 7/8.",
+   "fonti": "wp-king-animal"
+  },
+  {
+   "titolo": "By Crooked Steps",
+   "uscita": "soundgarden-king-animal-2012",
+   "anno": 2012,
+   "segno": "5/4",
+   "colpi": 5,
+   "unita": 4,
+   "accenti": [
+    1
+   ],
+   "nota": "",
+   "fonti": "wp-king-animal"
+  }
+ ],
+ "foto": []
+}

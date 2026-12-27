@@ -1,0 +1,24 @@
+{
+ "id": "soundgarden",
+ "tipo": "focus",
+ "titolo_di_lavoro": "Black Hole Sun",
+ "perimetro": "I Soundgarden, dal 1984 a oggi",
+ "raccolti_il": "2026-12-27",
+ "riusa": [
+  {
+   "genere": "grunge",
+   "gruppo": "soundgarden",
+   "salta": [
+    "canone"
+   ]
+  }
+ ],
+ "nota": "Qui ci sono solo i dati che la scena non ha: classifiche britanniche, ep, raccolte e singoli, King Animal, il secondo periodo dei membri (2010–2017), gli eventi della band, le liste di dischi e canzoni; in altre.json le durate dei brani dei sei album con chi firma la musica (brani: musica = elenco di persone, cover) e i tempi dispari (tempi: segno, colpi, unita, accenti). Il resto si riprende da grunge con \"riusa\".",
+ "scena": {
+  "id": "grunge",
+  "pagina": "grunge/",
+  "titolo": "Rumore di fondo",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/grunge/soundgarden/."
+ },
+ "foto": "Le foto stanno in foto/soundgarden/ (copie ridotte da Wikimedia Commons, solo licenze libere); autore, licenza e pagina in altre.json (foto). Vanno sempre mostrate con il credito."
+}
