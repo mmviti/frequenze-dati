@@ -1,0 +1,212 @@
+{
+ "colori": [
+  {
+   "uscita": "weezer-weezer-blue-album-1994",
+   "colore": "#2f8fd6"
+  },
+  {
+   "uscita": "weezer-weezer-green-album-2001",
+   "colore": "#7cc142"
+  },
+  {
+   "uscita": "weezer-weezer-red-album-2008",
+   "colore": "#cf2f2a"
+  },
+  {
+   "uscita": "weezer-weezer-white-album-2016",
+   "colore": "#f4f1ea"
+  },
+  {
+   "uscita": "weezer-weezer-teal-album-2019",
+   "colore": "#1fa5a0"
+  },
+  {
+   "uscita": "weezer-weezer-black-album-2019",
+   "colore": "#1c1c20"
+  },
+  {
+   "uscita": "weezer-weezer-gold-album-2026",
+   "colore": "#e2ac2b"
+  }
+ ],
+ "giudizi": [
+  {
+   "testata": "Pitchfork",
+   "data": "1996-09",
+   "voto": 7.5,
+   "su": 10,
+   "autore": "Ryan Schreiber",
+   "fonti": "wzp-pitchfork-1996"
+  },
+  {
+   "testata": "Pitchfork",
+   "data": "2010-11-03",
+   "voto": 10,
+   "su": 10,
+   "autore": "Ian Cohen",
+   "nota": "Per l’edizione deluxe.",
+   "fonti": "wzp-pitchfork-2010"
+  },
+  {
+   "testata": "Rolling Stone",
+   "data": "1996",
+   "voto": 3,
+   "su": 5,
+   "fonti": "wzp-pinkerton"
+  },
+  {
+   "testata": "Rolling Stone",
+   "data": "2004",
+   "voto": 5,
+   "su": 5,
+   "nota": "Entra anche nella Hall of Fame della rivista.",
+   "fonti": "wzp-pinkerton;wp-pinkerton"
+  }
+ ],
+ "tappe": [
+  {
+   "data": "1996",
+   "breve": "Terzo peggior disco dell’anno",
+   "testo": "I lettori di Rolling Stone lo votano terzo peggior disco dell’anno.",
+   "fonti": "wp-pinkerton"
+  },
+  {
+   "data": "2001-07",
+   "breve": "Disco d’oro",
+   "testo": "Negli Stati Uniti è disco d’oro, quasi cinque anni dopo l’uscita.",
+   "fonti": "wp-emo"
+  },
+  {
+   "data": "2002",
+   "breve": "16º di sempre",
+   "testo": "I lettori di Rolling Stone lo votano sedicesimo miglior disco di sempre.",
+   "fonti": "wp-pinkerton"
+  },
+  {
+   "data": "2003",
+   "breve": "53º degli anni Novanta",
+   "testo": "Pitchfork lo mette al numero 53 tra i dischi degli anni Novanta.",
+   "fonti": "wp-pinkerton;wzp-pinkerton"
+  },
+  {
+   "data": "2016-09-16",
+   "breve": "Disco di platino",
+   "testo": "Un milione di copie negli Stati Uniti, otto giorni prima dei vent’anni.",
+   "fonti": "wzp-pinkerton;stereogum-platino"
+  }
+ ],
+ "foto": [
+  {
+   "id": "dal-vivo-2005",
+   "file": "dal-vivo-2005.jpg",
+   "didascalia": "I Weezer dal vivo, ottobre 2005",
+   "data": "2005-10",
+   "luogo": "",
+   "autore": "James",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Weezer_2005.jpg",
+   "larghezza": 1024,
+   "altezza": 768,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "madison-2008",
+   "file": "madison-2008.jpg",
+   "didascalia": "I Weezer al Madison Square Garden, 24 settembre 2008",
+   "data": "2008-09-24",
+   "luogo": "New York",
+   "autore": "Tammy Lo",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Weezer_%40_Madison_Square_Garden.jpg",
+   "larghezza": 1600,
+   "altezza": 1200,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "welsh-2010",
+   "file": "welsh-2010.jpg",
+   "didascalia": "Mikey Welsh nel suo studio di pittore, inverno 2010",
+   "data": "2010",
+   "luogo": "Burlington, Vermont",
+   "autore": "Jonathan K. Slingluff",
+   "licenza": "CC BY-SA 3.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:MikeyWelshWinter2010.jpg",
+   "larghezza": 607,
+   "altezza": 768,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "dal-vivo-2017",
+   "file": "dal-vivo-2017.jpg",
+   "didascalia": "I Weezer dal vivo, 2 settembre 2017",
+   "data": "2017-09-02",
+   "luogo": "",
+   "autore": "David Lee",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Weezer_%2836596504860%29.jpg",
+   "larghezza": 1600,
+   "altezza": 1200,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "detroit-2021",
+   "file": "detroit-2021.jpg",
+   "didascalia": "L’Hella Mega Tour al Comerica Park, 10 agosto 2021",
+   "data": "2021-08-10",
+   "luogo": "Detroit",
+   "autore": "ECarterSterling",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Weezer_-_Hella_Mega_Tour_-_August_10%2C_2021.jpg",
+   "larghezza": 1419,
+   "altezza": 798,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "oslo-2025",
+   "file": "oslo-2025.jpg",
+   "didascalia": "Rivers Cuomo al Tons of Rock, 26 giugno 2025",
+   "data": "2025-06-26",
+   "luogo": "Oslo",
+   "autore": "Birgit Fostervold",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rivers_Cuomo_Weezer_Tons_of_Rock_2025-50.jpg",
+   "larghezza": 960,
+   "altezza": 1200,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "halifax-2026",
+   "file": "halifax-2026.jpg",
+   "didascalia": "I Weezer all’Halifax Music Fest, 27 giugno 2026",
+   "data": "2026-06-27",
+   "luogo": "Halifax",
+   "autore": "A Disappearing Act",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Weezer_at_Halifax_Music_Fest.jpg",
+   "larghezza": 1600,
+   "altezza": 901,
+   "consultata": "2026-12-27"
+  },
+  {
+   "id": "empire-2026",
+   "file": "empire-2026.jpg",
+   "didascalia": "I Weezer all’Empire State Building, 19 agosto 2026",
+   "data": "2026-08-19",
+   "luogo": "New York",
+   "autore": "Colleen Sturtevant",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Weezer2026.jpg",
+   "larghezza": 1600,
+   "altezza": 1067,
+   "consultata": "2026-12-27"
+  }
+ ]
+}
