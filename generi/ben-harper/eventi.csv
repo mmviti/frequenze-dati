@@ -1,0 +1,12 @@
+id,data,tipo,testo,gruppo,luogo,citta,nota,discordanza,verifica,stato,fonti,extra
+bh01,1969-10-28,vita,"Nasce a Pomona, accanto a Claremont. La madre, Ellen, è figlia dei Chase. Il padre è Leonard Harper",ben-harper,,,,,,verificato,wp-ben-harper,
+bh02,1981,concerto,"Il primo concerto, a dodici anni",ben-harper,,,,,,verificato,wp-ben-harper,
+bh03,2006,disco,"Lifeline si registra a Parigi in sette giorni, su nastro, alla fine di un tour",ben-harper,,,,,,verificato,wp-lifeline,
+bh04,2007,disco,"Due canzoni con altri: Boa Sorte / Good Luck con Vanessa da Mata, n. 1 in Brasile, e Fango con Jovanotti, n. 3 in Italia",ben-harper,,,,,,verificato,wp-bh-discografia,
+bh05,2008,gruppo,Gli Innocent Criminals si fermano. Con tre musicisti più giovani nascono i Relentless7,ben-harper,,,,,,verificato,wp-ben-harper;wp-relentless7,
+bh06,2010,gruppo,"I Fistful of Mercy, con Dhani Harrison e Joseph Arthur: un disco solo",ben-harper,,,,,,verificato,wp-ben-harper,
+bh07,2014,disco,"Childhood Home, un disco intero con la madre",ben-harper,,,,,,verificato,wp-ben-harper,
+bh08,2019,disco,Produce e scrive We Get By di Mavis Staples,ben-harper,,,,,,verificato,wp-ben-harper,
+bh09,2021-06-09,lutto,"Muore Juan Nelson. L’anno dopo Ben Harper gli dedica Bloodline Maintenance, dove il basso lo suona quasi sempre lui",ben-harper,,,,,,verificato,spin-nelson;wp-ben-harper,
+bh10,2024-04-01,lutto,"Muore Michael Ward, chitarrista degli anni di Both Sides of the Gun",ben-harper,,,,,,verificato,wp-ben-harper,
+bh11,2025-05-01,disco,"Esce Before the Rain Dried, in ricordo di Michael Ward",ben-harper,,,,,,verificato,wp-ben-harper,
