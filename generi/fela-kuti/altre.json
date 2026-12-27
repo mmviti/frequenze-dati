@@ -1,0 +1,382 @@
+{
+ "brani": [
+  {
+   "uscita": "africa70-open-close-1972",
+   "n": 1,
+   "titolo": "Open and Close",
+   "secondi": 902,
+   "fonti": "wp-open-close"
+  },
+  {
+   "uscita": "africa70-open-close-1972",
+   "n": 2,
+   "titolo": "Swegbe and Pako (Part 1)",
+   "secondi": 341,
+   "fonti": "wp-open-close"
+  },
+  {
+   "uscita": "africa70-open-close-1972",
+   "n": 3,
+   "titolo": "Swegbe and Pako (Part 2)",
+   "secondi": 405,
+   "fonti": "wp-open-close"
+  },
+  {
+   "uscita": "africa70-open-close-1972",
+   "n": 4,
+   "titolo": "Gbagada Gbogodo",
+   "secondi": 557,
+   "fonti": "wp-open-close"
+  },
+  {
+   "uscita": "africa70-shakara-1972",
+   "n": 1,
+   "titolo": "Lady",
+   "secondi": 827,
+   "fonti": "wp-shakara-album"
+  },
+  {
+   "uscita": "africa70-shakara-1972",
+   "n": 2,
+   "titolo": "Shakara (Oloje)",
+   "secondi": 806,
+   "fonti": "wp-shakara-album"
+  },
+  {
+   "uscita": "africa70-roforofo-fight-1972",
+   "n": 1,
+   "titolo": "Roforofo Fight",
+   "secondi": 940,
+   "fonti": "wp-roforofo-fight"
+  },
+  {
+   "uscita": "africa70-roforofo-fight-1972",
+   "n": 2,
+   "titolo": "Trouble Sleep Yanga Wake Am",
+   "secondi": 723,
+   "fonti": "wp-roforofo-fight"
+  },
+  {
+   "uscita": "africa70-roforofo-fight-1972",
+   "n": 3,
+   "titolo": "Question Jam Answer",
+   "secondi": 818,
+   "fonti": "wp-roforofo-fight"
+  },
+  {
+   "uscita": "africa70-roforofo-fight-1972",
+   "n": 4,
+   "titolo": "Go Slow",
+   "secondi": 1042,
+   "fonti": "wp-roforofo-fight"
+  },
+  {
+   "uscita": "africa70-afrodisiac-1973",
+   "n": 1,
+   "titolo": "Alu Jon Jonki Jon",
+   "secondi": 761,
+   "fonti": "wp-afrodisiac"
+  },
+  {
+   "uscita": "africa70-afrodisiac-1973",
+   "n": 2,
+   "titolo": "Jeun Ko Ku (Chop & Quench)",
+   "secondi": 434,
+   "fonti": "wp-afrodisiac"
+  },
+  {
+   "uscita": "africa70-afrodisiac-1973",
+   "n": 3,
+   "titolo": "Eko Ile",
+   "secondi": 401,
+   "fonti": "wp-afrodisiac"
+  },
+  {
+   "uscita": "africa70-afrodisiac-1973",
+   "n": 4,
+   "titolo": "Je’nwi Temi",
+   "secondi": 795,
+   "fonti": "wp-afrodisiac"
+  },
+  {
+   "uscita": "africa70-gentleman-1973",
+   "n": 1,
+   "titolo": "Gentleman",
+   "secondi": 872,
+   "fonti": "wp-gentleman-fela-kuti-album"
+  },
+  {
+   "uscita": "africa70-gentleman-1973",
+   "n": 2,
+   "titolo": "Igbe (Na Shit)",
+   "secondi": 494,
+   "fonti": "wp-gentleman-fela-kuti-album"
+  },
+  {
+   "uscita": "africa70-gentleman-1973",
+   "n": 3,
+   "titolo": "Fe Fe Ne Eye Fe",
+   "secondi": 486,
+   "fonti": "wp-gentleman-fela-kuti-album"
+  },
+  {
+   "uscita": "africa70-expensive-shit-1975",
+   "n": 1,
+   "titolo": "Expensive Shit",
+   "secondi": 793,
+   "fonti": "wp-expensive-shit",
+   "nota": "La perquisizione del 1974."
+  },
+  {
+   "uscita": "africa70-expensive-shit-1975",
+   "n": 2,
+   "titolo": "Water No Get Enemy",
+   "secondi": 660,
+   "fonti": "wp-expensive-shit"
+  },
+  {
+   "uscita": "africa70-he-miss-road-1975",
+   "n": 1,
+   "titolo": "He Miss Road",
+   "secondi": 647,
+   "fonti": "bandcamp-he-miss-road"
+  },
+  {
+   "uscita": "africa70-he-miss-road-1975",
+   "n": 2,
+   "titolo": "Monday Morning in Lagos",
+   "secondi": 675,
+   "fonti": "bandcamp-he-miss-road"
+  },
+  {
+   "uscita": "africa70-he-miss-road-1975",
+   "n": 3,
+   "titolo": "It’s No Possible",
+   "secondi": 1056,
+   "fonti": "bandcamp-he-miss-road"
+  },
+  {
+   "uscita": "africa70-everything-scatter-1975",
+   "n": 1,
+   "titolo": "Everything Scatter",
+   "secondi": 633,
+   "fonti": "bandcamp-everything-scatter"
+  },
+  {
+   "uscita": "africa70-everything-scatter-1975",
+   "n": 2,
+   "titolo": "Who No Know Go Know",
+   "secondi": 909,
+   "fonti": "bandcamp-everything-scatter"
+  },
+  {
+   "uscita": "africa70-confusion-1975",
+   "n": 1,
+   "titolo": "Confusion",
+   "secondi": 1536,
+   "fonti": "wp-confusion-album",
+   "nota": "Un solo brano diviso sulle due facciate: 14:08 e 11:28."
+  },
+  {
+   "uscita": "africa70-kalakuta-show-1976",
+   "n": 1,
+   "titolo": "Kalakuta Show",
+   "secondi": 871,
+   "fonti": "bandcamp-kalakuta-show"
+  },
+  {
+   "uscita": "africa70-kalakuta-show-1976",
+   "n": 2,
+   "titolo": "Don’t Make Garan Garan",
+   "secondi": 964,
+   "fonti": "bandcamp-kalakuta-show"
+  },
+  {
+   "uscita": "africa70-yellow-fever-1976",
+   "n": 1,
+   "titolo": "Yellow Fever",
+   "secondi": 922,
+   "fonti": "bandcamp-yellow-fever"
+  },
+  {
+   "uscita": "africa70-yellow-fever-1976",
+   "n": 2,
+   "titolo": "Na Poi (1975)",
+   "secondi": 812,
+   "fonti": "bandcamp-yellow-fever"
+  },
+  {
+   "uscita": "africa70-upside-down-1976",
+   "n": 1,
+   "titolo": "Upside Down",
+   "secondi": 882,
+   "fonti": "bandcamp-upside-down"
+  },
+  {
+   "uscita": "africa70-upside-down-1976",
+   "n": 2,
+   "titolo": "Go Slow",
+   "secondi": 876,
+   "fonti": "bandcamp-upside-down"
+  },
+  {
+   "uscita": "africa70-zombie-1976",
+   "n": 1,
+   "titolo": "Zombie",
+   "secondi": 746,
+   "fonti": "wp-zombie-album",
+   "nota": "I soldati che obbediscono senza pensare."
+  },
+  {
+   "uscita": "africa70-zombie-1976",
+   "n": 2,
+   "titolo": "Mister Follow Follow",
+   "secondi": 778,
+   "fonti": "wp-zombie-album"
+  },
+  {
+   "uscita": "africa70-sorrow-tears-and-blood-1977",
+   "n": 1,
+   "titolo": "Sorrow Tears and Blood",
+   "secondi": 615,
+   "fonti": "wp-sorrow",
+   "nota": "Il primo disco della sua etichetta, dedicato alle vittime dell’assalto."
+  },
+  {
+   "uscita": "africa70-sorrow-tears-and-blood-1977",
+   "n": 2,
+   "titolo": "Colonial Mentality",
+   "secondi": 825,
+   "fonti": "wp-sorrow"
+  },
+  {
+   "uscita": "africa70-no-agreement-1977",
+   "n": 1,
+   "titolo": "No Agreement",
+   "secondi": 935,
+   "fonti": "wp-no-agreement"
+  },
+  {
+   "uscita": "africa70-no-agreement-1977",
+   "n": 2,
+   "titolo": "Dog Eat Dog",
+   "secondi": 933,
+   "fonti": "wp-no-agreement"
+  },
+  {
+   "uscita": "africa70-v-i-p-vagabonds-in-power-1979",
+   "n": 1,
+   "titolo": "V.I.P.",
+   "secondi": 1209,
+   "fonti": "bandcamp-vip",
+   "nota": "Dal vivo a Berlino, 1978."
+  },
+  {
+   "uscita": "africa70-unknown-soldier-1979",
+   "n": 1,
+   "titolo": "Unknown Soldier",
+   "secondi": 1868,
+   "fonti": "wp-unknown-soldier",
+   "nota": "Racconta il 18 febbraio 1977. La voce entra dopo circa quindici minuti."
+  },
+  {
+   "uscita": "africa70-coffin-for-head-of-state-1981",
+   "n": 1,
+   "titolo": "Coffin for Head of State",
+   "secondi": 1362,
+   "fonti": "bandcamp-coffin",
+   "nota": "La marcia con la bara fino alla caserma di Obasanjo."
+  },
+  {
+   "uscita": "egypt80-army-arrangement-1985",
+   "n": 1,
+   "titolo": "Army Arrangement",
+   "secondi": 1801,
+   "fonti": "wp-army-arrangement"
+  },
+  {
+   "uscita": "egypt80-army-arrangement-1985",
+   "n": 2,
+   "titolo": "Government Chicken Boy",
+   "secondi": 1755,
+   "fonti": "wp-army-arrangement"
+  },
+  {
+   "uscita": "egypt80-teacher-dont-teach-me-nonsense-1986",
+   "n": 1,
+   "titolo": "Teacher Don’t Teach Me Nonsense",
+   "secondi": 1548,
+   "fonti": "wp-teacher-don-t-teach-me-nonsense"
+  },
+  {
+   "uscita": "egypt80-teacher-dont-teach-me-nonsense-1986",
+   "n": 2,
+   "titolo": "Look and Laugh",
+   "secondi": 1849,
+   "fonti": "wp-teacher-don-t-teach-me-nonsense"
+  },
+  {
+   "uscita": "egypt80-beasts-of-no-nation-1989",
+   "n": 1,
+   "titolo": "Beasts of No Nation",
+   "secondi": 1699,
+   "fonti": "bandcamp-beasts"
+  },
+  {
+   "uscita": "egypt80-underground-system-1992",
+   "n": 1,
+   "titolo": "Underground System",
+   "secondi": 1706,
+   "fonti": "bandcamp-underground"
+  },
+  {
+   "uscita": "egypt80-underground-system-1992",
+   "n": 2,
+   "titolo": "Pansa Pansa",
+   "secondi": 1040,
+   "fonti": "bandcamp-underground"
+  }
+ ],
+ "assalto": {
+  "nota": "I numeri dell’inchiesta sull’assalto del 18 febbraio 1977.",
+  "soldati": 1000,
+  "testimoni": 183,
+  "naira_chiesti": 25000000,
+  "naira_ottenuti": 0,
+  "colpevole": "un soldato esasperato e sconosciuto",
+  "fonti": [
+   "thecable-day-felas-kalakuta-republic-met-unknown-soldiers",
+   "felakuti-1978"
+  ]
+ },
+ "foto": [
+  {
+   "id": "famiglia-1940",
+   "file": "famiglia-1940.jpg",
+   "didascalia": "I Ransome-Kuti verso il 1940: Fela è il bambino davanti, Funmilayo tiene in braccio Beko",
+   "data": "1940",
+   "luogo": "Abeokuta",
+   "autore": "autore sconosciuto",
+   "licenza": "pubblico dominio",
+   "licenza_url": "https://commons.wikimedia.org/wiki/Template:PD-Nigeria",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Family_Ransome_Kuti_c1940.jpg",
+   "larghezza": 646,
+   "altezza": 646,
+   "consultata": "2026-12-26"
+  },
+  {
+   "id": "casa-abeokuta-2023",
+   "file": "casa-abeokuta-2023.jpg",
+   "didascalia": "La casa dei genitori ad Abeokuta, oggi Kuti Heritage Museum, 11 ottobre 2023",
+   "data": "2023-10-11",
+   "luogo": "Abeokuta",
+   "autore": "Olalekan Israel Oduntan",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fela_Kuti_Eritage_house.jpg",
+   "larghezza": 1280,
+   "altezza": 853,
+   "consultata": "2026-12-26"
+  }
+ ]
+}
