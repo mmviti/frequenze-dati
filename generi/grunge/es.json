@@ -73,5 +73,17 @@
  "Warner entra in Sub Pop": "Warner entra en Sub Pop",
  "Apre il Crocodile Cafe": "Abre el Crocodile Cafe",
  "Nevermind è n. 1": "Nevermind es n.º 1",
- "Nirvana fuori da Lollapalooza": "Nirvana, fuera de Lollapalooza"
+ "Nirvana fuori da Lollapalooza": "Nirvana, fuera de Lollapalooza",
+ "gen": "ene",
+ "feb": "feb",
+ "mar": "mar",
+ "apr": "abr",
+ "mag": "may",
+ "giu": "jun",
+ "lug": "jul",
+ "ago": "ago",
+ "set": "sep",
+ "ott": "oct",
+ "nov": "nov",
+ "dic": "dic"
 }
