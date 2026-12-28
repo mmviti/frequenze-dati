@@ -1,0 +1,23 @@
+{
+ "id": "arctic-monkeys",
+ "tipo": "focus",
+ "titolo_di_lavoro": "505",
+ "perimetro": "Gli Arctic Monkeys, dalla chitarra di Natale del 2001 al 2026",
+ "raccolti_il": "2026-12-28",
+ "riusa": [
+  {
+   "genere": "indie-uk",
+   "gruppo": "arctic-monkeys",
+   "salta": [
+    "canone"
+   ]
+  }
+ ],
+ "nota": "Qui ci sono gli eventi che la scena non ha e il canone della sola band. Dischi, formazione, classifiche, certificazioni e il resto si riprendono da indie-uk con \"riusa\".",
+ "scena": {
+  "id": "indieuk",
+  "pagina": "indie-uk/",
+  "titolo": "Venerdì notte",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/indie-uk/arctic-monkeys/."
+ }
+}
