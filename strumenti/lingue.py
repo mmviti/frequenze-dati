@@ -29,7 +29,7 @@ TITOLO = re.compile(r'\((dal vivo|raccolta|colonna sonora|split|con )|\bcon |, c
 
 
 # lo stesso per i nomi dei gruppi: «Elvis Presley (con Scotty Moore…)»
-NOME = re.compile(r'\((con|dal|poi) |, poi | di |\be\b')
+NOME = re.compile(r'\((con|dal|poi) |, poi | di |^Altri |\be\b')
 
 
 def si_traduce(tabella, campo, v):
@@ -69,7 +69,7 @@ def estra(v, diz):
 
 
 def tabelle(T, diz):
-    return {t: [{k: estra(v, diz) if k == 'extra' else diz.get(v, v) if k in CAMPI.get(t, ()) and si_traduce(t, k, v) else v
+    return {t: [{k: estra(v, diz) if k == 'extra' else diz.get(v, v) if k == 'verifica' or k in CAMPI.get(t, ()) and si_traduce(t, k, v) else v
                  for k, v in r.items()} for r in rs]
             if isinstance(rs, list) else rs for t, rs in T.items()}
 
