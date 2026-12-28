@@ -1,0 +1,118 @@
+{
+ "prima_settimana": [
+  {
+   "uscita": "libertines-the-libertines-2004",
+   "copie": 72189,
+   "primo_giorno": null,
+   "fonti": [
+    "wp-lib-album"
+   ]
+  },
+  {
+   "uscita": "arctic-monkeys-whatever-people-say-i-am-thats-what-im-not-2006",
+   "copie": 363735,
+   "primo_giorno": 118501,
+   "fonti": [
+    "guinness-am",
+    "wp-whatever"
+   ]
+  },
+  {
+   "uscita": "arctic-monkeys-am-2013",
+   "copie": 157329,
+   "primo_giorno": null,
+   "fonti": [
+    "wp-am-album"
+   ]
+  }
+ ],
+ "nota_prima_settimana": "Copie vendute in Gran Bretagna nei primi sette giorni.",
+ "specchietto": [
+  {
+   "chi": "The Strokes",
+   "gruppo": "strokes",
+   "anno": 2001,
+   "verso": "Velvet Underground",
+   "anno_verso": 1967,
+   "testo": "Per la critica Is This It parte dai Velvet Underground, di New York come loro.",
+   "fonti": [
+    "wp-is-this-it",
+    "farout-debutti"
+   ]
+  },
+  {
+   "chi": "The Libertines",
+   "gruppo": "libertines",
+   "anno": 2002,
+   "verso": "The Clash",
+   "anno_verso": 1977,
+   "testo": "Il primo album lo produce Mick Jones, chitarrista dei Clash.",
+   "fonti": [
+    "wp-bracket",
+    "farout-debutti"
+   ]
+  },
+  {
+   "chi": "Franz Ferdinand",
+   "gruppo": "franz-ferdinand",
+   "anno": 2004,
+   "verso": "Gang of Four",
+   "anno_verso": 1979,
+   "testo": "Chitarre a scatti e ritmo da ballare: i Gang of Four di Entertainment!, e a Glasgow i Josef K.",
+   "fonti": [
+    "stereogum-ff",
+    "wp-revival",
+    "farout-gof"
+   ]
+  },
+  {
+   "chi": "The Fratellis",
+   "gruppo": "fratellis",
+   "anno": 2006,
+   "verso": "T. Rex",
+   "anno_verso": 1970,
+   "testo": "Il produttore Tony Hoffer dice che Chelsea Dagger si toglie il cappello davanti ai T. Rex.",
+   "fonti": [
+    "guardian-fratellis",
+    "wp-trex"
+   ]
+  },
+  {
+   "chi": "Arctic Monkeys",
+   "gruppo": "arctic-monkeys",
+   "anno": 2013,
+   "verso": "Black Sabbath",
+   "anno_verso": 1970,
+   "testo": "Per AM Alex Turner cita i Black Sabbath, insieme ad Aaliyah e Outkast.",
+   "fonti": [
+    "wp-am-album",
+    "farout-debutti"
+   ]
+  },
+  {
+   "chi": "Greta Van Fleet",
+   "gruppo": "greta-van-fleet",
+   "anno": 2017,
+   "verso": "Led Zeppelin",
+   "anno_verso": 1969,
+   "testo": "«Sono i Led Zeppelin I», dice Robert Plant.",
+   "fonti": [
+    "wp-gvf",
+    "farout-plant",
+    "farout-debutti"
+   ]
+  },
+  {
+   "chi": "Arctic Monkeys",
+   "gruppo": "arctic-monkeys",
+   "anno": 2018,
+   "verso": "The Strokes",
+   "anno_verso": 2001,
+   "testo": "Star Treatment comincia dal ragazzino che voleva essere uno degli Strokes.",
+   "fonti": [
+    "radiox-turner"
+   ]
+  }
+ ],
+ "nota_specchietto": "L’anno di arrivo è quello del primo album del modello, di Is This It per gli Strokes."
+}
