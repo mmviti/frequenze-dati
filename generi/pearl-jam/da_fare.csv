@@ -1,0 +1,6 @@
+id,tipo,testo,stato,fonti
+pj01,da_raccogliere,Le copie vendute da Ten nella prima settimana: la voce dice solo che all’inizio vende piano.,aperto,wp-ten
+pj02,discordanza,"Il bootleg numero 53: per Wikipedia è il concerto di Cincinnati, annullato e mai uscito; per MusicBrainz è Chicago, 9 ottobre 2000, e Cincinnati è il 37. Contando le date, 25 + 23 + 24 fa 72 solo con Cincinnati dentro.",aperto,wp-bootleg;mb-pj-53;mb-pj-46;mb-pj-68;etree-pj-37
+pj03,discordanza,Le copie di Ten negli Stati Uniti fino a febbraio 2013: 10 o 13 milioni nella stessa voce.,aperto,wp-ten
+pj04,discordanza,"L’uscita di Vs. negli Stati Uniti: 19 ottobre 1993 per la voce dell’album, 11 ottobre (data britannica) per la discografia.",aperto,wp-vs;wp-pearl-jam-discography
+pj05,da_raccogliere,"Chi è il batterista fisso dopo Matt Cameron: il gruppo dice che Laboriel ha «dato una mano», la conferma manca.",aperto,stereogum-ohana-2

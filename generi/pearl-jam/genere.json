@@ -1,0 +1,24 @@
+{
+ "id": "pearl-jam",
+ "tipo": "focus",
+ "titolo_di_lavoro": "Alive",
+ "perimetro": "I Pearl Jam, dal 1990 a oggi",
+ "raccolti_il": "2026-12-29",
+ "riusa": [
+  {
+   "genere": "grunge",
+   "gruppo": "pearl-jam",
+   "salta": [
+    "canone"
+   ]
+  }
+ ],
+ "nota": "Qui ci sono solo i dati che la scena non ha: classifiche britanniche, dischi dal vivo e raccolte, i singoli, gli album dal 2006, gli eventi della band, le liste di dischi e canzoni. In altre.json: settimane (copie vendute negli Stati Uniti nella prima settimana, per album, con il batterista) e bootleg (i 72 concerti del 2000 usciti su disco: n, data, citta, luogo, us_album = picco nella Billboard 200). Il resto si riprende da grunge con \"riusa\".",
+ "scena": {
+  "id": "grunge",
+  "pagina": "grunge/",
+  "titolo": "Rumore di fondo",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/grunge/pearl-jam/."
+ },
+ "foto": "Le foto stanno in foto/pearl-jam/ (copie ridotte da Wikimedia Commons, solo licenze libere); autore, licenza e pagina in altre.json (foto). Vanno sempre mostrate con il credito."
+}
