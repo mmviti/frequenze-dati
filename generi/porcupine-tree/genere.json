@@ -1,0 +1,23 @@
+{
+ "id": "porcupine-tree",
+ "tipo": "focus",
+ "titolo_di_lavoro": "Trains",
+ "perimetro": "I Porcupine Tree, dallo scherzo del 1987 al 2026",
+ "raccolti_il": "2026-12-29",
+ "riusa": [
+  {
+   "genere": "prog",
+   "gruppo": "porcupine-tree",
+   "salta": [
+    "canone"
+   ]
+  }
+ ],
+ "nota": "Qui ci sono gli eventi che la scena non ha, le classifiche fuori da Gran Bretagna e Stati Uniti e il canone della sola band. Il resto si riprende da prog con \"riusa\".",
+ "scena": {
+  "id": "prog",
+  "pagina": "prog/",
+  "titolo": "Tempi dispari",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/prog/porcupine-tree/."
+ }
+}
