@@ -1,0 +1,181 @@
+{
+ "suonate": {
+  "concerti": 813,
+  "fonti": "setlist-rf",
+  "nota": "Quante volte ogni canzone compare nelle scalette raccolte su setlist.fm: non sono tutti i concerti della band.",
+  "canzoni": [
+   {
+    "titolo": "Prehistoric Dog",
+    "volte": 374,
+    "disco": "Red Fang",
+    "video": true
+   },
+   {
+    "titolo": "Wires",
+    "volte": 369,
+    "disco": "Murder the Mountains",
+    "video": true
+   },
+   {
+    "titolo": "Malverde",
+    "volte": 343,
+    "disco": "Murder the Mountains",
+    "video": false
+   },
+   {
+    "titolo": "Blood Like Cream",
+    "volte": 262,
+    "disco": "Whales and Leeches",
+    "video": true
+   },
+   {
+    "titolo": "Sharks",
+    "volte": 256,
+    "disco": "Red Fang",
+    "video": false
+   },
+   {
+    "titolo": "Crows in Swine",
+    "volte": 250,
+    "disco": "Whales and Leeches",
+    "video": true
+   },
+   {
+    "titolo": "Dirt Wizard",
+    "volte": 245,
+    "disco": "Murder the Mountains",
+    "video": true
+   },
+   {
+    "titolo": "Into the Eye",
+    "volte": 234,
+    "disco": "Murder the Mountains",
+    "video": false
+   },
+   {
+    "titolo": "Throw Up",
+    "volte": 231,
+    "disco": "Murder the Mountains",
+    "video": false
+   },
+   {
+    "titolo": "Hank Is Dead",
+    "volte": 223,
+    "disco": "Murder the Mountains",
+    "video": true
+   }
+  ]
+ },
+ "wires": {
+  "assegno": 5000,
+  "valuta": "USD",
+  "fonti": "jon-wires;mercury-wires;metal-insider-rf",
+  "nota": "È la storia raccontata nel video, non il bilancio vero: per Metal Insider il video è costato probabilmente di più.",
+  "voci": [
+   {
+    "id": "auto",
+    "nome": "Una macchina usata",
+    "prezzo": 685,
+    "testo": "Le saldano davanti un grosso rostro di metallo."
+   },
+   {
+    "id": "latte",
+    "nome": "300 litri di latte",
+    "testo": "Ottanta galloni, messi in fila sulla pista di un aeroporto."
+   },
+   {
+    "id": "manichini",
+    "nome": "Manichini"
+   },
+   {
+    "id": "angurie",
+    "nome": "Una piattaforma di angurie"
+   },
+   {
+    "id": "champagne",
+    "nome": "Una torre di champagne"
+   },
+   {
+    "id": "vetrina",
+    "nome": "Una credenza con le porcellane"
+   },
+   {
+    "id": "lattine",
+    "nome": "Una pila di lattine di energy drink",
+    "testo": "La marca che aiutava a pagare i video."
+   },
+   {
+    "id": "televisori",
+    "nome": "Una piramide di vecchi televisori"
+   },
+   {
+    "id": "flipper",
+    "nome": "Un flipper"
+   },
+   {
+    "id": "accendino",
+    "nome": "Un accendino Zippo",
+    "prezzo": 14,
+    "testo": "Si accendono una sigaretta e danno fuoco alla macchina."
+   }
+  ]
+ },
+ "foto": [
+  {
+   "id": "full-force-2013",
+   "file": "full-force-2013.jpg",
+   "didascalia": "I Red Fang al With Full Force, 28 giugno 2013",
+   "data": "2013-06-28",
+   "luogo": "Germania",
+   "autore": "Henry Laurisch",
+   "licenza": "CC BY-SA 3.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Red_Fang-1.jpg",
+   "larghezza": 1600,
+   "altezza": 1067,
+   "consultata": "2026-12-29"
+  },
+  {
+   "id": "sherman-wacken-2016",
+   "file": "sherman-wacken-2016.jpg",
+   "didascalia": "John Sherman al Wacken Open Air, 5 agosto 2016",
+   "data": "2016-08-05",
+   "luogo": "Wacken",
+   "autore": "leokreissig.de",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Red_Fang_-_Wacken_Open_Air_-_160805LEOKR002041750000.jpg",
+   "larghezza": 1600,
+   "altezza": 1067,
+   "consultata": "2026-12-29"
+  },
+  {
+   "id": "giles-wacken-2016",
+   "file": "giles-wacken-2016.jpg",
+   "didascalia": "Maurice Bryan Giles al Wacken Open Air, 5 agosto 2016",
+   "data": "2016-08-05",
+   "luogo": "Wacken",
+   "autore": "leokreissig.de",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Red_Fang_-_Wacken_Open_Air_-_160805LEOKR002841750000.jpg",
+   "larghezza": 1600,
+   "altezza": 1067,
+   "consultata": "2026-12-29"
+  },
+  {
+   "id": "beam-wacken-2016",
+   "file": "beam-wacken-2016.jpg",
+   "didascalia": "Aaron Beam e, sfocato, David Sullivan al Wacken Open Air, 5 agosto 2016",
+   "data": "2016-08-05",
+   "luogo": "Wacken",
+   "autore": "leokreissig.de",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Red_Fang_-_Wacken_Open_Air_-_160805LEOKR010441750000.jpg",
+   "larghezza": 1600,
+   "altezza": 1067,
+   "consultata": "2026-12-29"
+  }
+ ]
+}
