@@ -1,0 +1,412 @@
+{
+ "tempi": [
+  {
+   "id": "quattro",
+   "brano": "Quasi tutto il rock",
+   "artista": "Il confronto",
+   "gruppo": "",
+   "anno": "",
+   "metro": "4/4",
+   "passi": 4,
+   "colpi": [
+    1
+   ],
+   "conta": 2,
+   "testo": "Quattro battiti, poi da capo. Il piede lo sa già.",
+   "fonti": [
+    "wp-prog"
+   ]
+  },
+  {
+   "id": "take-five",
+   "brano": "Take Five",
+   "artista": "Dave Brubeck Quartet",
+   "gruppo": "",
+   "anno": 1959,
+   "metro": "5/4",
+   "passi": 5,
+   "colpi": [
+    1,
+    4
+   ],
+   "conta": 2,
+   "testo": "Tre più due. È jazz, dieci anni prima del prog, e finisce in classifica.",
+   "fonti": [
+    "wp-take-five"
+   ]
+  },
+  {
+   "id": "money",
+   "brano": "Money",
+   "artista": "Pink Floyd",
+   "gruppo": "pink-floyd",
+   "anno": 1973,
+   "metro": "7/4",
+   "passi": 7,
+   "colpi": [
+    1
+   ],
+   "conta": 2,
+   "testo": "Sette battiti, come i sette rumori del nastro. Prima dell’assolo di chitarra si passa al 4/4.",
+   "fonti": [
+    "wp-money",
+    "wp-dark"
+   ]
+  },
+  {
+   "id": "apocalypse",
+   "brano": "Apocalypse in 9/8",
+   "artista": "Genesis, da Supper’s Ready",
+   "gruppo": "genesis",
+   "anno": 1972,
+   "metro": "9/8",
+   "passi": 9,
+   "colpi": [
+    1,
+    4,
+    6
+   ],
+   "conta": 3,
+   "testo": "Tre più due più quattro. Sopra, l’organo di Tony Banks va per conto suo: ora in 4/4, ora in 7/4.",
+   "fonti": [
+    "wp-tempi",
+    "wp-supper"
+   ]
+  },
+  {
+   "id": "yyz",
+   "brano": "YYZ",
+   "artista": "Rush",
+   "gruppo": "rush",
+   "anno": 1981,
+   "metro": "10/8",
+   "passi": 20,
+   "colpi": [
+    1,
+    3,
+    4,
+    6,
+    8,
+    10,
+    11,
+    13,
+    15,
+    17,
+    19,
+    20
+   ],
+   "conta": 5,
+   "testo": "È codice Morse. YYZ è la sigla dell’aeroporto di Toronto: linea, punto, linea, linea, due volte, poi linea, linea, punto, punto. In tutto fanno 10/8.",
+   "fonti": [
+    "wp-yyz"
+   ]
+  },
+  {
+   "id": "schism",
+   "brano": "Schism",
+   "artista": "Tool",
+   "gruppo": "tool",
+   "anno": 2001,
+   "metro": "5/8 + 7/8",
+   "passi": 12,
+   "colpi": [
+    1,
+    6
+   ],
+   "conta": 4,
+   "testo": "Cinque e poi sette. Un’analisi conta 47 cambi di tempo in tutto il brano. La band lo chiama «sei e mezzo ottavi».",
+   "fonti": [
+    "wp-schism"
+   ]
+  },
+  {
+   "id": "lateralus",
+   "brano": "Lateralus",
+   "artista": "Tool",
+   "gruppo": "tool",
+   "anno": 2001,
+   "metro": "9/8 + 8/8 + 7/8",
+   "passi": 24,
+   "colpi": [
+    1,
+    10,
+    18
+   ],
+   "conta": 4,
+   "testo": "Il ritornello perde un battito a ogni giro. Il titolo provvisorio era 9-8-7, e 987 è un numero di Fibonacci.",
+   "fonti": [
+    "wp-lateralus"
+   ]
+  },
+  {
+   "id": "muzak",
+   "brano": "The Sound of Muzak",
+   "artista": "Porcupine Tree",
+   "gruppo": "porcupine-tree",
+   "anno": 2002,
+   "metro": "7/4",
+   "passi": 7,
+   "colpi": [
+    1
+   ],
+   "conta": 2,
+   "testo": "Lo stesso sette di Money, ventinove anni dopo. Alla batteria c’è Gavin Harrison.",
+   "fonti": [
+    "drumeo-dispari",
+    "wp-pt"
+   ]
+  }
+ ],
+ "nota_tempi": "passi: quanti scatti fa il giro; colpi: gli scatti accentati; conta: quanti scatti al secondo alla velocità di partenza (scelta nostra, non quella del disco).",
+ "durate": [
+  {
+   "brano": "Echoes",
+   "gruppo": "pink-floyd",
+   "anno": 1971,
+   "secondi": 1409,
+   "testo": "Tutto il secondo lato di Meddle.",
+   "fonti": [
+    "wp-echoes"
+   ]
+  },
+  {
+   "brano": "Tarkus",
+   "gruppo": "elp",
+   "anno": 1971,
+   "secondi": 1259,
+   "testo": "La somma delle sette parti.",
+   "fonti": [
+    "wp-tarkus"
+   ]
+  },
+  {
+   "brano": "Thick as a Brick",
+   "gruppo": "jethro-tull",
+   "anno": 1972,
+   "secondi": 2626,
+   "testo": "Un brano solo su due lati: 22:40 e 21:06.",
+   "fonti": [
+    "wp-brick"
+   ]
+  },
+  {
+   "brano": "Supper’s Ready",
+   "gruppo": "genesis",
+   "anno": 1972,
+   "secondi": 1374,
+   "testo": "Sette parti. È il brano più lungo dei Genesis.",
+   "fonti": [
+    "wp-supper"
+   ]
+  },
+  {
+   "brano": "Close to the Edge",
+   "gruppo": "yes",
+   "anno": 1972,
+   "secondi": 1123,
+   "testo": "Tutto il primo lato.",
+   "fonti": [
+    "wp-close-brano"
+   ]
+  },
+  {
+   "brano": "Starless",
+   "gruppo": "king-crimson",
+   "anno": 1974,
+   "secondi": 738,
+   "testo": "L’ultimo brano di Red.",
+   "fonti": [
+    "wp-red",
+    "wp-starless"
+   ]
+  },
+  {
+   "brano": "2112",
+   "gruppo": "rush",
+   "anno": 1976,
+   "secondi": 1234,
+   "testo": "Tutto il primo lato.",
+   "fonti": [
+    "wp-2112"
+   ]
+  },
+  {
+   "brano": "A Change of Seasons",
+   "gruppo": "dream-theater",
+   "anno": 1995,
+   "secondi": 1389,
+   "testo": "Esce per conto suo, su un EP.",
+   "fonti": [
+    "wp-seasons"
+   ]
+  },
+  {
+   "brano": "Black Rose Immortal",
+   "gruppo": "opeth",
+   "anno": 1996,
+   "secondi": 1214,
+   "testo": "Il brano più lungo di Morningrise.",
+   "fonti": [
+    "wp-morningrise"
+   ]
+  },
+  {
+   "brano": "Lateralus",
+   "gruppo": "tool",
+   "anno": 2001,
+   "secondi": 564,
+   "testo": "La versione per la radio si ferma a 5:47.",
+   "fonti": [
+    "wp-lateralus"
+   ]
+  },
+  {
+   "brano": "Anesthetize",
+   "gruppo": "porcupine-tree",
+   "anno": 2007,
+   "secondi": 1062,
+   "testo": "Alla chitarra, nell’assolo, c’è Alex Lifeson dei Rush.",
+   "fonti": [
+    "wp-blank"
+   ]
+  },
+  {
+   "brano": "The Passing Light of Day",
+   "gruppo": "pain-of-salvation",
+   "anno": 2017,
+   "secondi": 931,
+   "testo": "Dedicata da Daniel Gildenlöw a sua moglie Johanna.",
+   "fonti": [
+    "wp-passing"
+   ]
+  },
+  {
+   "brano": "7empest",
+   "gruppo": "tool",
+   "anno": 2019,
+   "secondi": 944,
+   "testo": "Quasi sempre fra 5/4 e 11/8.",
+   "fonti": [
+    "wp-inoculum",
+    "wp-tempi"
+   ]
+  }
+ ],
+ "fili": [
+  {
+   "da": "king-crimson",
+   "a": "elp",
+   "anno": 1970,
+   "chi": "Greg Lake",
+   "testo": "Greg Lake canta nel primo disco dei King Crimson, poi forma il trio con Keith Emerson e Carl Palmer.",
+   "fonti": [
+    "wp-kc",
+    "wp-elp"
+   ]
+  },
+  {
+   "da": "yes",
+   "a": "king-crimson",
+   "anno": 1972,
+   "chi": "Bill Bruford",
+   "testo": "Bill Bruford lascia gli Yes appena finito Close to the Edge ed entra nei King Crimson.",
+   "fonti": [
+    "wp-close",
+    "wp-bruford"
+   ]
+  },
+  {
+   "da": "king-crimson",
+   "a": "pfm",
+   "anno": 1973,
+   "chi": "Peter Sinfield",
+   "testo": "Peter Sinfield, che scriveva i testi dei King Crimson, scrive quelli inglesi della PFM.",
+   "fonti": [
+    "wp-pfm"
+   ]
+  },
+  {
+   "da": "king-crimson",
+   "a": "genesis",
+   "anno": 1976,
+   "chi": "Bill Bruford",
+   "testo": "Uscito dai King Crimson, Bruford suona dal vivo con i Genesis: Phil Collins è passato alla voce.",
+   "fonti": [
+    "wp-bruford",
+    "wp-gen"
+   ]
+  },
+  {
+   "da": "king-crimson",
+   "a": "tool",
+   "anno": 2001,
+   "chi": "Dieci concerti",
+   "testo": "King Crimson e Tool in tour insieme. Per Robert Fripp si sentono più i Tool nei King Crimson che il contrario.",
+   "fonti": [
+    "wp-tool"
+   ]
+  },
+  {
+   "da": "porcupine-tree",
+   "a": "opeth",
+   "anno": 2001,
+   "chi": "Steven Wilson",
+   "testo": "Steven Wilson produce Blackwater Park, Deliverance e Damnation degli Opeth. E i Porcupine Tree si fanno più pesanti.",
+   "fonti": [
+    "wp-blackwater",
+    "wp-absentia",
+    "wp-wilson"
+   ]
+  },
+  {
+   "da": "opeth",
+   "a": "porcupine-tree",
+   "anno": 2005,
+   "chi": "Mikael Åkerfeldt",
+   "testo": "Mikael Åkerfeldt degli Opeth è ospite su Deadwing.",
+   "fonti": [
+    "wp-pt"
+   ]
+  },
+  {
+   "da": "rush",
+   "a": "porcupine-tree",
+   "anno": 2007,
+   "chi": "Alex Lifeson",
+   "testo": "Alex Lifeson dei Rush suona l’assolo di Anesthetize.",
+   "fonti": [
+    "wp-blank"
+   ]
+  },
+  {
+   "da": "king-crimson",
+   "a": "porcupine-tree",
+   "anno": 2007,
+   "chi": "Robert Fripp",
+   "testo": "Robert Fripp suona su Way Out of Here. Nello stesso periodo Gavin Harrison, batterista dei Porcupine Tree, entra nei King Crimson.",
+   "fonti": [
+    "wp-blank",
+    "wp-kc",
+    "wp-harrison"
+   ]
+  },
+  {
+   "da": "opeth",
+   "a": "soen",
+   "anno": 2010,
+   "chi": "Martín López",
+   "testo": "Martín López, ex batterista degli Opeth, annuncia i Soen.",
+   "fonti": [
+    "wp-soen",
+    "wp-opeth"
+   ]
+  }
+ ],
+ "numeri": {
+  "settimane": 1000,
+  "settimane_nota": "The Dark Side of the Moon nella Billboard 200, al 7 dicembre 2026.",
+  "fonti": [
+   "wp-dark"
+  ]
+ }
+}
