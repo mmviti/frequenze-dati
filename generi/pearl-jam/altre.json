@@ -1,0 +1,712 @@
+{
+ "settimane": [
+  {
+   "uscita": "pearl-jam-ten-1991",
+   "copie": null,
+   "batterista": "dave-krusen",
+   "nota": "All’inizio vende piano, e la fonte non dà la cifra. Arriva tra i primi dieci nove mesi dopo.",
+   "fonti": "wp-ten"
+  },
+  {
+   "uscita": "pearl-jam-vs-1993",
+   "copie": 950378,
+   "batterista": "dave-abbruzzese",
+   "nota": "Nei primi cinque giorni. Il record dura fino al 1998, quando lo supera Garth Brooks.",
+   "fonti": "wp-vs"
+  },
+  {
+   "uscita": "pearl-jam-vitalogy-1994",
+   "copie": 877000,
+   "batterista": "dave-abbruzzese",
+   "nota": "Compact disc e cassette. Il vinile esce due settimane prima e ne vende 34.000. In un brano suona Jack Irons.",
+   "fonti": "wp-vitalogy"
+  },
+  {
+   "uscita": "pearl-jam-no-code-1996",
+   "copie": 366500,
+   "batterista": "jack-irons",
+   "nota": "Gli analisti se ne aspettavano almeno 535.000.",
+   "fonti": "wp-no-code"
+  },
+  {
+   "uscita": "pearl-jam-yield-1998",
+   "copie": 358000,
+   "batterista": "jack-irons",
+   "nota": "Al numero 1 c’è la colonna sonora di Titanic.",
+   "fonti": "wp-yield"
+  },
+  {
+   "uscita": "pearl-jam-binaural-2000",
+   "copie": 226000,
+   "batterista": "matt-cameron",
+   "nota": "Al numero 1 c’è Britney Spears.",
+   "fonti": "wp-binaural"
+  },
+  {
+   "uscita": "pearl-jam-riot-act-2002",
+   "copie": 166000,
+   "batterista": "matt-cameron",
+   "nota": "",
+   "fonti": "wp-riot-act"
+  },
+  {
+   "uscita": "pearl-jam-pearl-jam-2006",
+   "copie": 279564,
+   "batterista": "matt-cameron",
+   "nota": "",
+   "fonti": "wp-pearl-jam-album"
+  },
+  {
+   "uscita": "pearl-jam-backspacer-2009",
+   "copie": 189000,
+   "batterista": "matt-cameron",
+   "nota": "Il primo numero 1 dal 1996.",
+   "fonti": "wp-backspacer"
+  },
+  {
+   "uscita": "pearl-jam-lightning-bolt-2013",
+   "copie": 166000,
+   "batterista": "matt-cameron",
+   "nota": "Il quinto numero 1.",
+   "fonti": "wp-lightning-bolt"
+  },
+  {
+   "uscita": "pearl-jam-gigaton-2020",
+   "copie": 57000,
+   "batterista": "matt-cameron",
+   "nota": "Copie vendute. Con lo streaming Billboard ne conta 63.000.",
+   "fonti": "hennemusic-gigaton"
+  },
+  {
+   "uscita": "pearl-jam-dark-matter-2024",
+   "copie": 52000,
+   "batterista": "matt-cameron",
+   "nota": "Copie fisiche, 24.000 in vinile. Con lo streaming Billboard ne conta 59.000.",
+   "fonti": "wp-dark-matter"
+  }
+ ],
+ "bootleg": [
+  {
+   "n": 1,
+   "data": "2000-05-23",
+   "citta": "Lisbona",
+   "luogo": "Estádio do Restelo",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 2,
+   "data": "2000-05-25",
+   "citta": "Barcellona",
+   "luogo": "Palau Sant Jordi",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 3,
+   "data": "2000-05-26",
+   "citta": "San Sebastián",
+   "luogo": "Velódromo de Anoeta",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 4,
+   "data": "2000-05-29",
+   "citta": "Londra",
+   "luogo": "Wembley Arena",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 5,
+   "data": "2000-05-30",
+   "citta": "Londra",
+   "luogo": "Wembley Arena",
+   "gruppo": 1,
+   "us_album": 137,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 6,
+   "data": "2000-06-01",
+   "citta": "Dublino",
+   "luogo": "Point Theatre",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 7,
+   "data": "2000-06-03",
+   "citta": "Glasgow",
+   "luogo": "SECC",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 8,
+   "data": "2000-06-04",
+   "citta": "Manchester",
+   "luogo": "Manchester Arena",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 9,
+   "data": "2000-06-06",
+   "citta": "Cardiff",
+   "luogo": "Cardiff International Arena",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 10,
+   "data": "2000-06-08",
+   "citta": "Parigi",
+   "luogo": "Palais Omnisports de Paris-Bercy",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 11,
+   "data": "2000-06-09",
+   "citta": "Nürburg",
+   "luogo": "Rock am Ring",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 12,
+   "data": "2000-06-11",
+   "citta": "Norimberga",
+   "luogo": "Rock im Park",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 13,
+   "data": "2000-06-12",
+   "citta": "Landgraaf",
+   "luogo": "Pinkpop",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 14,
+   "data": "2000-06-14",
+   "citta": "Praga",
+   "luogo": "Paegas Arena",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 15,
+   "data": "2000-06-15",
+   "citta": "Katowice",
+   "luogo": "Spodek",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 16,
+   "data": "2000-06-16",
+   "citta": "Katowice",
+   "luogo": "Spodek",
+   "gruppo": 1,
+   "us_album": 103,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 17,
+   "data": "2000-06-18",
+   "citta": "Salisburgo",
+   "luogo": "Residenzplatz",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 18,
+   "data": "2000-06-19",
+   "citta": "Lubiana",
+   "luogo": "Hala Tivoli",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 19,
+   "data": "2000-06-20",
+   "citta": "Verona",
+   "luogo": "Arena di Verona",
+   "gruppo": 1,
+   "us_album": 134,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 20,
+   "data": "2000-06-22",
+   "citta": "Milano",
+   "luogo": "Fila Forum",
+   "gruppo": 1,
+   "us_album": 125,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 21,
+   "data": "2000-06-23",
+   "citta": "Zurigo",
+   "luogo": "Hallenstadion",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 22,
+   "data": "2000-06-25",
+   "citta": "Berlino",
+   "luogo": "Kindl-Bühne Wuhlheide",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 23,
+   "data": "2000-06-26",
+   "citta": "Amburgo",
+   "luogo": "Alsterdorfer Sporthalle",
+   "gruppo": 1,
+   "us_album": 175,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 24,
+   "data": "2000-06-28",
+   "citta": "Stoccolma",
+   "luogo": "Sjöhistoriska museet",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 25,
+   "data": "2000-06-29",
+   "citta": "Oslo",
+   "luogo": "Oslo Spektrum",
+   "gruppo": 1,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 26,
+   "data": "2000-08-03",
+   "citta": "Virginia Beach",
+   "luogo": "GTE Virginia Beach Amphitheater",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 27,
+   "data": "2000-08-04",
+   "citta": "Charlotte",
+   "luogo": "Blockbuster Pavilion",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 28,
+   "data": "2000-08-06",
+   "citta": "Greensboro",
+   "luogo": "Greensboro Coliseum",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 29,
+   "data": "2000-08-07",
+   "citta": "Atlanta",
+   "luogo": "Philips Arena",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 30,
+   "data": "2000-08-09",
+   "citta": "West Palm Beach",
+   "luogo": "Mars Music Amphitheatre",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 31,
+   "data": "2000-08-10",
+   "citta": "West Palm Beach",
+   "luogo": "Mars Music Amphitheatre",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 32,
+   "data": "2000-08-12",
+   "citta": "Tampa",
+   "luogo": "Ice Palace",
+   "gruppo": 2,
+   "us_album": 181,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 33,
+   "data": "2000-08-14",
+   "citta": "New Orleans",
+   "luogo": "New Orleans Arena",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 34,
+   "data": "2000-08-15",
+   "citta": "Memphis",
+   "luogo": "Pyramid Arena",
+   "gruppo": 2,
+   "us_album": 191,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 35,
+   "data": "2000-08-17",
+   "citta": "Antioch, Tennessee",
+   "luogo": "AmSouth Amphitheater",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 36,
+   "data": "2000-08-18",
+   "citta": "Noblesville, Indiana",
+   "luogo": "Deer Creek Music Center",
+   "gruppo": 2,
+   "us_album": 174,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 37,
+   "data": "2000-08-20",
+   "citta": "Cincinnati",
+   "luogo": "Riverbend Music Center",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;etree-pj-37",
+   "discordanza": "Per Wikipedia questo disco non esiste. Una copia numerata 37 dice il contrario."
+  },
+  {
+   "n": 38,
+   "data": "2000-08-21",
+   "citta": "Columbus",
+   "luogo": "Polaris Amphitheater",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 39,
+   "data": "2000-08-23",
+   "citta": "Wantagh, New York",
+   "luogo": "Jones Beach Amphitheater",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 40,
+   "data": "2000-08-24",
+   "citta": "Wantagh, New York",
+   "luogo": "Jones Beach Amphitheater",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 41,
+   "data": "2000-08-25",
+   "citta": "Wantagh, New York",
+   "luogo": "Jones Beach Amphitheater",
+   "gruppo": 2,
+   "us_album": 159,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 42,
+   "data": "2000-08-27",
+   "citta": "Saratoga Springs",
+   "luogo": "Saratoga Performing Arts Center",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 43,
+   "data": "2000-08-29",
+   "citta": "Mansfield, Massachusetts",
+   "luogo": "Tweeter Center Boston",
+   "gruppo": 2,
+   "us_album": 163,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 44,
+   "data": "2000-08-30",
+   "citta": "Mansfield, Massachusetts",
+   "luogo": "Tweeter Center Boston",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 45,
+   "data": "2000-09-01",
+   "citta": "Camden, New Jersey",
+   "luogo": "Blockbuster Music Entertainment Centre",
+   "gruppo": 2,
+   "us_album": 179,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 46,
+   "data": "2000-09-02",
+   "citta": "Camden, New Jersey",
+   "luogo": "Blockbuster Music Entertainment Centre",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 47,
+   "data": "2000-09-04",
+   "citta": "Columbia, Maryland",
+   "luogo": "Merriweather Post Pavilion",
+   "gruppo": 2,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 48,
+   "data": "2000-09-05",
+   "citta": "Burgettstown, Pennsylvania",
+   "luogo": "Post-Gazette Pavilion",
+   "gruppo": 2,
+   "us_album": 176,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 49,
+   "data": "2000-10-04",
+   "citta": "Montréal",
+   "luogo": "Molson Centre",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 50,
+   "data": "2000-10-05",
+   "citta": "Toronto",
+   "luogo": "Air Canada Centre",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 51,
+   "data": "2000-10-07",
+   "citta": "Auburn Hills, Michigan",
+   "luogo": "The Palace of Auburn Hills",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 52,
+   "data": "2000-10-08",
+   "citta": "East Troy, Wisconsin",
+   "luogo": "Alpine Valley Music Theatre",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 53,
+   "data": "2000-10-09",
+   "citta": "Rosemont, Illinois",
+   "luogo": "Allstate Arena",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 54,
+   "data": "2000-10-11",
+   "citta": "Maryland Heights, Missouri",
+   "luogo": "Riverport Amphitheater",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 55,
+   "data": "2000-10-12",
+   "citta": "Bonner Springs, Kansas",
+   "luogo": "Sandstone Amphitheater",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 56,
+   "data": "2000-10-14",
+   "citta": "The Woodlands, Texas",
+   "luogo": "Cynthia Woods Mitchell Pavilion",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 57,
+   "data": "2000-10-15",
+   "citta": "The Woodlands, Texas",
+   "luogo": "Cynthia Woods Mitchell Pavilion",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 58,
+   "data": "2000-10-17",
+   "citta": "Dallas",
+   "luogo": "Smirnoff Music Centre",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 59,
+   "data": "2000-10-18",
+   "citta": "Lubbock",
+   "luogo": "United Spirit Arena",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 60,
+   "data": "2000-10-20",
+   "citta": "Albuquerque",
+   "luogo": "Mesa del Sol Amphitheatre",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 61,
+   "data": "2000-10-21",
+   "citta": "Phoenix",
+   "luogo": "Desert Sky Pavilion",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 62,
+   "data": "2000-10-22",
+   "citta": "Las Vegas",
+   "luogo": "MGM Grand Arena",
+   "gruppo": 3,
+   "us_album": 152,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 63,
+   "data": "2000-10-24",
+   "citta": "Los Angeles",
+   "luogo": "Greek Theatre",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 64,
+   "data": "2000-10-25",
+   "citta": "San Diego",
+   "luogo": "San Diego Sports Arena",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 65,
+   "data": "2000-10-27",
+   "citta": "Fresno",
+   "luogo": "Selland Arena",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 66,
+   "data": "2000-10-28",
+   "citta": "San Bernardino",
+   "luogo": "Glen Helen Amphitheater",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 67,
+   "data": "2000-10-30",
+   "citta": "Wheatland, California",
+   "luogo": "Sacramento Valley Amphitheater",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 68,
+   "data": "2000-10-31",
+   "citta": "Mountain View, California",
+   "luogo": "Shoreline Amphitheatre",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 69,
+   "data": "2000-11-02",
+   "citta": "Portland",
+   "luogo": "Rose Garden Arena",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 70,
+   "data": "2000-11-03",
+   "citta": "Nampa, Idaho",
+   "luogo": "Idaho Center",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 71,
+   "data": "2000-11-05",
+   "citta": "Seattle",
+   "luogo": "KeyArena",
+   "gruppo": 3,
+   "fonti": "wp-binaural-tour;wp-bootleg"
+  },
+  {
+   "n": 72,
+   "data": "2000-11-06",
+   "citta": "Seattle",
+   "luogo": "KeyArena",
+   "gruppo": 3,
+   "us_album": 98,
+   "fonti": "wp-binaural-tour;wp-bootleg",
+   "nota": "Il solo in tre dischi."
+  }
+ ],
+ "foto": [
+  {
+   "id": "providence-1991",
+   "file": "providence-1991.jpg",
+   "didascalia": "Eddie Vedder e Jeff Ament al Club Babyhead di Providence, 15 luglio 1991",
+   "data": "1991-07-15",
+   "luogo": "Providence",
+   "autore": "perfectrx",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pearl_Jam_1991.jpg",
+   "larghezza": 1600,
+   "altezza": 1059,
+   "consultata": "2026-12-29"
+  },
+  {
+   "id": "new-york-2016",
+   "file": "new-york-2016.jpg",
+   "didascalia": "I Pearl Jam salutano alla fine di un concerto, New York, maggio 2016",
+   "data": "2016-05",
+   "luogo": "New York",
+   "autore": "Lugnuts",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pearl_Jam_2016.jpg",
+   "larghezza": 1600,
+   "altezza": 1067,
+   "consultata": "2026-12-29"
+  }
+ ]
+}
