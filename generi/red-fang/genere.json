@@ -1,0 +1,15 @@
+{
+ "id": "red-fang",
+ "tipo": "focus",
+ "titolo_di_lavoro": "Prehistoric Dog",
+ "perimetro": "I Red Fang, dal 2005 a oggi",
+ "raccolti_il": "2026-12-29",
+ "nota": "La scena stoner racconta Palm Desert e si ferma al 2002: i Red Fang sono di Portland e arrivano dopo, quindi qui c’è tutto, senza \"riusa\". In altre.json le canzoni più suonate dal vivo (suonate) e la lista della spesa del video di Wires (wires). us_album è la Billboard 200.",
+ "scena": {
+  "id": "stoner",
+  "pagina": "stoner/",
+  "titolo": "Un solo generatore",
+  "nota": "Il focus vive sotto la scena da cui discendono: frequenze.net/stoner/red-fang/."
+ },
+ "foto": "Le foto stanno in foto/red-fang/ (copie ridotte da Wikimedia Commons, solo licenze libere); autore, licenza e pagina in altre.json (foto). Vanno sempre mostrate con il credito."
+}

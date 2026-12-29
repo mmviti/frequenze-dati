@@ -1,0 +1,11 @@
+id,voce,tipo,artista,titolo,anno,gruppo,uscita,lista,posizione,su,nota,discordanza,verifica,stato,fonti
+murder-the-mountains-sputnik-rf,murder-the-mountains-disco,disco,Red Fang,Murder the Mountains,2011,red-fang,red-fang-murder-the-mountains-2011,sputnik-rf,1,5,"Voto medio 3,7 su 5, 299 voti.",,,verificato,sputnik-rf
+red-fang-sputnik-rf,red-fang-disco,disco,Red Fang,Red Fang,2009,red-fang,red-fang-red-fang-2009,sputnik-rf,2,5,"Voto medio 3,5 su 5, 220 voti, pari merito.",,,verificato,sputnik-rf
+whales-and-leeches-sputnik-rf,whales-and-leeches-disco,disco,Red Fang,Whales and Leeches,2013,red-fang,red-fang-whales-and-leeches-2013,sputnik-rf,2,5,"Voto medio 3,5 su 5, 153 voti, pari merito.",,,verificato,sputnik-rf
+only-ghosts-sputnik-rf,only-ghosts-disco,disco,Red Fang,Only Ghosts,2016,red-fang,red-fang-only-ghosts-2016,sputnik-rf,4,5,"Voto medio 3 su 5, 81 voti.",,,verificato,sputnik-rf
+arrows-sputnik-rf,arrows-disco,disco,Red Fang,Arrows,2021,red-fang,red-fang-arrows-2021,sputnik-rf,5,5,"Voto medio 2,8 su 5, 62 voti.",,,verificato,sputnik-rf
+murder-the-mountains-bea-rf,murder-the-mountains-disco,disco,Red Fang,Murder the Mountains,2011,red-fang,red-fang-murder-the-mountains-2011,bea-rf,1,5,,,,verificato,bea-rf
+whales-and-leeches-bea-rf,whales-and-leeches-disco,disco,Red Fang,Whales and Leeches,2013,red-fang,red-fang-whales-and-leeches-2013,bea-rf,2,5,,,,verificato,bea-rf
+red-fang-bea-rf,red-fang-disco,disco,Red Fang,Red Fang,2009,red-fang,red-fang-red-fang-2009,bea-rf,3,5,,,,verificato,bea-rf
+only-ghosts-bea-rf,only-ghosts-disco,disco,Red Fang,Only Ghosts,2016,red-fang,red-fang-only-ghosts-2016,bea-rf,4,5,,,,verificato,bea-rf
+arrows-bea-rf,arrows-disco,disco,Red Fang,Arrows,2021,red-fang,red-fang-arrows-2021,bea-rf,5,5,,,,verificato,bea-rf
