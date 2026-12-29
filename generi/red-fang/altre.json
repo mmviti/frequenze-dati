@@ -119,5 +119,63 @@
     "testo": "Si accendono una sigaretta e danno fuoco alla macchina."
    }
   ]
- }
+ },
+ "foto": [
+  {
+   "id": "full-force-2013",
+   "file": "full-force-2013.jpg",
+   "didascalia": "I Red Fang al With Full Force, 28 giugno 2013",
+   "data": "2013-06-28",
+   "luogo": "Germania",
+   "autore": "Henry Laurisch",
+   "licenza": "CC BY-SA 3.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Red_Fang-1.jpg",
+   "larghezza": 1600,
+   "altezza": 1067,
+   "consultata": "2026-12-29"
+  },
+  {
+   "id": "sherman-wacken-2016",
+   "file": "sherman-wacken-2016.jpg",
+   "didascalia": "John Sherman al Wacken Open Air, 5 agosto 2016",
+   "data": "2016-08-05",
+   "luogo": "Wacken",
+   "autore": "leokreissig.de",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Red_Fang_-_Wacken_Open_Air_-_160805LEOKR002041750000.jpg",
+   "larghezza": 1600,
+   "altezza": 1067,
+   "consultata": "2026-12-29"
+  },
+  {
+   "id": "giles-wacken-2016",
+   "file": "giles-wacken-2016.jpg",
+   "didascalia": "Maurice Bryan Giles al Wacken Open Air, 5 agosto 2016",
+   "data": "2016-08-05",
+   "luogo": "Wacken",
+   "autore": "leokreissig.de",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Red_Fang_-_Wacken_Open_Air_-_160805LEOKR002841750000.jpg",
+   "larghezza": 1600,
+   "altezza": 1067,
+   "consultata": "2026-12-29"
+  },
+  {
+   "id": "beam-wacken-2016",
+   "file": "beam-wacken-2016.jpg",
+   "didascalia": "Aaron Beam e, sfocato, David Sullivan al Wacken Open Air, 5 agosto 2016",
+   "data": "2016-08-05",
+   "luogo": "Wacken",
+   "autore": "leokreissig.de",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Red_Fang_-_Wacken_Open_Air_-_160805LEOKR010441750000.jpg",
+   "larghezza": 1600,
+   "altezza": 1067,
+   "consultata": "2026-12-29"
+  }
+ ]
 }
