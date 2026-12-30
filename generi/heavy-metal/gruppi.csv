@@ -1,0 +1,11 @@
+id,nome,ruolo,citta,inizio,fine,serie,nota,discordanza,verifica,stato,fonti,extra
+black-sabbath,Black Sabbath,centro,Birmingham,1968,2017,1,Prima si chiamano Polka Tulk Blues Band e poi Earth. Il nome Black Sabbath è dell’agosto 1969. Tornano per un’ultima sera nel 2025.,,,verificato,wp-sabbath;wp-heavy-metal-music,
+led-zeppelin,Led Zeppelin,centro,Londra,1968,1980,2,Nascono a Londra. Robert Plant e John Bonham vengono dai dintorni di Birmingham.,,,verificato,wp-zeppelin,
+deep-purple,Deep Purple,centro,Londra,1968,,3,All’inizio si chiamano Roundabout. Fermi fra il 1976 e il 1984.,,,verificato,wp-purple,
+judas-priest,Judas Priest,centro,Birmingham,1969,,4,,,,verificato,wp-judas-priest,
+blue-cheer,Blue Cheer,antenato,San Francisco,1966,,5,,,,verificato,wp-blue-cheer,
+iron-butterfly,Iron Butterfly,antenato,San Diego,1966,,6,,,,verificato,wp-butterfly,
+steppenwolf,Steppenwolf,antenato,Los Angeles,1967,,,,,,verificato,wp-steppenwolf,
+kinks,The Kinks,antenato,Londra,,,,,,,verificato,wp-kinks-brano,
+mythology,Mythology,contorno,,1968,1968,,"Il gruppo di Iommi e Ward prima dei Black Sabbath, da gennaio a luglio 1968.",,,verificato,wp-iommi,
+band-of-joy,Band of Joy,contorno,,1967,1968,,Il gruppo di Plant e Bonham prima dei Led Zeppelin.,,,verificato,wp-plant;wp-zeppelin,

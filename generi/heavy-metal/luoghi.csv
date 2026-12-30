@@ -1,0 +1,12 @@
+id,nome,tipo,indirizzo,citta,anni,lat,lon,coordinate,fonte_coordinate,dal,gruppo,nota,discordanza,verifica,stato,fonti,extra
+aston,Aston,quartiere,,Birmingham,1948–1968,52.505,-1.883,approssimate,,,,I quattro Black Sabbath crescono a meno di un chilometro l’uno dall’altro. Qui c’è anche la fabbrica di lamiere di Tony Iommi.,,,verificato,louder-birmingham;dispatch,
+crown,The Crown,locale,"Station Street, angolo Hill Street",Birmingham,1968,52.4771,-1.8995,approssimate,,,,"Al piano di sopra, l’Henry’s Blueshouse. Chiuso dal 2014.",,,verificato,historic-england;dispatch;wp-crown,
+mothers,Mothers,locale,"High Street, Erdington",Birmingham,1968–1971,52.523195,-1.840335,da_fonte,wp-mothers,,,,,,verificato,wp-mothers,
+west-bromwich,West Bromwich,città,,Staffordshire,,52.519,-1.995,approssimate,,,,Ci nascono Robert Plant e Al Atkins.,,,verificato,wp-plant;wp-atkins,
+redditch,Redditch,città,,Worcestershire,,52.306,-1.945,approssimate,,,,Ci nasce John Bonham.,,,verificato,wp-bonham,
+regent,Regent Sound,studio,Denmark Street,Londra,1969–1970,51.5152,-0.1297,approssimate,,,,,,,verificato,wp-sabbath-album;wp-paranoid,
+gerrard,Gerrard Street,sala prove,,Londra,1968,51.5117,-0.1313,approssimate,,,,Una stanza sotto un negozio di dischi.,,,verificato,wp-zeppelin,
+headley,Headley Grange,casa,,Hampshire,1970–1971,51.114,-0.8212,da_fonte,wp-headley,,,,,,verificato,wp-headley;wp-zeppelin-iv,
+montreux,Montreux,casinò,,Svizzera,1971,46.436,6.906,approssimate,,,,,,,verificato,wp-casino;wp-smoke,
+ponte,Black Sabbath Bridge,ponte,Broad Street,Birmingham,dal 2019,52.4783,-1.9105,approssimate,,,,,,,verificato,itv-panchina;wp-ozzy,
+villa-park,Villa Park,stadio,,Birmingham,2025,52.5092,-1.8848,approssimate,,,,,,,verificato,wp-sabbath;wp-ozzy,

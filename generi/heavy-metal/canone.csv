@@ -1,0 +1,33 @@
+id,voce,tipo,artista,titolo,anno,gruppo,uscita,lista,posizione,su,nota,discordanza,verifica,stato,fonti
+black-sabbath-disco-louder-dischi,black-sabbath-disco,disco,Black Sabbath,Black Sabbath,1970,black-sabbath,black-sabbath-black-sabbath-1970,louder-dischi,1,30,,,,verificato,louder-dischi
+sad-wings-of-destiny-disco-louder-dischi,sad-wings-of-destiny-disco,disco,Judas Priest,Sad Wings of Destiny,1976,judas-priest,judas-priest-sad-wings-of-destiny-1976,louder-dischi,4,30,,,,verificato,louder-dischi
+machine-head-disco-louder-dischi,machine-head-disco,disco,Deep Purple,Machine Head,1972,deep-purple,deep-purple-machine-head-1972,louder-dischi,6,30,,,,verificato,louder-dischi
+vincebus-eruptum-disco-louder-dischi,vincebus-eruptum-disco,disco,Blue Cheer,Vincebus Eruptum,1968,blue-cheer,blue-cheer-vincebus-eruptum-1968,louder-dischi,12,30,,,,verificato,louder-dischi
+in-a-gadda-da-vida-disco-louder-dischi,in-a-gadda-da-vida-disco,disco,Iron Butterfly,In-A-Gadda-Da-Vida,1968,iron-butterfly,iron-butterfly-in-a-gadda-da-vida-1968,louder-dischi,15,30,,,,verificato,louder-dischi
+steppenwolf-disco-louder-dischi,steppenwolf-disco,disco,Steppenwolf,Steppenwolf,1968,steppenwolf,steppenwolf-steppenwolf-1968,louder-dischi,16,30,,,,verificato,louder-dischi
+black-sabbath-disco-loudwire-dischi,black-sabbath-disco,disco,Black Sabbath,Black Sabbath,1970,black-sabbath,black-sabbath-black-sabbath-1970,loudwire-dischi,1,11,,,,verificato,loudwire-dischi
+paranoid-disco-loudwire-dischi,paranoid-disco,disco,Black Sabbath,Paranoid,1970,black-sabbath,black-sabbath-paranoid-1970,loudwire-dischi,3,11,,,,verificato,loudwire-dischi
+machine-head-disco-loudwire-dischi,machine-head-disco,disco,Deep Purple,Machine Head,1972,deep-purple,deep-purple-machine-head-1972,loudwire-dischi,4,11,,,,verificato,loudwire-dischi
+sad-wings-of-destiny-disco-loudwire-dischi,sad-wings-of-destiny-disco,disco,Judas Priest,Sad Wings of Destiny,1976,judas-priest,judas-priest-sad-wings-of-destiny-1976,loudwire-dischi,10,11,,,,verificato,loudwire-dischi
+led-zeppelin-iv-disco-rs-dischi,led-zeppelin-iv-disco,disco,Led Zeppelin,Led Zeppelin IV,1971,led-zeppelin,led-zeppelin-led-zeppelin-iv-1971,rs-dischi,1,10,,,,verificato,rs-dischi
+paranoid-disco-rs-dischi,paranoid-disco,disco,Black Sabbath,Paranoid,1970,black-sabbath,black-sabbath-paranoid-1970,rs-dischi,3,10,,,,verificato,rs-dischi
+machine-head-disco-rs-dischi,machine-head-disco,disco,Deep Purple,Machine Head,1972,deep-purple,deep-purple-machine-head-1972,rs-dischi,4,10,,,,verificato,rs-dischi
+master-of-reality-disco-rs-dischi,master-of-reality-disco,disco,Black Sabbath,Master of Reality,1971,black-sabbath,black-sabbath-master-of-reality-1971,rs-dischi,9,10,,,,verificato,rs-dischi
+black-sabbath-rs-brani,black-sabbath,canzone,Black Sabbath,Black Sabbath,1970,black-sabbath,black-sabbath-black-sabbath-1970,rs-brani,1,100,,,,verificato,rs-brani
+war-pigs-rs-brani,war-pigs,canzone,Black Sabbath,War Pigs,1970,black-sabbath,black-sabbath-paranoid-1970,rs-brani,5,100,,,,verificato,rs-brani
+iron-man-rs-brani,iron-man,canzone,Black Sabbath,Iron Man,1970,black-sabbath,black-sabbath-paranoid-1970,rs-brani,7,100,,,,verificato,rs-brani
+paranoid-rs-brani,paranoid,canzone,Black Sabbath,Paranoid,1970,black-sabbath,black-sabbath-paranoid-1970-s,rs-brani,13,100,,,,verificato,rs-brani
+immigrant-song-rs-brani,immigrant-song,canzone,Led Zeppelin,Immigrant Song,1970,led-zeppelin,led-zeppelin-immigrant-song-1970-s,rs-brani,18,100,,,,verificato,rs-brani
+smoke-on-the-water-rs-brani,smoke-on-the-water,canzone,Deep Purple,Smoke on the Water,1972,deep-purple,deep-purple-machine-head-1972,rs-brani,34,100,,,,verificato,rs-brani
+victim-of-changes-rs-brani,victim-of-changes,canzone,Judas Priest,Victim of Changes,1976,judas-priest,judas-priest-sad-wings-of-destiny-1976,rs-brani,40,100,,,,verificato,rs-brani
+black-dog-ucr-brani,black-dog,canzone,Led Zeppelin,Black Dog,1971,led-zeppelin,led-zeppelin-black-dog-1971-s,ucr-brani,1,50,,,,verificato,ucr-brani
+smoke-on-the-water-ucr-brani,smoke-on-the-water,canzone,Deep Purple,Smoke on the Water,1972,deep-purple,deep-purple-machine-head-1972,ucr-brani,4,50,,,,verificato,ucr-brani
+paranoid-ucr-brani,paranoid,canzone,Black Sabbath,Paranoid,1970,black-sabbath,black-sabbath-paranoid-1970-s,ucr-brani,7,50,,,,verificato,ucr-brani
+stairway-to-heaven-ucr-brani,stairway-to-heaven,canzone,Led Zeppelin,Stairway to Heaven,1971,led-zeppelin,led-zeppelin-led-zeppelin-iv-1971,ucr-brani,9,50,,,,verificato,ucr-brani
+rock-and-roll-ucr-brani,rock-and-roll,canzone,Led Zeppelin,Rock and Roll,1971,led-zeppelin,led-zeppelin-led-zeppelin-iv-1971,ucr-brani,17,50,,,,verificato,ucr-brani
+immigrant-song-ucr-brani,immigrant-song,canzone,Led Zeppelin,Immigrant Song,1970,led-zeppelin,led-zeppelin-immigrant-song-1970-s,ucr-brani,18,50,,,,verificato,ucr-brani
+war-pigs-ucr-brani,war-pigs,canzone,Black Sabbath,War Pigs,1970,black-sabbath,black-sabbath-paranoid-1970,ucr-brani,27,50,,,,verificato,ucr-brani
+highway-star-ucr-brani,highway-star,canzone,Deep Purple,Highway Star,1972,deep-purple,deep-purple-machine-head-1972,ucr-brani,40,50,,,,verificato,ucr-brani
+iron-man-loudwire-riff,iron-man,canzone,Black Sabbath,Iron Man,1970,black-sabbath,black-sabbath-paranoid-1970,loudwire-riff,1,10,,,,verificato,loudwire-riff
+smoke-on-the-water-loudwire-riff,smoke-on-the-water,canzone,Deep Purple,Smoke on the Water,1972,deep-purple,deep-purple-machine-head-1972,loudwire-riff,3,10,,,,verificato,loudwire-riff
+victim-of-changes-loudwire-riff,victim-of-changes,canzone,Judas Priest,Victim of Changes,1976,judas-priest,judas-priest-sad-wings-of-destiny-1976,loudwire-riff,8,10,,,,verificato,loudwire-riff
