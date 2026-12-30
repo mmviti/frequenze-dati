@@ -1,0 +1,10 @@
+id,nome,ruolo,citta,inizio,fine,serie,nota,discordanza,verifica,stato,fonti,extra
+james-brown,James Brown,centro,Cincinnati,1956,2006,1,"Vive altrove: Cincinnati è la città della sua etichetta, la King, fino al 1971.",,,verificato,wp-jb;wp-king;wp-funk,
+the-jbs,The J.B.’s,contorno,Cincinnati,1970,2006,,Nascono nel marzo 1970 dai Pacemakers di Bootsy Collins.,,,verificato,wp-jbs,
+ohio-players,Ohio Players,centro,Dayton,1959,,2,,Nascono nel 1959 come Ohio Untouchables; il nome Ohio Players è del 1967.,,discordanza,wp-op,
+funkadelic,Funkadelic,centro,Detroit,1968,,4,"George Clinton mette insieme la band nel 1964, in New Jersey. La Westbound li scrittura nel 1968.",,,verificato,wp-funka;wp-pfunk,
+parliament,Parliament,centro,Detroit,1970,,3,"Dai Parliaments, un gruppo vocale del 1956. Il primo disco con il nome Parliament è del 1970.",,,verificato,wp-pfunk;wp-parl-disc,
+rubber-band,Bootsy’s Rubber Band,contorno,Cincinnati,1976,,,,,,verificato,wp-bootsy,
+slave,Slave,centro,Dayton,1975,,5,,,,verificato,wp-slave,
+zapp,Zapp,centro,Dayton,1977,,6,,,,verificato,wp-zapp,
+lakeside,Lakeside,contorno,Dayton,1969,,,All’inizio si chiamano Young Underground.,,,verificato,wp-lakeside,
