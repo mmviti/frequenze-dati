@@ -1,0 +1,270 @@
+{
+ "concerti": {
+  "righe": [
+   {
+    "data": "1976-04-16",
+    "citta": "Nashville",
+    "sala": "Municipal Auditorium",
+    "gruppo": 1,
+    "nave": false
+   },
+   {
+    "data": "1976-04-18",
+    "citta": "Cleveland",
+    "sala": "Allen Theatre",
+    "gruppo": 1,
+    "nave": false
+   },
+   {
+    "data": "1976-04-24",
+    "citta": "Richmond",
+    "sala": "Coliseum",
+    "gruppo": 1,
+    "nave": false
+   },
+   {
+    "data": "1976-05-14",
+    "citta": "Cincinnati",
+    "sala": "Riverfront Coliseum",
+    "gruppo": 1,
+    "nave": false
+   },
+   {
+    "data": "1976-05-15",
+    "citta": "Pittsburgh",
+    "sala": "Civic Arena",
+    "gruppo": 1,
+    "nave": false
+   },
+   {
+    "data": "1976-05-29",
+    "citta": "Philadelphia",
+    "sala": "Spectrum",
+    "gruppo": 1,
+    "nave": false
+   },
+   {
+    "data": "1976-06-11",
+    "citta": "Tulsa",
+    "sala": "Assembly Center",
+    "gruppo": 1,
+    "nave": false
+   },
+   {
+    "data": "1976-06-20",
+    "citta": "Detroit",
+    "sala": "Masonic Temple",
+    "gruppo": 1,
+    "nave": false
+   },
+   {
+    "data": "1976-07-13",
+    "citta": "Orlando",
+    "sala": "Sports Stadium",
+    "gruppo": 1,
+    "nave": false
+   },
+   {
+    "data": "1976-07-18",
+    "citta": "Nashville",
+    "sala": "Municipal Auditorium",
+    "gruppo": 1,
+    "nave": false
+   },
+   {
+    "data": "1976-08-12",
+    "citta": "Seattle",
+    "sala": "Paramount Theatre",
+    "gruppo": 1,
+    "nave": false
+   },
+   {
+    "data": "1976-08-14",
+    "citta": "Los Angeles",
+    "sala": "Shrine Auditorium",
+    "gruppo": 1,
+    "nave": false
+   },
+   {
+    "data": "1976-09-26",
+    "citta": "Newburgh",
+    "sala": "Stewart International Airport",
+    "gruppo": 1,
+    "nave": false,
+    "nota": "L’aeroporto dove si prova con l’astronave."
+   },
+   {
+    "data": "1976-10-02",
+    "citta": "Providence",
+    "sala": "Civic Center",
+    "gruppo": 1,
+    "nave": false
+   },
+   {
+    "data": "1976-10-27",
+    "citta": "New Orleans",
+    "sala": "Municipal Auditorium",
+    "gruppo": 2,
+    "nave": true,
+    "nota": "La prima volta. Per Andscape è il 26 ottobre."
+   },
+   {
+    "data": "1976-10-28",
+    "citta": "Baton Rouge",
+    "sala": "LSU Assembly Center",
+    "gruppo": 2,
+    "nave": true
+   },
+   {
+    "data": "1976-10-29",
+    "citta": "Jackson",
+    "sala": "Mississippi Coliseum",
+    "gruppo": 2,
+    "nave": true
+   },
+   {
+    "data": "1976-10-30",
+    "citta": "Lake Charles",
+    "sala": "Civic Center",
+    "gruppo": 2,
+    "nave": true
+   },
+   {
+    "data": "1976-10-31",
+    "citta": "Houston",
+    "sala": "The Summit",
+    "gruppo": 2,
+    "nave": true,
+    "nota": "Esiste il filmato di tutto il concerto."
+   },
+   {
+    "data": "1976-11-03",
+    "citta": "San Antonio",
+    "sala": "HemisFair Arena",
+    "gruppo": 2,
+    "nave": true
+   },
+   {
+    "data": "1976-11-05",
+    "citta": "Dallas",
+    "sala": "Convention Center",
+    "gruppo": 2,
+    "nave": true
+   },
+   {
+    "data": "1976-11-06",
+    "citta": "Norman",
+    "sala": "Lloyd Noble Center",
+    "gruppo": 2,
+    "nave": true
+   },
+   {
+    "data": "1976-11-07",
+    "citta": "Tulsa",
+    "sala": "Assembly Center",
+    "gruppo": 2,
+    "nave": true
+   },
+   {
+    "data": "1977-01-19",
+    "citta": "Los Angeles",
+    "sala": "The Forum",
+    "gruppo": 2,
+    "nave": true,
+    "nota": "Registrato per il disco dal vivo."
+   },
+   {
+    "data": "1977-01-21",
+    "citta": "Oakland",
+    "sala": "Coliseum Arena",
+    "gruppo": 2,
+    "nave": true,
+    "nota": "Registrato per il disco dal vivo."
+   },
+   {
+    "data": "1996",
+    "citta": "New York",
+    "sala": "Central Park",
+    "gruppo": 3,
+    "nave": true,
+    "nota": "La seconda astronave, di alluminio."
+   },
+   {
+    "data": "1999-07-23",
+    "citta": "Rome, New York",
+    "sala": "Woodstock ’99",
+    "gruppo": 3,
+    "nave": true,
+    "nota": "Ancora la seconda astronave."
+   },
+   {
+    "data": "2026-07-05",
+    "citta": "New Orleans",
+    "sala": "Superdome",
+    "gruppo": 3,
+    "nave": true,
+    "nota": "La terza astronave."
+   }
+  ],
+  "fonti": [
+   "wp-tour",
+   "wp-live",
+   "wp-astronave",
+   "antigravity-2026"
+  ]
+ },
+ "orbite": [
+  "worrell-solo",
+  "brides",
+  "parlet",
+  "horny-horns",
+  "eddie-hazel-solo",
+  "rubber-band",
+  "parliament",
+  "funkadelic"
+ ],
+ "foto": [
+  {
+   "id": "astronave-2016",
+   "file": "astronave-2016.jpg",
+   "didascalia": "La seconda astronave dei P-Funk al museo della storia afroamericana di Washington, 26 settembre 2016",
+   "data": "2016-09-26",
+   "luogo": "Washington",
+   "autore": "Fuzheado",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:P-Funk_mothership_at_NMAAHC.jpg",
+   "larghezza": 2000,
+   "altezza": 1354,
+   "consultata": "2026-12-30"
+  },
+  {
+   "id": "bootsy-colonia-1998",
+   "file": "bootsy-colonia-1998.jpg",
+   "didascalia": "Bootsy Collins all’E-Werk di Colonia, 5 giugno 1998",
+   "data": "1998-06-05",
+   "luogo": "Colonia",
+   "autore": "MikaV",
+   "licenza": "CC BY-SA 3.0 DE",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bootsy_Collins-04.jpg",
+   "larghezza": 850,
+   "altezza": 850,
+   "consultata": "2026-12-30"
+  },
+  {
+   "id": "clinton-dallas-2006",
+   "file": "clinton-dallas-2006.jpg",
+   "didascalia": "George Clinton e la band al Granada Theater di Dallas, 4 maggio 2006",
+   "data": "2006-05-04",
+   "luogo": "Dallas",
+   "autore": "Richard Anderson",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:George_Clinton_2006.jpg",
+   "larghezza": 1600,
+   "altezza": 1064,
+   "consultata": "2026-12-30"
+  }
+ ]
+}
