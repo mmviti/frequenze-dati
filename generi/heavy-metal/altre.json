@@ -1,0 +1,85 @@
+{
+ "numeri": {
+  "ore": 12,
+  "dita": 2,
+  "semitoni": 3,
+  "fonti": [
+   "wp-sabbath-album",
+   "wp-iommi",
+   "wp-master"
+  ]
+ },
+ "corda": {
+  "nota": "Calcolo nostro. A parità di corda e di lunghezza la tensione va con il quadrato della frequenza: ogni semitono in meno toglie circa l’11%.",
+  "passi": [
+   {
+    "semitoni": 0,
+    "nome": "Mi",
+    "hz": 82.41,
+    "tensione": 100.0
+   },
+   {
+    "semitoni": -1,
+    "nome": "Re diesis",
+    "hz": 77.78,
+    "tensione": 89.1
+   },
+   {
+    "semitoni": -2,
+    "nome": "Re",
+    "hz": 73.42,
+    "tensione": 79.4
+   },
+   {
+    "semitoni": -3,
+    "nome": "Do diesis",
+    "hz": 69.3,
+    "tensione": 70.7
+   }
+  ],
+  "fonti": [
+   "wp-master",
+   "wp-iommi"
+  ]
+ },
+ "giudizi": [
+  {
+   "gruppo": "led-zeppelin",
+   "uscita": "led-zeppelin-led-zeppelin-1969",
+   "titolo": "Led Zeppelin",
+   "chi": "John Mendelsohn",
+   "dove": "Rolling Stone, 15 marzo 1969",
+   "frase": "Poco che il suo gemello, il Jeff Beck Group, non avesse già detto altrettanto bene o meglio tre mesi fa.",
+   "dopo": "Otto dischi di platino negli Stati Uniti.",
+   "fonti": [
+    "wp-zeppelin-album",
+    "wp-zeppelin-disc"
+   ]
+  },
+  {
+   "gruppo": "black-sabbath",
+   "uscita": "black-sabbath-black-sabbath-1970",
+   "titolo": "Black Sabbath",
+   "chi": "Lester Bangs",
+   "dove": "Rolling Stone, 1970",
+   "frase": "Proprio come i Cream! Ma peggio.",
+   "dopo": "Più di un anno nella classifica americana.",
+   "fonti": [
+    "wp-sabbath-album"
+   ]
+  },
+  {
+   "gruppo": "black-sabbath",
+   "uscita": "black-sabbath-black-sabbath-1970",
+   "titolo": "Black Sabbath",
+   "chi": "Robert Christgau",
+   "dove": "The Village Voice",
+   "frase": "Stronzate da negromanti.",
+   "dopo": "Per molti è il primo album heavy metal della storia.",
+   "fonti": [
+    "wp-sabbath-album",
+    "wp-heavy-metal-music"
+   ]
+  }
+ ]
+}
