@@ -1,0 +1,35 @@
+{
+ "id": "parliament-funkadelic",
+ "tipo": "focus",
+ "titolo_di_lavoro": "Mothership Connection",
+ "perimetro": "Parliament, Funkadelic e gli altri nomi delle stesse persone, dal barbiere di Plainfield (1956) alla terza astronave (2026)",
+ "raccolti_il": "2026-12-30",
+ "riusa": [
+  {
+   "genere": "funk",
+   "gruppo": "parliament",
+   "salta": [
+    "canone",
+    "membri",
+    "eventi"
+   ]
+  },
+  {
+   "genere": "funk",
+   "gruppo": "funkadelic",
+   "salta": [
+    "canone",
+    "membri",
+    "eventi"
+   ]
+  }
+ ],
+ "nota": "I dischi di Parliament e Funkadelic, le classifiche e quattro lutti arrivano da funk con \"riusa\". Qui ci sono i Parliaments, gli altri progetti, i membri, il canone e i concerti con e senza astronave (altre.json).",
+ "scena": {
+  "id": "funk",
+  "pagina": "funk/",
+  "titolo": "Sull’uno",
+  "nota": "Il focus vive sotto la sua scena: frequenze.net/funk/parliament-funkadelic/."
+ },
+ "foto": "Le foto stanno in foto/parliament-funkadelic/ (copie ridotte da Wikimedia Commons, solo licenze libere o pubblico dominio); autore, licenza e pagina in altre.json (foto). Vanno sempre mostrate con il credito."
+}
