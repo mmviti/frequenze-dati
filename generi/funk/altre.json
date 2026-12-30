@@ -1,0 +1,106 @@
+{
+ "numeri": {
+  "chilometri": 78,
+  "chilometri_nota": "Fra i centri di Cincinnati e Dayton, in linea d’aria: calcolo nostro dalle coordinate.",
+  "fonti": [
+   "wp-i75"
+  ]
+ },
+ "schemi": [
+  {
+   "id": "due",
+   "nome": "Il due e il quattro",
+   "bpm": 108,
+   "cassa": [
+    1,
+    9
+   ],
+   "rullante": [
+    5,
+    13
+   ],
+   "chiuso": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15
+   ],
+   "basso": [
+    1,
+    5,
+    9,
+    13
+   ],
+   "nota": "Il colpo secco cade sul secondo e sul quarto battito: tasti 5 e 13. È dove di solito si battono le mani."
+  },
+  {
+   "id": "uno",
+   "nome": "Solo l’uno",
+   "bpm": 108,
+   "cassa": [
+    1
+   ],
+   "rullante": [],
+   "chiuso": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15
+   ],
+   "basso": [
+    1
+   ],
+   "nota": "Cassa e basso insieme sul tasto 1, poi il vuoto. Prova a contare fino a quattro: il corpo aspetta il prossimo."
+  },
+  {
+   "id": "funk",
+   "nome": "Sull’uno",
+   "bpm": 104,
+   "cassa": [
+    1,
+    3,
+    11
+   ],
+   "rullante": [
+    5,
+    13
+   ],
+   "chiuso": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "basso": [
+    1,
+    4,
+    7,
+    8,
+    11,
+    15
+   ],
+   "nota": "Il primo colpo resta fermo. Tutti gli altri gli girano intorno, nei buchi."
+  }
+ ],
+ "schemi_nota": "Schemi nostri, fatti per sentire la differenza: non sono trascrizioni dei dischi."
+}
