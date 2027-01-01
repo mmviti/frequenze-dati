@@ -583,5 +583,105 @@
    "secondi": 207,
    "fonti": "wp-process-belief"
   }
+ ],
+ "foto": [
+  {
+   "id": "stoccolma-2004",
+   "file": "stoccolma-2004.jpg",
+   "didascalia": "I Bad Religion a Stoccolma, 7 maggio 2004",
+   "data": "2004-05-07",
+   "luogo": "Stoccolma",
+   "autore": "Nicklas Andersson",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bad_Religion_2004-5-7.jpg",
+   "larghezza": 700,
+   "altezza": 525,
+   "consultata": "2027-01-01"
+  },
+  {
+   "id": "hollywood-2005",
+   "file": "hollywood-2005.jpg",
+   "didascalia": "I Bad Religion alla House of Blues di Hollywood, 22 giugno 2005",
+   "data": "2005-06-22",
+   "luogo": "Hollywood, House of Blues",
+   "autore": "e. cerise lin",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bad_Religion_2005-6-22.jpg",
+   "larghezza": 1600,
+   "altezza": 1070,
+   "consultata": "2027-01-01"
+  },
+  {
+   "id": "graffin-2008",
+   "file": "graffin-2008.jpg",
+   "didascalia": "Greg Graffin a Barcellona, 18 giugno 2008",
+   "data": "2008-06-18",
+   "luogo": "Barcellona",
+   "autore": "Alterna2",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bad_Religion_Greg_Graffin.jpg",
+   "larghezza": 1216,
+   "altezza": 1200,
+   "consultata": "2027-01-01"
+  },
+  {
+   "id": "seattle-2010",
+   "file": "seattle-2010.jpg",
+   "didascalia": "I Bad Religion a Seattle, novembre 2010",
+   "data": "2010-11",
+   "luogo": "Seattle",
+   "autore": "MythicSeabass",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bad_Religion_-_Seattle%2C_WA_%285941616227%29.jpg",
+   "larghezza": 1024,
+   "altezza": 679,
+   "consultata": "2027-01-01"
+  },
+  {
+   "id": "wackerman-2013",
+   "file": "wackerman-2013.jpg",
+   "didascalia": "Brooks Wackerman al Provinssirock, 14 giugno 2013",
+   "data": "2013-06-14",
+   "luogo": "Seinäjoki",
+   "autore": "Cecil",
+   "licenza": "CC BY-SA 3.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Provinssirock_20130614_-_Bad_Religion_-_01.jpg",
+   "larghezza": 1600,
+   "altezza": 1044,
+   "consultata": "2027-01-01"
+  },
+  {
+   "id": "hellfest-2018",
+   "file": "hellfest-2018.jpg",
+   "didascalia": "I Bad Religion all’Hellfest, 22 giugno 2018",
+   "data": "2018-06-22",
+   "luogo": "Clisson",
+   "autore": "Selbymay",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hellfest2018BadReligion_11.jpg",
+   "larghezza": 1600,
+   "altezza": 1067,
+   "consultata": "2027-01-01"
+  },
+  {
+   "id": "southside-2022",
+   "file": "southside-2022.jpg",
+   "didascalia": "I Bad Religion al Southside Festival, 19 giugno 2022",
+   "data": "2022-06-19",
+   "luogo": "Neuhausen ob Eck",
+   "autore": "Mr. Rossi",
+   "licenza": "CC BY-SA 4.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bad_Religion_-_Southside_Festival_2022_-_IMG_5370.jpg",
+   "larghezza": 1600,
+   "altezza": 1067,
+   "consultata": "2027-01-01"
+  }
  ]
 }

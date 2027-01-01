@@ -1004,5 +1004,90 @@
    "fonti": "wp-king-animal"
   }
  ],
- "foto": []
+ "foto": [
+  {
+   "id": "lollapalooza-2010",
+   "file": "lollapalooza-2010.jpg",
+   "didascalia": "Matt Cameron e Chris Cornell al Lollapalooza, 8 agosto 2010",
+   "data": "2010-08-08",
+   "luogo": "Chicago",
+   "autore": "swimfinfan",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:ChrisMatt.jpg",
+   "larghezza": 1600,
+   "altezza": 1200,
+   "consultata": "2027-01-01"
+  },
+  {
+   "id": "dal-vivo-2012",
+   "file": "dal-vivo-2012.jpg",
+   "didascalia": "I Soundgarden dal vivo, febbraio 2012",
+   "data": "2012-02",
+   "luogo": "",
+   "autore": "baudman",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Soundgarden_2012.jpg",
+   "larghezza": 1600,
+   "altezza": 1067,
+   "consultata": "2027-01-01"
+  },
+  {
+   "id": "washington-2013",
+   "file": "washington-2013.jpg",
+   "didascalia": "I Soundgarden a Washington, 18 gennaio 2013",
+   "data": "2013-01-18",
+   "luogo": "Washington, DAR Constitution Hall",
+   "autore": "Matthew Straubmuller",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sound13.jpg",
+   "larghezza": 1600,
+   "altezza": 1066,
+   "consultata": "2027-01-01"
+  },
+  {
+   "id": "thayil-cornell-2013",
+   "file": "thayil-cornell-2013.jpg",
+   "didascalia": "Kim Thayil e Chris Cornell a Washington, 18 gennaio 2013",
+   "data": "2013-01-18",
+   "luogo": "Washington, DAR Constitution Hall",
+   "autore": "Matthew Straubmuller",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Kim_Thayil_%26_Chris_Cornell.jpg",
+   "larghezza": 1600,
+   "altezza": 1066,
+   "consultata": "2027-01-01"
+  },
+  {
+   "id": "dal-vivo-2014",
+   "file": "dal-vivo-2014.jpg",
+   "didascalia": "I Soundgarden dal vivo, 24 luglio 2014",
+   "data": "2014-07-24",
+   "luogo": "",
+   "autore": "swimfinfan",
+   "licenza": "CC BY-SA 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Soundgarden14.jpg",
+   "larghezza": 1600,
+   "altezza": 828,
+   "consultata": "2027-01-01"
+  },
+  {
+   "id": "auckland-2015",
+   "file": "auckland-2015.jpg",
+   "didascalia": "Chris Cornell e Kim Thayil ad Auckland, 3 marzo 2015",
+   "data": "2015-03-03",
+   "luogo": "Auckland",
+   "autore": "Sara",
+   "licenza": "CC BY 2.0",
+   "licenza_url": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Chris_Cornell_%26_Kim_Thayil_live_2015.jpg",
+   "larghezza": 1600,
+   "altezza": 1200,
+   "consultata": "2027-01-01"
+  }
+ ]
 }
